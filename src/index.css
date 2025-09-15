@@ -2,41 +2,71 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
-All colors MUST be HSL.
-*/
+/* GG Appraisals Luxury Design System - Inspired by tyburn.com aesthetic */
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 222.2 84% 4.9%;
-
+    /* Core Brand Colors - Monochromatic Luxury */
+    --background: 0 0% 99%;
+    --foreground: 0 0% 8%;
+    
     --card: 0 0% 100%;
-    --card-foreground: 222.2 84% 4.9%;
-
+    --card-foreground: 0 0% 8%;
+    
     --popover: 0 0% 100%;
-    --popover-foreground: 222.2 84% 4.9%;
-
-    --primary: 222.2 47.4% 11.2%;
-    --primary-foreground: 210 40% 98%;
-
-    --secondary: 210 40% 96.1%;
-    --secondary-foreground: 222.2 47.4% 11.2%;
-
-    --muted: 210 40% 96.1%;
-    --muted-foreground: 215.4 16.3% 46.9%;
-
-    --accent: 210 40% 96.1%;
-    --accent-foreground: 222.2 47.4% 11.2%;
-
+    --popover-foreground: 0 0% 8%;
+    
+    /* Primary - Deep Charcoal for sophistication */
+    --primary: 0 0% 8%;
+    --primary-foreground: 0 0% 98%;
+    
+    /* Secondary - Warm off-white */
+    --secondary: 30 5% 96%;
+    --secondary-foreground: 0 0% 8%;
+    
+    /* Muted - Subtle grays for elegance */
+    --muted: 0 0% 95%;
+    --muted-foreground: 0 0% 45%;
+    
+    /* Accent - Pure white for contrast */
+    --accent: 0 0% 100%;
+    --accent-foreground: 0 0% 8%;
+    
     --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 40% 98%;
-
-    --border: 214.3 31.8% 91.4%;
-    --input: 214.3 31.8% 91.4%;
-    --ring: 222.2 84% 4.9%;
-
-    --radius: 0.5rem;
+    --destructive-foreground: 0 0% 98%;
+    
+    --border: 0 0% 90%;
+    --input: 0 0% 94%;
+    --ring: 0 0% 8%;
+    
+    --radius: 0.375rem;
+    
+    /* Luxury Design Tokens */
+    --luxury-cream: 30 8% 97%;
+    --luxury-charcoal: 0 0% 15%;
+    --luxury-stone: 20 3% 85%;
+    --luxury-shadow: 0 0% 0%;
+    
+    /* Typography Scale */
+    --heading-font: 'EB Garamond', Georgia, serif;
+    --body-font: 'EB Garamond', Georgia, serif;
+    
+    /* Elegant Spacing */
+    --section-padding: 5rem;
+    --container-padding: 2rem;
+    
+    /* Smooth Transitions */
+    --transition-elegant: all 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+    --transition-smooth: all 0.3s ease-out;
+    
+    /* Luxury Shadows */
+    --shadow-subtle: 0 1px 3px 0 hsl(var(--luxury-shadow) / 0.1);
+    --shadow-elegant: 0 4px 6px -1px hsl(var(--luxury-shadow) / 0.1);
+    --shadow-luxury: 0 20px 25px -5px hsl(var(--luxury-shadow) / 0.1);
+    
+    /* Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(var(--luxury-charcoal)) 0%, hsl(var(--primary)) 100%);
+    --gradient-overlay: linear-gradient(180deg, hsl(var(--luxury-shadow) / 0.6) 0%, hsl(var(--luxury-shadow) / 0.3) 100%);
 
     --sidebar-background: 0 0% 98%;
 
@@ -56,41 +86,30 @@ All colors MUST be HSL.
   }
 
   .dark {
-    --background: 222.2 84% 4.9%;
-    --foreground: 210 40% 98%;
-
-    --card: 222.2 84% 4.9%;
-    --card-foreground: 210 40% 98%;
-
-    --popover: 222.2 84% 4.9%;
-    --popover-foreground: 210 40% 98%;
-
-    --primary: 210 40% 98%;
-    --primary-foreground: 222.2 47.4% 11.2%;
-
-    --secondary: 217.2 32.6% 17.5%;
-    --secondary-foreground: 210 40% 98%;
-
-    --muted: 217.2 32.6% 17.5%;
-    --muted-foreground: 215 20.2% 65.1%;
-
-    --accent: 217.2 32.6% 17.5%;
-    --accent-foreground: 210 40% 98%;
-
-    --destructive: 0 62.8% 30.6%;
-    --destructive-foreground: 210 40% 98%;
-
-    --border: 217.2 32.6% 17.5%;
-    --input: 217.2 32.6% 17.5%;
-    --ring: 212.7 26.8% 83.9%;
-    --sidebar-background: 240 5.9% 10%;
-    --sidebar-foreground: 240 4.8% 95.9%;
-    --sidebar-primary: 224.3 76.3% 48%;
-    --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 240 3.7% 15.9%;
-    --sidebar-accent-foreground: 240 4.8% 95.9%;
-    --sidebar-border: 240 3.7% 15.9%;
-    --sidebar-ring: 217.2 91.2% 59.8%;
+    --background: 0 0% 8%;
+    --foreground: 0 0% 98%;
+    
+    --card: 0 0% 12%;
+    --card-foreground: 0 0% 98%;
+    
+    --primary: 0 0% 98%;
+    --primary-foreground: 0 0% 8%;
+    
+    --secondary: 0 0% 15%;
+    --secondary-foreground: 0 0% 98%;
+    
+    --muted: 0 0% 15%;
+    --muted-foreground: 0 0% 65%;
+    
+    --accent: 0 0% 20%;
+    --accent-foreground: 0 0% 98%;
+    
+    --border: 0 0% 20%;
+    --input: 0 0% 15%;
+    
+    --luxury-cream: 0 0% 10%;
+    --luxury-charcoal: 0 0% 98%;
+    --luxury-stone: 0 0% 25%;
   }
 }
 
@@ -99,7 +118,116 @@ All colors MUST be HSL.
     @apply border-border;
   }
 
+  html {
+    scroll-behavior: smooth;
+  }
+
   body {
     @apply bg-background text-foreground;
+    font-family: var(--body-font);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--heading-font);
+    line-height: 1.2;
+    letter-spacing: -0.025em;
+  }
+}
+
+@layer components {
+  /* Luxury Button Variants */
+  .btn-luxury {
+    @apply inline-flex items-center justify-center px-8 py-4 text-base font-medium tracking-wide;
+    @apply bg-primary text-primary-foreground;
+    @apply border border-primary rounded-sm;
+    @apply transition-all duration-300 ease-out;
+    @apply hover:bg-primary/90 hover:shadow-elegant;
+    font-family: var(--heading-font);
+  }
+  
+  .btn-luxury-outline {
+    @apply inline-flex items-center justify-center px-8 py-4 text-base font-medium tracking-wide;
+    @apply bg-transparent text-primary;
+    @apply border border-primary rounded-sm;
+    @apply transition-all duration-300 ease-out;
+    @apply hover:bg-primary hover:text-primary-foreground hover:shadow-elegant;
+    font-family: var(--heading-font);
+  }
+  
+  .btn-luxury-ghost {
+    @apply inline-flex items-center justify-center px-6 py-3 text-sm font-medium tracking-wide;
+    @apply bg-transparent text-foreground;
+    @apply border-b border-transparent rounded-none;
+    @apply transition-all duration-300 ease-out;
+    @apply hover:border-primary;
+    font-family: var(--heading-font);
+  }
+
+  /* Hero Section */
+  .hero-overlay {
+    background: var(--gradient-overlay);
+  }
+  
+  /* Section Spacing */
+  .section-padding {
+    @apply py-20 lg:py-32;
+  }
+  
+  .container-luxury {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+  
+  /* Typography */
+  .heading-xl {
+    @apply text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight;
+    font-family: var(--heading-font);
+  }
+  
+  .heading-lg {
+    @apply text-3xl sm:text-4xl lg:text-5xl font-semibold tracking-tight;
+    font-family: var(--heading-font);
+  }
+  
+  .heading-md {
+    @apply text-2xl sm:text-3xl font-semibold tracking-tight;
+    font-family: var(--heading-font);
+  }
+  
+  .body-lg {
+    @apply text-lg sm:text-xl leading-relaxed;
+    font-family: var(--body-font);
+  }
+  
+  .body-elegant {
+    @apply text-base leading-relaxed text-muted-foreground;
+    font-family: var(--body-font);
+  }
+
+  /* Animations */
+  .fade-up {
+    @apply opacity-0 translate-y-8;
+    animation: fade-up 0.8s ease-out forwards;
+  }
+  
+  .fade-up-delay-1 {
+    animation-delay: 0.2s;
+  }
+  
+  .fade-up-delay-2 {
+    animation-delay: 0.4s;
+  }
+  
+  .fade-up-delay-3 {
+    animation-delay: 0.6s;
+  }
+}
+
+@keyframes fade-up {
+  to {
+    opacity: 1;
+    transform: translateY(0);
   }
 }

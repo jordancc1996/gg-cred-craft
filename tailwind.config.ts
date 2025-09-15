@@ -13,6 +13,11 @@ export default {
       },
     },
     extend: {
+      fontFamily: {
+        serif: ['EB Garamond', 'Georgia', 'serif'],
+        heading: ['EB Garamond', 'Georgia', 'serif'],
+        body: ['EB Garamond', 'Georgia', 'serif'],
+      },
       colors: {
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
@@ -46,6 +51,11 @@ export default {
         card: {
           DEFAULT: "hsl(var(--card))",
           foreground: "hsl(var(--card-foreground))",
+        },
+        luxury: {
+          cream: "hsl(var(--luxury-cream))",
+          charcoal: "hsl(var(--luxury-charcoal))",
+          stone: "hsl(var(--luxury-stone))",
         },
         sidebar: {
           DEFAULT: "hsl(var(--sidebar-background))",
