@@ -43,20 +43,35 @@ const Request = () => {
   const onSubmit = async (data: FormData) => {
     setIsSubmitting(true);
     
-    // Simulate form submission
     try {
-      await new Promise(resolve => setTimeout(resolve, 2000));
-      
-      toast({
-        title: "Request Submitted Successfully!",
-        description: "We'll contact you within 24 hours to schedule your appraisal.",
+      const formData = new FormData();
+      formData.append('name', data.name);
+      formData.append('email', data.email);
+      formData.append('phone', data.phone);
+      formData.append('propertyAddress', data.propertyAddress);
+      formData.append('propertyType', data.propertyType);
+      formData.append('appraisalPurpose', data.appraisalPurpose);
+      formData.append('notes', data.notes || '');
+
+      const response = await fetch('https://formcarry.com/s/kTs2MVrCcU9', {
+        method: 'POST',
+        body: formData,
       });
-      
-      form.reset();
+
+      if (response.ok) {
+        toast({
+          title: "Request Submitted Successfully!",
+          description: "We'll contact you within 24 hours to schedule your appraisal.",
+        });
+        
+        form.reset();
+      } else {
+        throw new Error('Form submission failed');
+      }
     } catch (error) {
       toast({
         title: "Submission Error",
-        description: "Please try again or call us directly at (555) 123-4567.",
+        description: "Please try again or call us directly at (267) 632-3162.",
         variant: "destructive",
       });
     } finally {
@@ -337,8 +352,8 @@ const Request = () => {
                     Have questions about our services? Contact us directly:
                   </p>
                   <div className="space-y-2 text-sm">
-                    <p><strong>Phone:</strong> (555) 123-4567</p>
-                    <p><strong>Email:</strong> info@ggappraisals.com</p>
+                    <p><strong>Phone:</strong> (267) 632-3162</p>
+                    <p><strong>Email:</strong> jordan@ggappraisals.com</p>
                   </div>
                 </CardContent>
               </Card>
