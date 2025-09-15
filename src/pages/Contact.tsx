@@ -1,5 +1,5 @@
 import { NavLink } from "react-router-dom";
-import { Phone, Mail, MapPin, Clock, MessageCircle } from "lucide-react";
+import { Phone, Mail, MapPin, MessageCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 
@@ -39,12 +39,6 @@ const Contact = () => {
       counties: ["Maricopa County"], 
       coverage: "Phoenix metropolitan area"
     }
-  ];
-
-  const businessHours = [
-    { days: "Monday - Friday", hours: "8:00 AM - 6:00 PM" },
-    { days: "Saturday", hours: "9:00 AM - 3:00 PM" },
-    { days: "Sunday", hours: "By appointment only" }
   ];
 
   return (
@@ -92,31 +86,8 @@ const Contact = () => {
 
           {/* Detailed Contact Info Grid */}
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
-            {/* Business Hours & Service Areas */}
+            {/* Service Areas */}
             <div className="space-y-8">
-              <Card className="border-0 shadow-elegant">
-                <CardHeader>
-                  <CardTitle className="heading-md flex items-center space-x-3">
-                    <Clock className="w-6 h-6 text-primary" />
-                    <span>Business Hours</span>
-                  </CardTitle>
-                </CardHeader>
-                <CardContent className="space-y-4">
-                  {businessHours.map((schedule, index) => (
-                    <div key={index} className="flex justify-between items-center">
-                      <span className="font-medium">{schedule.days}</span>
-                      <span className="text-muted-foreground">{schedule.hours}</span>
-                    </div>
-                  ))}
-                  <div className="border-t pt-4 mt-4">
-                    <p className="body-elegant text-sm">
-                      <strong>Emergency/Rush Services:</strong> Available by special arrangement. 
-                      Contact us for expedited appraisal needs.
-                    </p>
-                  </div>
-                </CardContent>
-              </Card>
-
               <Card className="border-0 shadow-elegant">
                 <CardHeader>
                   <CardTitle className="heading-md flex items-center space-x-3">
