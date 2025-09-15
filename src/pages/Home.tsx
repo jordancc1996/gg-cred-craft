@@ -2,7 +2,7 @@ import { NavLink } from "react-router-dom";
 import { CheckCircle, Clock, Shield, Star } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import heroImage from "@/assets/hero-luxury-home.jpg";
+import heroImage from "@/assets/pa-az-hero-background.png";
 
 const Home = () => {
   const features = [
