@@ -44,11 +44,11 @@ const Footer = () => {
             <div className="space-y-4">
               <div className="flex items-center space-x-3">
                 <Phone size={18} className="text-primary-foreground/60" />
-                <span className="text-primary-foreground/80">(555) 123-4567</span>
+                <span className="text-primary-foreground/80">(267) 632-3162</span>
               </div>
               <div className="flex items-center space-x-3">
                 <Mail size={18} className="text-primary-foreground/60" />
-                <span className="text-primary-foreground/80">info@ggappraisals.com</span>
+                <span className="text-primary-foreground/80">jordan@ggappraisals.com</span>
               </div>
               <div className="flex items-start space-x-3">
                 <MapPin size={18} className="text-primary-foreground/60 mt-1" />
