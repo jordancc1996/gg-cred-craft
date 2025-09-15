@@ -1,9 +1,41 @@
-import { TrendingUp, TrendingDown, Home, MapPin, DollarSign, Calendar } from "lucide-react";
+import { TrendingUp, TrendingDown, Home, MapPin, DollarSign, Calendar, Edit3, Plus } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { Textarea } from "@/components/ui/textarea";
+import { useState } from "react";
 
 const MarketInsights = () => {
+  const [blogPosts, setBlogPosts] = useState([
+    {
+      id: 1,
+      title: "Phoenix Market Update: Strong Growth Continues",
+      content: "The Phoenix real estate market continues to show strong performance with steady price appreciation and low inventory levels...",
+      date: "2024-01-15",
+      author: "Market Analysis Team"
+    }
+  ]);
+  
+  const [newPost, setNewPost] = useState({
+    title: "",
+    content: ""
+  });
+
+  const handleCreatePost = () => {
+    if (newPost.title && newPost.content) {
+      const post = {
+        id: Date.now(),
+        title: newPost.title,
+        content: newPost.content,
+        date: new Date().toISOString().split('T')[0],
+        author: "Market Analysis Team"
+      };
+      setBlogPosts([post, ...blogPosts]);
+      setNewPost({ title: "", content: "" });
+    }
+  };
   const phoenixData = {
     medianPrice: "$485,000",
     priceChange: "+8.2%",
@@ -113,10 +145,11 @@ const MarketInsights = () => {
           </div>
 
           <Tabs defaultValue="overview" className="w-full">
-            <TabsList className="grid w-full grid-cols-3 mb-8">
+            <TabsList className="grid w-full grid-cols-4 mb-8">
               <TabsTrigger value="overview">Market Overview</TabsTrigger>
               <TabsTrigger value="trends">Trends & Analysis</TabsTrigger>
               <TabsTrigger value="forecast">Forecast</TabsTrigger>
+              <TabsTrigger value="blog">Blog Posts</TabsTrigger>
             </TabsList>
 
             <TabsContent value="overview">
@@ -245,6 +278,60 @@ const MarketInsights = () => {
                     </div>
                   </CardContent>
                 </Card>
+              </div>
+            </TabsContent>
+
+            <TabsContent value="blog">
+              <div className="space-y-8">
+                <Card className="border-0 bg-background shadow-elegant">
+                  <CardHeader>
+                    <CardTitle className="heading-md flex items-center gap-2">
+                      <Edit3 className="w-5 h-5 text-primary" />
+                      Create New Blog Post
+                    </CardTitle>
+                  </CardHeader>
+                  <CardContent className="space-y-4">
+                    <div>
+                      <label className="text-sm font-medium mb-2 block">Post Title</label>
+                      <Input
+                        placeholder="Enter blog post title..."
+                        value={newPost.title}
+                        onChange={(e) => setNewPost({ ...newPost, title: e.target.value })}
+                      />
+                    </div>
+                    <div>
+                      <label className="text-sm font-medium mb-2 block">Content</label>
+                      <Textarea
+                        placeholder="Write your market insights blog post content here..."
+                        rows={8}
+                        value={newPost.content}
+                        onChange={(e) => setNewPost({ ...newPost, content: e.target.value })}
+                      />
+                    </div>
+                    <Button onClick={handleCreatePost} className="btn-luxury flex items-center gap-2">
+                      <Plus className="w-4 h-4" />
+                      Publish Post
+                    </Button>
+                  </CardContent>
+                </Card>
+
+                <div className="space-y-6">
+                  <h3 className="heading-md">Recent Blog Posts</h3>
+                  {blogPosts.map((post) => (
+                    <Card key={post.id} className="border-0 bg-background shadow-elegant">
+                      <CardHeader>
+                        <div className="flex justify-between items-start">
+                          <CardTitle className="heading-sm">{post.title}</CardTitle>
+                          <Badge variant="secondary">{post.date}</Badge>
+                        </div>
+                        <p className="text-sm text-muted-foreground">By {post.author}</p>
+                      </CardHeader>
+                      <CardContent>
+                        <p className="text-muted-foreground">{post.content}</p>
+                      </CardContent>
+                    </Card>
+                  ))}
+                </div>
               </div>
             </TabsContent>
           </Tabs>
