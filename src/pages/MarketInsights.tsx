@@ -3,6 +3,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Button } from "@/components/ui/button";
+import { Link } from "react-router-dom";
 
 const MarketInsights = () => {
   const blogPosts = [
@@ -357,10 +358,12 @@ const MarketInsights = () => {
                                 <span>{featuredPost?.readTime}</span>
                               </div>
                             </div>
-                            <Button variant="outline" className="group">
-                              Read More
-                              <ArrowRight className="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1" />
-                            </Button>
+                            <Link to={`/blog/${featuredPost?.id}`}>
+                              <Button variant="outline" className="group">
+                                Read More
+                                <ArrowRight className="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1" />
+                              </Button>
+                            </Link>
                           </div>
                         </div>
                       );
@@ -394,9 +397,11 @@ const MarketInsights = () => {
                               <span>•</span>
                               <span>{post.readTime}</span>
                             </div>
-                            <Button variant="ghost" size="sm" className="text-primary hover:text-primary-dark">
-                              Read More <ArrowRight className="w-3 h-3 ml-1" />
-                            </Button>
+                            <Link to={`/blog/${post.id}`}>
+                              <Button variant="ghost" size="sm" className="text-primary hover:text-primary-dark">
+                                Read More <ArrowRight className="w-3 h-3 ml-1" />
+                              </Button>
+                            </Link>
                           </div>
                         </CardContent>
                       </Card>
