@@ -1,14 +1,11 @@
-import { TrendingUp, TrendingDown, Home, MapPin, DollarSign, Calendar, Edit3, Plus, Clock, ArrowRight } from "lucide-react";
+import { TrendingUp, TrendingDown, Home, MapPin, DollarSign, Calendar, Clock, ArrowRight } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
-import { Textarea } from "@/components/ui/textarea";
-import { useState } from "react";
 
 const MarketInsights = () => {
-  const [blogPosts, setBlogPosts] = useState([
+  const blogPosts = [
     {
       id: 1,
       title: "Phoenix Market Outlook: Strong Growth Expected Through 2024",
@@ -30,31 +27,52 @@ const MarketInsights = () => {
       author: "Investment Research Team",
       featured: false,
       image: "/api/placeholder/400/300"
+    },
+    {
+      id: 3,
+      title: "Interest Rate Impact: What Rising Rates Mean for Real Estate Investments",
+      excerpt: "Expert analysis on how changing interest rates affect property valuations and investment strategies in today's market.",
+      content: "As interest rates continue to fluctuate, real estate investors must adapt their strategies to maintain profitability. Recent data shows that while higher rates initially slow market activity, they also create opportunities for cash buyers and long-term investors...",
+      date: "December 8, 2024",
+      readTime: "7 min read",
+      author: "Financial Analysis Team",
+      featured: false,
+      image: "/api/placeholder/400/300"
+    },
+    {
+      id: 4,
+      title: "Commercial Real Estate Trends: Office to Residential Conversions on the Rise",
+      excerpt: "How changing work patterns are reshaping commercial real estate and creating new investment opportunities.",
+      content: "The shift to remote work has fundamentally altered the commercial real estate landscape. Many investors are now looking at office-to-residential conversions as a viable investment strategy, particularly in urban cores...",
+      date: "December 5, 2024",
+      readTime: "9 min read",
+      author: "Commercial Analysis Team",
+      featured: false,
+      image: "/api/placeholder/400/300"
+    },
+    {
+      id: 5,
+      title: "First-Time Buyer Programs: Navigating Government Assistance in 2024",
+      excerpt: "Complete guide to federal and state programs helping first-time homebuyers enter the market.",
+      content: "First-time homebuyer programs continue to evolve, with new initiatives launched in 2024 to help address affordability concerns. From down payment assistance to favorable loan terms, these programs are making homeownership more accessible...",
+      date: "December 3, 2024",
+      readTime: "5 min read",
+      author: "Policy Research Team",
+      featured: false,
+      image: "/api/placeholder/400/300"
+    },
+    {
+      id: 6,
+      title: "Luxury Market Insights: High-End Properties Maintain Resilience",
+      excerpt: "Analysis of the luxury real estate segment and why premium properties continue to attract investors.",
+      content: "The luxury real estate market has shown remarkable resilience despite economic uncertainties. Properties above the $1 million threshold continue to see strong demand, particularly from international buyers and high-net-worth individuals seeking tangible assets...",
+      date: "November 30, 2024",
+      readTime: "8 min read",
+      author: "Luxury Market Team",
+      featured: false,
+      image: "/api/placeholder/400/300"
     }
-  ]);
-  
-  const [newPost, setNewPost] = useState({
-    title: "",
-    content: ""
-  });
-
-  const handleCreatePost = () => {
-    if (newPost.title && newPost.content) {
-      const post = {
-        id: Date.now(),
-        title: newPost.title,
-        excerpt: newPost.content.substring(0, 150) + "...",
-        content: newPost.content,
-        date: new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' }),
-        readTime: Math.ceil(newPost.content.split(' ').length / 200) + " min read",
-        author: "Market Analysis Team",
-        featured: false,
-        image: "/api/placeholder/400/300"
-      };
-      setBlogPosts([post, ...blogPosts]);
-      setNewPost({ title: "", content: "" });
-    }
-  };
+  ];
   const phoenixData = {
     medianPrice: "$485,000",
     priceChange: "+8.2%",
@@ -309,38 +327,6 @@ const MarketInsights = () => {
                     your real estate investment journey.
                   </p>
                 </div>
-
-                <Card className="border-0 bg-background shadow-elegant">
-                  <CardHeader>
-                    <CardTitle className="heading-md flex items-center gap-2">
-                      <Edit3 className="w-5 h-5 text-primary" />
-                      Create New Blog Post
-                    </CardTitle>
-                  </CardHeader>
-                  <CardContent className="space-y-4">
-                    <div>
-                      <label className="text-sm font-medium mb-2 block">Post Title</label>
-                      <Input
-                        placeholder="Enter blog post title..."
-                        value={newPost.title}
-                        onChange={(e) => setNewPost({ ...newPost, title: e.target.value })}
-                      />
-                    </div>
-                    <div>
-                      <label className="text-sm font-medium mb-2 block">Content</label>
-                      <Textarea
-                        placeholder="Write your market insights blog post content here..."
-                        rows={8}
-                        value={newPost.content}
-                        onChange={(e) => setNewPost({ ...newPost, content: e.target.value })}
-                      />
-                    </div>
-                    <Button onClick={handleCreatePost} className="btn-luxury flex items-center gap-2">
-                      <Plus className="w-4 h-4" />
-                      Publish Post
-                    </Button>
-                  </CardContent>
-                </Card>
 
                 {/* Featured Post */}
                 {blogPosts.find(post => post.featured) && (
