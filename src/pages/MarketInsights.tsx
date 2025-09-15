@@ -42,12 +42,12 @@ const MarketInsights = () => {
     },
     {
       id: 4,
-      title: "Commercial Real Estate Trends: Office to Residential Conversions on the Rise",
-      excerpt: "How changing work patterns are reshaping commercial real estate and creating new investment opportunities.",
-      content: "The shift to remote work has fundamentally altered the commercial real estate landscape. Many investors are now looking at office-to-residential conversions as a viable investment strategy, particularly in urban cores...",
+      title: "Home Appraisal Process: What Every Homeowner Should Know",
+      excerpt: "Complete guide to residential appraisals, from preparation to understanding your appraisal report and factors that affect home value.",
+      content: "Understanding the home appraisal process is crucial for homeowners, whether you're buying, selling, refinancing, or simply curious about your property's value...",
       date: "December 5, 2024",
-      readTime: "9 min read",
-      author: "Commercial Analysis Team",
+      readTime: "7 min read",
+      author: "Residential Appraisal Team",
       featured: false,
       image: "/api/placeholder/400/300"
     },
