@@ -8,14 +8,14 @@ const Contact = () => {
     {
       icon: Phone,
       title: "Phone",
-      primary: "(555) 123-4567",
+      primary: "(267) 632-3162",
       secondary: "Call for immediate assistance",
       description: "Speak directly with our appraisal team for questions about your property valuation needs."
     },
     {
       icon: Mail,
       title: "Email",
-      primary: "info@ggappraisals.com",
+      primary: "jordan@ggappraisals.com",
       secondary: "Professional inquiries welcome",
       description: "Send us detailed information about your appraisal requirements for a comprehensive response."
     },
@@ -199,7 +199,7 @@ const Contact = () => {
             </NavLink>
             <Button className="btn-luxury-ghost text-primary-foreground hover:border-primary-foreground">
               <Phone className="w-4 h-4 mr-2" />
-              Call (555) 123-4567
+              Call (267) 632-3162
             </Button>
           </div>
         </div>
