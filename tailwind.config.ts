@@ -68,6 +68,11 @@ export default {
           ring: "hsl(var(--sidebar-ring))",
         },
       },
+      boxShadow: {
+        subtle: "var(--shadow-subtle)",
+        elegant: "var(--shadow-elegant)",
+        luxury: "var(--shadow-luxury)",
+      },
       borderRadius: {
         lg: "var(--radius)",
         md: "calc(var(--radius) - 2px)",
