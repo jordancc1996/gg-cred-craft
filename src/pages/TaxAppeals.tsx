@@ -1,0 +1,220 @@
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import { NavLink } from "react-router-dom";
+import { Calculator, FileText, TrendingDown, Clock, CheckCircle, DollarSign } from "lucide-react";
+
+const TaxAppeals = () => {
+  const appealProcess = [
+    {
+      step: "1",
+      title: "Property Assessment Review",
+      description: "We analyze your current property tax assessment and compare it to similar properties in your area."
+    },
+    {
+      step: "2", 
+      title: "Market Analysis",
+      description: "Our certified appraisers conduct a comprehensive market analysis to determine your property's true value."
+    },
+    {
+      step: "3",
+      title: "Appeal Preparation",
+      description: "We prepare all necessary documentation and evidence to support your tax appeal case."
+    },
+    {
+      step: "4",
+      title: "Filing & Representation",
+      description: "We file your appeal and provide professional representation throughout the process."
+    }
+  ];
+
+  const benefits = [
+    {
+      icon: <DollarSign className="w-8 h-8 text-primary" />,
+      title: "Potential Tax Savings",
+      description: "Reduce your annual property tax burden with a successful appeal"
+    },
+    {
+      icon: <Calculator className="w-8 h-8 text-primary" />,
+      title: "Accurate Valuation",
+      description: "Ensure your property is assessed at its fair market value"
+    },
+    {
+      icon: <CheckCircle className="w-8 h-8 text-primary" />,
+      title: "Professional Expertise",
+      description: "Certified appraisers with extensive tax appeal experience"
+    },
+    {
+      icon: <Clock className="w-8 h-8 text-primary" />,
+      title: "Timely Process",
+      description: "We handle all deadlines and ensure timely filing of your appeal"
+    }
+  ];
+
+  return (
+    <div className="min-h-screen">
+      {/* Hero Section */}
+      <section className="bg-gradient-to-br from-primary/10 via-background to-secondary/5 py-20">
+        <div className="container-luxury">
+          <div className="text-center max-w-4xl mx-auto">
+            <h1 className="heading-xl mb-6">
+              Real Estate Tax Appeals
+            </h1>
+            <p className="text-xl text-muted-foreground mb-8 leading-relaxed">
+              Challenge your property tax assessment with professional appraisal support. 
+              Our certified appraisers help property owners reduce their tax burden through 
+              accurate valuations and expert representation.
+            </p>
+            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+              <NavLink to="/request">
+                <Button size="lg" className="btn-luxury">
+                  Start Your Appeal
+                </Button>
+              </NavLink>
+              <NavLink to="/contact">
+                <Button variant="outline" size="lg">
+                  Free Consultation
+                </Button>
+              </NavLink>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Benefits Section */}
+      <section className="py-20 bg-background">
+        <div className="container-luxury">
+          <div className="text-center mb-16">
+            <h2 className="heading-lg mb-4">Why Appeal Your Property Tax Assessment?</h2>
+            <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
+              Property tax assessments don't always reflect true market value. Our expert appraisers 
+              help you challenge overvaluations and potentially save thousands annually.
+            </p>
+          </div>
+          
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+            {benefits.map((benefit, index) => (
+              <Card key={index} className="text-center hover:shadow-lg transition-shadow">
+                <CardHeader>
+                  <div className="flex justify-center mb-4">
+                    {benefit.icon}
+                  </div>
+                  <CardTitle className="text-lg">{benefit.title}</CardTitle>
+                </CardHeader>
+                <CardContent>
+                  <p className="text-muted-foreground">{benefit.description}</p>
+                </CardContent>
+              </Card>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Process Section */}
+      <section className="py-20 bg-muted/30">
+        <div className="container-luxury">
+          <div className="text-center mb-16">
+            <h2 className="heading-lg mb-4">Our Tax Appeal Process</h2>
+            <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
+              We handle every aspect of your property tax appeal, from initial assessment 
+              to final resolution.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+            {appealProcess.map((process, index) => (
+              <Card key={index} className="relative">
+                <CardHeader>
+                  <div className="w-12 h-12 bg-primary text-primary-foreground rounded-full flex items-center justify-center text-xl font-bold mb-4">
+                    {process.step}
+                  </div>
+                  <CardTitle className="text-lg">{process.title}</CardTitle>
+                </CardHeader>
+                <CardContent>
+                  <p className="text-muted-foreground">{process.description}</p>
+                </CardContent>
+              </Card>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* When to Appeal Section */}
+      <section className="py-20 bg-background">
+        <div className="container-luxury">
+          <div className="grid lg:grid-cols-2 gap-12 items-center">
+            <div>
+              <h2 className="heading-lg mb-6">When Should You Consider a Tax Appeal?</h2>
+              <div className="space-y-6">
+                <div className="flex items-start space-x-4">
+                  <TrendingDown className="w-6 h-6 text-primary mt-1 flex-shrink-0" />
+                  <div>
+                    <h3 className="font-semibold mb-2">Property Values Have Declined</h3>
+                    <p className="text-muted-foreground">If market conditions have caused property values in your area to decrease since your last assessment.</p>
+                  </div>
+                </div>
+                <div className="flex items-start space-x-4">
+                  <FileText className="w-6 h-6 text-primary mt-1 flex-shrink-0" />
+                  <div>
+                    <h3 className="font-semibold mb-2">Assessment Seems High</h3>
+                    <p className="text-muted-foreground">Your assessed value appears higher than similar properties in your neighborhood.</p>
+                  </div>
+                </div>
+                <div className="flex items-start space-x-4">
+                  <Calculator className="w-6 h-6 text-primary mt-1 flex-shrink-0" />
+                  <div>
+                    <h3 className="font-semibold mb-2">Property Condition Issues</h3>
+                    <p className="text-muted-foreground">Physical damage, outdated systems, or other factors that negatively impact your property's value.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <Card className="bg-primary/5 border-primary/20">
+              <CardHeader>
+                <CardTitle className="text-primary">Success Statistics</CardTitle>
+              </CardHeader>
+              <CardContent className="space-y-4">
+                <div className="text-center">
+                  <div className="text-3xl font-bold text-primary mb-2">75%</div>
+                  <p className="text-sm text-muted-foreground">Success rate for our tax appeals</p>
+                </div>
+                <div className="text-center">
+                  <div className="text-3xl font-bold text-primary mb-2">$2,500</div>
+                  <p className="text-sm text-muted-foreground">Average annual savings</p>
+                </div>
+                <div className="text-center">
+                  <div className="text-3xl font-bold text-primary mb-2">30 Days</div>
+                  <p className="text-sm text-muted-foreground">Average processing time</p>
+                </div>
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+      </section>
+
+      {/* CTA Section */}
+      <section className="py-20 bg-primary text-primary-foreground">
+        <div className="container-luxury text-center">
+          <h2 className="heading-lg mb-4">Ready to Challenge Your Property Tax Assessment?</h2>
+          <p className="text-xl mb-8 opacity-90 max-w-3xl mx-auto">
+            Don't overpay on property taxes. Let our certified appraisers help you get 
+            the fair assessment you deserve.
+          </p>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <NavLink to="/request">
+              <Button size="lg" variant="secondary">
+                Request Tax Appeal Appraisal
+              </Button>
+            </NavLink>
+            <NavLink to="/contact">
+              <Button size="lg" variant="outline" className="border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-primary">
+                Schedule Consultation
+              </Button>
+            </NavLink>
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+};
+
+export default TaxAppeals;
