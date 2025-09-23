@@ -1,9 +1,68 @@
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
 import { NavLink } from "react-router-dom";
-import { Calculator, FileText, TrendingDown, Clock, CheckCircle, DollarSign } from "lucide-react";
+import { Calculator, FileText, TrendingDown, Clock, CheckCircle, DollarSign, Download } from "lucide-react";
+import { useState } from "react";
+import { useToast } from "@/hooks/use-toast";
 
 const TaxAppeals = () => {
+  const { toast } = useToast();
+  const [email, setEmail] = useState("");
+  const [isSubmitting, setIsSubmitting] = useState(false);
+
+  const handleEmailSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    
+    if (!email) {
+      toast({
+        title: "Error",
+        description: "Please enter your email address",
+        variant: "destructive",
+      });
+      return;
+    }
+
+    setIsSubmitting(true);
+    
+    try {
+      const response = await fetch("https://formcarry.com/s/kTs2MVrCcU9", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({
+          email,
+          form_type: "Philadelphia Tax Appeal Guide Download",
+          page: "Tax Appeals",
+        }),
+      });
+
+      if (response.ok) {
+        toast({
+          title: "Success!",
+          description: "Redirecting you to the Philadelphia Tax Appeal Guide...",
+        });
+        
+        // Redirect to the guide after a short delay
+        setTimeout(() => {
+          window.open("https://philly-tax-appeal-guide.lovable.app/", "_blank");
+        }, 1000);
+        
+        setEmail("");
+      } else {
+        throw new Error("Failed to submit");
+      }
+    } catch (error) {
+      toast({
+        title: "Error",
+        description: "Failed to submit. Please try again.",
+        variant: "destructive",
+      });
+    } finally {
+      setIsSubmitting(false);
+    }
+  };
   const appealProcess = [
     {
       step: "1",
@@ -134,6 +193,49 @@ const TaxAppeals = () => {
                 </CardContent>
               </Card>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Email Capture Section for Philadelphia Guide */}
+      <section className="py-20 bg-primary/5">
+        <div className="container-luxury">
+          <div className="max-w-4xl mx-auto text-center">
+            <div className="mb-8">
+              <Download className="w-16 h-16 text-primary mx-auto mb-6" />
+              <h2 className="heading-lg mb-4">Free Philadelphia Tax Appeal Guide</h2>
+              <p className="text-lg text-muted-foreground mb-8">
+                Get our comprehensive guide specifically for Philadelphia property owners. 
+                Learn the local process, deadlines, and strategies for successful tax appeals.
+              </p>
+            </div>
+            
+            <Card className="max-w-md mx-auto">
+              <CardHeader>
+                <CardTitle>Download Your Free Guide</CardTitle>
+                <CardDescription>
+                  Enter your email to instantly access the Philadelphia Tax Appeal Guide
+                </CardDescription>
+              </CardHeader>
+              <CardContent>
+                <form onSubmit={handleEmailSubmit} className="space-y-4">
+                  <Input
+                    type="email"
+                    placeholder="Enter your email address"
+                    value={email}
+                    onChange={(e) => setEmail(e.target.value)}
+                    required
+                  />
+                  <Button 
+                    type="submit" 
+                    className="w-full btn-luxury" 
+                    disabled={isSubmitting}
+                  >
+                    {isSubmitting ? "Sending..." : "Get Free Guide"}
+                  </Button>
+                </form>
+              </CardContent>
+            </Card>
           </div>
         </div>
       </section>
