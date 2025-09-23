@@ -301,15 +301,10 @@ const TaxAppeals = () => {
             Don't overpay on property taxes. Let our certified appraisers help you get 
             the fair assessment you deserve.
           </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+          <div className="flex justify-center">
             <NavLink to="/request">
               <Button size="lg" variant="secondary">
                 Request Tax Appeal Appraisal
-              </Button>
-            </NavLink>
-            <NavLink to="/contact">
-              <Button size="lg" variant="outline" className="border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-primary">
-                Schedule Consultation
               </Button>
             </NavLink>
           </div>
