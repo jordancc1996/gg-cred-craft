@@ -10,6 +10,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "@/components/ui/form";
 import { useToast } from "@/hooks/use-toast";
 import { Clock, Shield, CheckCircle } from "lucide-react";
+import requestHeroBg from "@/assets/request-hero-bg.jpg";
 
 const formSchema = z.object({
   name: z.string().min(2, "Name must be at least 2 characters"),
@@ -121,11 +122,15 @@ const Request = () => {
   return (
     <div className="min-h-screen">
       {/* Header Section */}
-      <section className="section-padding bg-luxury-cream">
-        <div className="container-luxury">
+      <section 
+        className="section-padding relative bg-cover bg-center bg-no-repeat"
+        style={{ backgroundImage: `url(${requestHeroBg})` }}
+      >
+        <div className="absolute inset-0 bg-black/50"></div>
+        <div className="container-luxury relative z-10">
           <div className="max-w-4xl mx-auto text-center">
-            <h1 className="heading-xl mb-6">Request Your Professional Appraisal</h1>
-            <p className="body-lg text-muted-foreground mb-8">
+            <h1 className="heading-xl mb-6 text-white">Request Your Professional Appraisal</h1>
+            <p className="body-lg text-white/90 mb-8">
               Complete the form below to request your property appraisal. We'll contact you 
               within 24 hours to discuss your needs and schedule the inspection.
             </p>
