@@ -2,6 +2,7 @@ import { NavLink } from "react-router-dom";
 import { Phone, Mail, MapPin, MessageCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import contactHeroBg from "@/assets/contact-hero-bg.jpg";
 
 const Contact = () => {
   const contactMethods = [
@@ -44,11 +45,15 @@ const Contact = () => {
   return (
     <div className="min-h-screen">
       {/* Header Section */}
-      <section className="section-padding bg-luxury-cream">
-        <div className="container-luxury">
+      <section 
+        className="section-padding relative bg-cover bg-center bg-no-repeat"
+        style={{ backgroundImage: `url(${contactHeroBg})` }}
+      >
+        <div className="absolute inset-0 bg-black/60"></div>
+        <div className="container-luxury relative z-10">
           <div className="max-w-4xl mx-auto text-center">
-            <h1 className="heading-xl mb-6">Contact GG Appraisals</h1>
-            <p className="body-lg text-muted-foreground mb-8">
+            <h1 className="heading-xl mb-6 text-white">Contact GG Appraisals</h1>
+            <p className="body-lg text-white/90 mb-8">
               Ready to get your property appraised? Contact our professional team today. 
               We're here to answer your questions and provide expert guidance on all 
               your appraisal needs.
