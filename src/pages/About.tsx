@@ -1,6 +1,6 @@
 import { Shield, Award, MapPin, Users } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
-import aboutHeroBg from "@/assets/about-hero-bg.jpg";
+import aboutHeroBg from "@/assets/about-hero-house.jpg";
 
 const About = () => {
   const highlights = [
