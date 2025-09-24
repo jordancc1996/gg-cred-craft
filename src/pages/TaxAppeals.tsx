@@ -128,15 +128,10 @@ const TaxAppeals = () => {
               Our certified appraisers help property owners reduce their tax burden through 
               accurate valuations and expert representation.
             </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <div className="flex justify-center">
               <NavLink to="/request">
                 <Button size="lg" className="btn-luxury">
                   Start Your Appeal
-                </Button>
-              </NavLink>
-              <NavLink to="/contact">
-                <Button variant="outline" size="lg" className="border-white text-white hover:bg-white hover:text-primary">
-                  Free Consultation
                 </Button>
               </NavLink>
             </div>
