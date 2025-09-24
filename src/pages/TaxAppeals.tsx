@@ -5,6 +5,7 @@ import { NavLink } from "react-router-dom";
 import { Calculator, FileText, TrendingDown, Clock, CheckCircle, DollarSign, Download } from "lucide-react";
 import { useState } from "react";
 import { useToast } from "@/hooks/use-toast";
+import taxAppealsHeroBg from "@/assets/tax-appeals-hero-bg.jpg";
 
 const TaxAppeals = () => {
   const { toast } = useToast();
@@ -112,13 +113,17 @@ const TaxAppeals = () => {
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
-      <section className="bg-gradient-to-br from-primary/10 via-background to-secondary/5 py-20">
-        <div className="container-luxury">
+      <section 
+        className="py-20 relative bg-cover bg-center bg-no-repeat"
+        style={{ backgroundImage: `url(${taxAppealsHeroBg})` }}
+      >
+        <div className="absolute inset-0 bg-black/60"></div>
+        <div className="container-luxury relative z-10">
           <div className="text-center max-w-4xl mx-auto">
-            <h1 className="heading-xl mb-6">
+            <h1 className="heading-xl mb-6 text-white">
               Real Estate Tax Appeals
             </h1>
-            <p className="text-xl text-muted-foreground mb-8 leading-relaxed">
+            <p className="text-xl text-white/90 mb-8 leading-relaxed">
               Challenge your property tax assessment with professional appraisal support. 
               Our certified appraisers help property owners reduce their tax burden through 
               accurate valuations and expert representation.
@@ -130,7 +135,7 @@ const TaxAppeals = () => {
                 </Button>
               </NavLink>
               <NavLink to="/contact">
-                <Button variant="outline" size="lg">
+                <Button variant="outline" size="lg" className="border-white text-white hover:bg-white hover:text-primary">
                   Free Consultation
                 </Button>
               </NavLink>
