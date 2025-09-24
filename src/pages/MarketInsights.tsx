@@ -4,6 +4,7 @@ import { Badge } from "@/components/ui/badge";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
+import marketInsightsHeroBg from "@/assets/market-insights-hero-bg.jpg";
 
 const MarketInsights = () => {
   const blogPosts = [
@@ -170,17 +171,28 @@ const MarketInsights = () => {
   );
 
   return (
-    <div className="min-h-screen bg-luxury-cream">
-      <div className="section-padding">
-        <div className="container-luxury">
+    <div className="min-h-screen">
+      {/* Hero Section */}
+      <section 
+        className="section-padding relative bg-cover bg-center bg-no-repeat"
+        style={{ backgroundImage: `url(${marketInsightsHeroBg})` }}
+      >
+        <div className="absolute inset-0 bg-black/40"></div>
+        <div className="container-luxury relative z-10">
           <div className="text-center mb-12">
-            <h1 className="heading-xl mb-6">Market Insights</h1>
-            <p className="body-lg text-muted-foreground max-w-3xl mx-auto">
+            <h1 className="heading-xl mb-6 text-white">Market Insights</h1>
+            <p className="body-lg text-white/90 max-w-3xl mx-auto">
               Stay informed with the latest real estate market data and trends in Phoenix, Arizona 
               and Philadelphia, Pennsylvania. Our market insights help you make informed decisions 
               about property valuations and investments.
             </p>
           </div>
+        </div>
+      </section>
+
+      {/* Main Content */}
+      <section className="section-padding bg-luxury-cream">
+        <div className="container-luxury">
 
           <Tabs defaultValue="overview" className="w-full">
             <TabsList className="grid w-full grid-cols-4 mb-8">
@@ -424,7 +436,7 @@ const MarketInsights = () => {
             </div>
           </div>
         </div>
-      </div>
+      </section>
     </div>
   );
 };
