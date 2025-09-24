@@ -1,5 +1,6 @@
 import { Shield, Award, MapPin, Users } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
+import aboutHeroBg from "@/assets/about-hero-bg.jpg";
 
 const About = () => {
   const highlights = [
@@ -41,11 +42,15 @@ const About = () => {
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
-      <section className="section-padding bg-luxury-cream">
-        <div className="container-luxury">
+      <section 
+        className="section-padding relative bg-cover bg-center bg-no-repeat"
+        style={{ backgroundImage: `url(${aboutHeroBg})` }}
+      >
+        <div className="absolute inset-0 bg-black/50"></div>
+        <div className="container-luxury relative z-10">
           <div className="max-w-4xl mx-auto text-center">
-            <h1 className="heading-xl mb-6">About GG Appraisals</h1>
-            <p className="body-lg text-muted-foreground mb-8">
+            <h1 className="heading-xl mb-6 text-white">About GG Appraisals</h1>
+            <p className="body-lg text-white/90 mb-8">
               We are professional residential appraisers committed to providing 
               fast, accurate, and credible property valuations across Pennsylvania 
               and Arizona. Our expertise serves homeowners, real estate professionals, 
