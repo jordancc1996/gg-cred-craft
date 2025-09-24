@@ -284,8 +284,8 @@ const TaxAppeals = () => {
                   <p className="text-sm text-muted-foreground">Average annual savings</p>
                 </div>
                 <div className="text-center">
-                  <div className="text-3xl font-bold text-primary mb-2">30 Days</div>
-                  <p className="text-sm text-muted-foreground">Average processing time</p>
+                  <div className="text-3xl font-bold text-primary mb-2">24-48 Hours</div>
+                  <p className="text-sm text-muted-foreground">Appraisal turnaround time</p>
                 </div>
               </CardContent>
             </Card>
