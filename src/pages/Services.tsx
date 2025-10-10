@@ -3,6 +3,7 @@ import { Home, Scale, TrendingUp, Briefcase, Clock, CheckCircle } from "lucide-r
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import servicesHeroBg from "@/assets/services-hero-bg.jpg";
+import SEO from "@/components/SEO";
 
 const Services = () => {
   const services = [
@@ -88,8 +89,70 @@ const Services = () => {
     }
   ];
 
+  const schema = {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Real Estate Appraisal Services",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "GG Appraisals",
+      "telephone": "(267) 632-3162",
+      "email": "jordan@ggappraisals.com"
+    },
+    "areaServed": [
+      {
+        "@type": "State",
+        "name": "Pennsylvania"
+      },
+      {
+        "@type": "State",
+        "name": "Arizona"
+      }
+    ],
+    "offers": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Residential Appraisals",
+          "description": "Comprehensive property valuations for single-family homes, condominiums, and townhomes"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Divorce & Estate Valuations",
+          "description": "Court-admissible appraisals for legal proceedings and estate settlements"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Pre-Listing Appraisals",
+          "description": "Strategic property valuations to help sellers price homes competitively"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Mortgage Support for Investors",
+          "description": "Specialized appraisal services for real estate investors and mortgage professionals"
+        }
+      }
+    ]
+  };
+
   return (
     <div className="min-h-screen">
+      <SEO
+        title="Professional Appraisal Services - Residential, Divorce & Estate Valuations"
+        description="Expert real estate appraisal services in PA & AZ. Residential appraisals, divorce & estate valuations, pre-listing appraisals, and mortgage support for investors. Fast 2-3 day turnaround. Licensed and insured appraisers."
+        canonical="/services"
+        schema={schema}
+      />
       {/* Hero Section */}
       <section 
         className="section-padding relative bg-cover bg-center bg-no-repeat"

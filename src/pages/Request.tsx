@@ -11,6 +11,7 @@ import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "
 import { useToast } from "@/hooks/use-toast";
 import { Clock, Shield, CheckCircle } from "lucide-react";
 import requestHeroBg from "@/assets/request-hero-bg.jpg";
+import SEO from "@/components/SEO";
 
 const formSchema = z.object({
   name: z.string().min(2, "Name must be at least 2 characters"),
@@ -121,6 +122,11 @@ const Request = () => {
 
   return (
     <div className="min-h-screen">
+      <SEO
+        title="Request Your Professional Appraisal"
+        description="Request a professional property appraisal in Pennsylvania or Arizona. Fast turnaround, licensed appraisers, and accurate valuations. Complete our simple form to get started today."
+        canonical="/request"
+      />
       {/* Header Section */}
       <section 
         className="section-padding relative bg-cover bg-center bg-no-repeat"

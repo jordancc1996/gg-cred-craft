@@ -5,6 +5,7 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 import marketInsightsHeroBg from "@/assets/market-insights-hero-bg.jpg";
+import SEO from "@/components/SEO";
 
 const MarketInsights = () => {
   const blogPosts = [
@@ -170,8 +171,37 @@ const MarketInsights = () => {
     </Card>
   );
 
+  const schema = {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Real Estate Market Insights - PA & AZ",
+    "description": "Latest real estate market data, trends, and analysis for Phoenix, Arizona and Philadelphia, Pennsylvania",
+    "publisher": {
+      "@type": "Organization",
+      "name": "GG Appraisals",
+      "telephone": "(267) 632-3162",
+      "email": "jordan@ggappraisals.com"
+    },
+    "about": [
+      {
+        "@type": "Place",
+        "name": "Phoenix, Arizona"
+      },
+      {
+        "@type": "Place",
+        "name": "Philadelphia, Pennsylvania"
+      }
+    ]
+  };
+
   return (
     <div className="min-h-screen">
+      <SEO
+        title="Real Estate Market Insights - Phoenix AZ & Philadelphia PA"
+        description="Current real estate market data and trends for Phoenix, Arizona and Philadelphia, Pennsylvania. Expert market analysis, price forecasts, and investment insights from certified appraisers. Stay informed about property values and market conditions."
+        canonical="/market-insights"
+        schema={schema}
+      />
       {/* Hero Section */}
       <section 
         className="section-padding relative bg-cover bg-center bg-no-repeat"

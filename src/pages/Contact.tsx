@@ -3,6 +3,7 @@ import { Phone, Mail, MapPin, MessageCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import contactHeroBg from "@/assets/contact-hero-bg.jpg";
+import SEO from "@/components/SEO";
 
 const Contact = () => {
   const contactMethods = [
@@ -42,8 +43,55 @@ const Contact = () => {
     }
   ];
 
+  const schema = {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "mainEntity": {
+      "@type": "LocalBusiness",
+      "name": "GG Appraisals",
+      "telephone": "(267) 632-3162",
+      "email": "jordan@ggappraisals.com",
+      "areaServed": [
+        {
+          "@type": "State",
+          "name": "Pennsylvania",
+          "containsPlace": [
+            {
+              "@type": "AdministrativeArea",
+              "name": "Philadelphia County"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Montgomery County"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Delaware County"
+            }
+          ]
+        },
+        {
+          "@type": "State",
+          "name": "Arizona",
+          "containsPlace": [
+            {
+              "@type": "AdministrativeArea",
+              "name": "Maricopa County"
+            }
+          ]
+        }
+      ]
+    }
+  };
+
   return (
     <div className="min-h-screen">
+      <SEO
+        title="Contact GG Appraisals - Property Appraisal Services in PA & AZ"
+        description="Contact GG Appraisals for professional property appraisal services in Pennsylvania and Arizona. Call (267) 632-3162 or email jordan@ggappraisals.com. Fast turnaround, licensed appraisers serving Philadelphia, Montgomery, Delaware, and Maricopa counties."
+        canonical="/contact"
+        schema={schema}
+      />
       {/* Header Section */}
       <section 
         className="section-padding relative bg-cover bg-center bg-no-repeat"

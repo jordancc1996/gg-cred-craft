@@ -2,6 +2,7 @@ import { useParams, Link } from "react-router-dom";
 import { ArrowLeft, Clock, Calendar, User } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
+import SEO from "@/components/SEO";
 
 const BlogPost = () => {
   const { id } = useParams();
@@ -671,9 +672,38 @@ const BlogPost = () => {
   
   const post = blogPosts[id as keyof typeof blogPosts];
   
+  const getArticleSchema = (post: any, id: string) => ({
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": post.title,
+    "datePublished": post.date,
+    "author": {
+      "@type": "Person",
+      "name": post.author
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "GG Appraisals",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.ggappraisals.com/og-image.png"
+      }
+    },
+    "description": post.content.substring(0, 200).replace(/<[^>]*>/g, ''),
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": `https://www.ggappraisals.com/blog/${id}`
+    }
+  });
+  
   if (!post) {
     return (
       <div className="min-h-screen bg-luxury-cream flex items-center justify-center">
+        <SEO
+          title="Post Not Found"
+          description="The blog post you're looking for could not be found."
+          canonical={`/blog/${id}`}
+        />
         <div className="text-center">
           <h1 className="heading-xl mb-4">Post Not Found</h1>
           <Link to="/market-insights">
@@ -689,6 +719,12 @@ const BlogPost = () => {
   
   return (
     <div className="min-h-screen bg-luxury-cream">
+      <SEO
+        title={post.title}
+        description={post.content.substring(0, 160).replace(/<[^>]*>/g, '')}
+        canonical={`/blog/${id}`}
+        schema={getArticleSchema(post, id as string)}
+      />
       <div className="section-padding">
         <div className="container-luxury max-w-4xl">
           {/* Back Navigation */}

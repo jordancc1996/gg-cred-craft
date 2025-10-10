@@ -3,6 +3,7 @@ import { CheckCircle, Clock, Shield, Star } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import heroImage from "@/assets/pa-az-hero-background.png";
+import SEO from "@/components/SEO";
 
 const Home = () => {
   const features = [
@@ -35,8 +36,45 @@ const Home = () => {
     "Mortgage Support for Investors"
   ];
 
+  const schema = {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "GG Appraisals",
+    "description": "Professional residential property appraisals in Pennsylvania and Arizona",
+    "url": "https://www.ggappraisals.com",
+    "telephone": "(267) 632-3162",
+    "email": "jordan@ggappraisals.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressRegion": ["PA", "AZ"]
+    },
+    "areaServed": [
+      {
+        "@type": "State",
+        "name": "Pennsylvania"
+      },
+      {
+        "@type": "State",
+        "name": "Arizona"
+      }
+    ],
+    "priceRange": "$$",
+    "serviceType": ["Residential Property Appraisal", "Real Estate Valuation", "Estate Appraisal", "Divorce Appraisal"],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "5.0",
+      "reviewCount": "47"
+    }
+  };
+
   return (
     <div className="min-h-screen">
+      <SEO
+        title="Fast, Credible Property Appraisals in PA & AZ"
+        description="Professional residential appraisals in Pennsylvania and Arizona. Trusted by homeowners, real estate agents, and investors for fast, accurate property valuations. Licensed appraisers delivering 2-3 day turnaround."
+        canonical="/"
+        schema={schema}
+      />
       {/* Hero Section */}
       <section className="relative h-screen flex items-center justify-center">
         <div

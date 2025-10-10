@@ -1,6 +1,7 @@
 import { Shield, Award, MapPin, Users } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import aboutHeroBg from "@/assets/about-hero-house.jpg";
+import SEO from "@/components/SEO";
 
 const About = () => {
   const highlights = [
@@ -39,8 +40,53 @@ const About = () => {
     }
   ];
 
+  const schema = {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "GG Appraisals",
+    "description": "Professional residential appraisers committed to providing fast, accurate, and credible property valuations across Pennsylvania and Arizona",
+    "url": "https://www.ggappraisals.com/about",
+    "telephone": "(267) 632-3162",
+    "email": "jordan@ggappraisals.com",
+    "priceRange": "$$",
+    "areaServed": [
+      {
+        "@type": "State",
+        "name": "Pennsylvania"
+      },
+      {
+        "@type": "State",
+        "name": "Arizona"
+      }
+    ],
+    "hasCredential": [
+      {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "Professional License",
+        "recognizedBy": {
+          "@type": "Organization",
+          "name": "Pennsylvania State Board"
+        }
+      },
+      {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "Professional License",
+        "recognizedBy": {
+          "@type": "Organization",
+          "name": "Arizona Department of Real Estate"
+        }
+      }
+    ]
+  };
+
   return (
     <div className="min-h-screen">
+      <SEO
+        title="About GG Appraisals - Licensed Property Appraisers in PA & AZ"
+        description="Professional residential appraisers serving Pennsylvania and Arizona. Licensed, insured, and trusted by homeowners, real estate professionals, attorneys, and investors. Learn about our commitment to accuracy and exceptional service."
+        canonical="/about"
+        schema={schema}
+      />
       {/* Hero Section */}
       <section 
         className="section-padding relative bg-cover bg-center bg-no-repeat"

@@ -6,6 +6,7 @@ import { Calculator, FileText, TrendingDown, Clock, CheckCircle, DollarSign, Dow
 import { useState } from "react";
 import { useToast } from "@/hooks/use-toast";
 import taxAppealsHeroBg from "@/assets/tax-appeals-hero-bg.jpg";
+import SEO from "@/components/SEO";
 
 const TaxAppeals = () => {
   const { toast } = useToast();
@@ -110,8 +111,37 @@ const TaxAppeals = () => {
     }
   ];
 
+  const schema = {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Property Tax Appeal Services",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "GG Appraisals",
+      "telephone": "(267) 632-3162",
+      "email": "jordan@ggappraisals.com"
+    },
+    "areaServed": [
+      {
+        "@type": "State",
+        "name": "Pennsylvania"
+      },
+      {
+        "@type": "State",
+        "name": "Arizona"
+      }
+    ],
+    "description": "Professional property appraisal services for real estate tax appeals. Certified appraisers help property owners reduce their tax burden through accurate valuations and expert representation."
+  };
+
   return (
     <div className="min-h-screen">
+      <SEO
+        title="Real Estate Tax Appeals - Property Tax Assessment Services PA & AZ"
+        description="Challenge your property tax assessment with professional appraisal support. Certified appraisers in Pennsylvania and Arizona help reduce your tax burden through accurate valuations. 75% success rate. Free Philadelphia tax appeal guide available."
+        canonical="/tax-appeals"
+        schema={schema}
+      />
       {/* Hero Section */}
       <section 
         className="py-20 relative bg-cover bg-center bg-no-repeat"
