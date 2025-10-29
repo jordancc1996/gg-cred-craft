@@ -4,6 +4,9 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import servicesHeroBg from "@/assets/services-hero-bg.jpg";
 import SEO from "@/components/SEO";
+import Breadcrumb from "@/components/Breadcrumb";
+import RelatedContent from "@/components/RelatedContent";
+import InternalLink from "@/components/InternalLink";
 
 const Services = () => {
   const services = [
@@ -89,6 +92,24 @@ const Services = () => {
     }
   ];
 
+  const relatedLinks = [
+    {
+      title: "About Our Team",
+      description: "Meet our licensed appraisers with over 20 years of experience in residential property valuations.",
+      href: "/about"
+    },
+    {
+      title: "Request Appraisal",
+      description: "Ready to get started? Request your professional appraisal today with our streamlined process.",
+      href: "/request"
+    },
+    {
+      title: "Tax Appeals",
+      description: "Property tax too high? Learn how our accurate appraisals can help you appeal your assessment.",
+      href: "/tax-appeals"
+    }
+  ];
+
   const schema = {
     "@context": "https://schema.org",
     "@type": "Service",
@@ -153,6 +174,11 @@ const Services = () => {
         canonical="/services"
         schema={schema}
       />
+      
+      <Breadcrumb items={[
+        { label: "Home", href: "/" },
+        { label: "Services" }
+      ]} />
       {/* Hero Section */}
       <section 
         className="section-padding relative bg-cover bg-center bg-no-repeat"
@@ -283,6 +309,8 @@ const Services = () => {
           </div>
         </div>
       </section>
+
+      <RelatedContent links={relatedLinks} title="Learn More" />
 
       {/* CTA Section */}
       <section className="section-padding bg-primary text-primary-foreground">

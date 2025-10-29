@@ -2,6 +2,8 @@ import { Shield, Award, MapPin, Users } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import aboutHeroBg from "@/assets/about-hero-house.jpg";
 import SEO from "@/components/SEO";
+import Breadcrumb from "@/components/Breadcrumb";
+import RelatedContent from "@/components/RelatedContent";
 
 const About = () => {
   const highlights = [
@@ -37,6 +39,24 @@ const About = () => {
       state: "Arizona", 
       counties: ["Maricopa County"],
       description: "Providing professional property valuations throughout the Phoenix metropolitan area."
+    }
+  ];
+
+  const relatedLinks = [
+    {
+      title: "Our Services",
+      description: "Explore our comprehensive residential appraisal services including divorce valuations, estate appraisals, and pre-listing assessments.",
+      href: "/services"
+    },
+    {
+      title: "Request Appraisal",
+      description: "Get started with your professional property appraisal. Fast turnaround and accurate valuations you can trust.",
+      href: "/request"
+    },
+    {
+      title: "Contact Us",
+      description: "Have questions? Get in touch with our team of licensed appraisers in Pennsylvania and Arizona.",
+      href: "/contact"
     }
   ];
 
@@ -87,6 +107,11 @@ const About = () => {
         canonical="/about"
         schema={schema}
       />
+      
+      <Breadcrumb items={[
+        { label: "Home", href: "/" },
+        { label: "About Us" }
+      ]} />
       {/* Hero Section */}
       <section 
         className="section-padding relative bg-cover bg-center bg-no-repeat"
@@ -225,6 +250,8 @@ const About = () => {
           </div>
         </div>
       </section>
+
+      <RelatedContent links={relatedLinks} title="Explore More" />
     </div>
   );
 };

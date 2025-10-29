@@ -7,6 +7,9 @@ import { useState } from "react";
 import { useToast } from "@/hooks/use-toast";
 import taxAppealsHeroBg from "@/assets/tax-appeals-hero-bg.jpg";
 import SEO from "@/components/SEO";
+import Breadcrumb from "@/components/Breadcrumb";
+import RelatedContent from "@/components/RelatedContent";
+import InternalLink from "@/components/InternalLink";
 
 const TaxAppeals = () => {
   const { toast } = useToast();
@@ -65,6 +68,24 @@ const TaxAppeals = () => {
       setIsSubmitting(false);
     }
   };
+  const relatedLinks = [
+    {
+      title: "Our Services",
+      description: "Explore our full range of appraisal services including residential, estate, and divorce valuations.",
+      href: "/services"
+    },
+    {
+      title: "Request Appraisal",
+      description: "Ready to appeal your property taxes? Request a professional appraisal to support your case.",
+      href: "/request"
+    },
+    {
+      title: "Contact Us",
+      description: "Have questions about the tax appeal process? Our experienced team is here to help.",
+      href: "/contact"
+    }
+  ];
+
   const appealProcess = [
     {
       step: "1",
@@ -142,6 +163,11 @@ const TaxAppeals = () => {
         canonical="/tax-appeals"
         schema={schema}
       />
+      
+      <Breadcrumb items={[
+        { label: "Home", href: "/" },
+        { label: "Tax Appeals" }
+      ]} />
       {/* Hero Section */}
       <section 
         className="py-20 relative bg-cover bg-center bg-no-repeat"
@@ -322,6 +348,8 @@ const TaxAppeals = () => {
           </div>
         </div>
       </section>
+
+      <RelatedContent links={relatedLinks} title="Next Steps" />
 
       {/* CTA Section */}
       <section className="py-20 bg-primary text-primary-foreground">

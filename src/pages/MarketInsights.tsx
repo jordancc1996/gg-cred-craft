@@ -6,6 +6,8 @@ import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 import marketInsightsHeroBg from "@/assets/market-insights-hero-bg.jpg";
 import SEO from "@/components/SEO";
+import Breadcrumb from "@/components/Breadcrumb";
+import RelatedContent from "@/components/RelatedContent";
 
 const MarketInsights = () => {
   const blogPosts = [
@@ -171,6 +173,24 @@ const MarketInsights = () => {
     </Card>
   );
 
+  const relatedLinks = [
+    {
+      title: "Our Services",
+      description: "Discover how our professional appraisal services can help you make informed real estate decisions.",
+      href: "/services"
+    },
+    {
+      title: "Request Appraisal",
+      description: "Get an accurate property valuation based on current market trends and data.",
+      href: "/request"
+    },
+    {
+      title: "About Us",
+      description: "Learn about our team of licensed appraisers and their expertise in PA and AZ markets.",
+      href: "/about"
+    }
+  ];
+
   const schema = {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
@@ -202,6 +222,11 @@ const MarketInsights = () => {
         canonical="/market-insights"
         schema={schema}
       />
+      
+      <Breadcrumb items={[
+        { label: "Home", href: "/" },
+        { label: "Market Insights" }
+      ]} />
       {/* Hero Section */}
       <section 
         className="section-padding relative bg-cover bg-center bg-no-repeat"
@@ -465,6 +490,24 @@ const MarketInsights = () => {
               <a href="/request" className="btn-luxury-outline">Request Analysis</a>
             </div>
           </div>
+        </div>
+      </section>
+
+      <RelatedContent links={relatedLinks} title="Learn More" />
+
+      {/* CTA Section */}
+      <section className="section-padding bg-primary text-primary-foreground">
+        <div className="container-luxury text-center">
+          <h2 className="heading-lg mb-6">Need a Professional Appraisal?</h2>
+          <p className="body-lg mb-8 max-w-2xl mx-auto opacity-90">
+            Get expert property valuation insights backed by current market data 
+            and years of experience.
+          </p>
+          <Link to="/request">
+            <Button className="btn-luxury-outline text-primary-foreground border-primary-foreground hover:bg-primary-foreground hover:text-primary">
+              Request Appraisal
+            </Button>
+          </Link>
         </div>
       </section>
     </div>

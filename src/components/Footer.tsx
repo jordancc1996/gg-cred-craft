@@ -24,16 +24,22 @@ const Footer = () => {
                 Home
               </NavLink>
               <NavLink to="/about" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
-                About
+                About Us
               </NavLink>
               <NavLink to="/services" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
-                Services
+                Appraisal Services
+              </NavLink>
+              <NavLink to="/market-insights" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
+                Market Insights
+              </NavLink>
+              <NavLink to="/tax-appeals" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
+                Tax Appeals
               </NavLink>
               <NavLink to="/request" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
                 Request Appraisal
               </NavLink>
               <NavLink to="/contact" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
-                Contact
+                Contact Us
               </NavLink>
             </nav>
           </div>

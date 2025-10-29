@@ -4,6 +4,8 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import contactHeroBg from "@/assets/contact-hero-bg.jpg";
 import SEO from "@/components/SEO";
+import Breadcrumb from "@/components/Breadcrumb";
+import RelatedContent from "@/components/RelatedContent";
 
 const Contact = () => {
   const contactMethods = [
@@ -40,6 +42,24 @@ const Contact = () => {
       state: "Arizona",
       counties: ["Maricopa County"], 
       coverage: "Phoenix metropolitan area"
+    }
+  ];
+
+  const relatedLinks = [
+    {
+      title: "Request Appraisal",
+      description: "Ready to get started? Fill out our appraisal request form for a quick quote and fast turnaround.",
+      href: "/request"
+    },
+    {
+      title: "Our Services",
+      description: "Learn about our comprehensive appraisal services including residential, divorce, and estate valuations.",
+      href: "/services"
+    },
+    {
+      title: "Market Insights",
+      description: "Stay informed with the latest real estate market trends and property valuation insights.",
+      href: "/market-insights"
     }
   ];
 
@@ -92,6 +112,11 @@ const Contact = () => {
         canonical="/contact"
         schema={schema}
       />
+      
+      <Breadcrumb items={[
+        { label: "Home", href: "/" },
+        { label: "Contact Us" }
+      ]} />
       {/* Header Section */}
       <section 
         className="section-padding relative bg-cover bg-center bg-no-repeat"
@@ -257,6 +282,8 @@ const Contact = () => {
           </div>
         </div>
       </section>
+
+      <RelatedContent links={relatedLinks} title="Next Steps" />
     </div>
   );
 };

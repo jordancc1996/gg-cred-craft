@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import heroImage from "@/assets/pa-az-hero-background.png";
 import SEO from "@/components/SEO";
+import InternalLink from "@/components/InternalLink";
 
 const Home = () => {
   const features = [
@@ -116,7 +117,7 @@ const Home = () => {
             <h2 className="heading-lg mb-6">Why Choose GG Appraisals</h2>
             <p className="body-lg text-muted-foreground max-w-2xl mx-auto">
               We combine years of experience with cutting-edge technology to deliver 
-              the most accurate and timely property valuations in the industry.
+              the most accurate and timely property valuations in the industry. <InternalLink to="/about">Learn more about our team</InternalLink>.
             </p>
           </div>
 
@@ -143,8 +144,8 @@ const Home = () => {
                 Comprehensive Appraisal Services
               </h2>
               <p className="body-lg text-muted-foreground mb-8">
-                From residential properties to complex divorce and estate valuations, 
-                we provide the expertise you need across Pennsylvania and Arizona markets.
+                From residential properties to complex <InternalLink to="/services">divorce and estate valuations</InternalLink>, 
+                we provide the expertise you need across Pennsylvania and Arizona markets. Need help with a <InternalLink to="/tax-appeals">property tax appeal</InternalLink>? We've got you covered.
               </p>
               
               <div className="space-y-4 mb-8">

@@ -12,6 +12,8 @@ import { useToast } from "@/hooks/use-toast";
 import { Clock, Shield, CheckCircle } from "lucide-react";
 import requestHeroBg from "@/assets/request-hero-bg.jpg";
 import SEO from "@/components/SEO";
+import Breadcrumb from "@/components/Breadcrumb";
+import RelatedContent from "@/components/RelatedContent";
 
 const formSchema = z.object({
   name: z.string().min(2, "Name must be at least 2 characters"),
@@ -102,6 +104,24 @@ const Request = () => {
     "Other"
   ];
 
+  const relatedLinks = [
+    {
+      title: "Our Services",
+      description: "Explore all of our appraisal services including residential, divorce, estate, and pre-listing valuations.",
+      href: "/services"
+    },
+    {
+      title: "Contact Us",
+      description: "Have questions before requesting? Get in touch with our team for personalized assistance.",
+      href: "/contact"
+    },
+    {
+      title: "About Our Process",
+      description: "Learn about our streamlined appraisal process and what to expect from start to finish.",
+      href: "/about"
+    }
+  ];
+
   const benefits = [
     {
       icon: Clock,
@@ -127,6 +147,11 @@ const Request = () => {
         description="Request a professional property appraisal in Pennsylvania or Arizona. Fast turnaround, licensed appraisers, and accurate valuations. Complete our simple form to get started today."
         canonical="/request"
       />
+      
+      <Breadcrumb items={[
+        { label: "Home", href: "/" },
+        { label: "Request Appraisal" }
+      ]} />
       {/* Header Section */}
       <section 
         className="section-padding relative bg-cover bg-center bg-no-repeat"
@@ -372,6 +397,8 @@ const Request = () => {
           </div>
         </div>
       </section>
+
+      <RelatedContent links={relatedLinks} title="Learn More" />
     </div>
   );
 };
