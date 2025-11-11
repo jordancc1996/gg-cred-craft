@@ -7,7 +7,6 @@ const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   const navItems = [
-    { name: "Home", path: "/" },
     { name: "About", path: "/about" },
     { name: "Appraisals", path: "/appraisals" },
     { name: "Articles", path: "/market-insights" },
