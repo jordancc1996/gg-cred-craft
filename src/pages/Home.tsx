@@ -71,11 +71,16 @@ const Home = () => {
         schema={schema}
       />
       {/* Hero Section */}
-      <section className="relative h-screen flex items-center justify-center">
-        <div
-          className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-          style={{ backgroundImage: `url(${heroImage})` }}
-        />
+      <section className="relative h-screen flex items-center justify-center overflow-hidden">
+        <video
+          autoPlay
+          loop
+          muted
+          playsInline
+          className="absolute inset-0 w-full h-full object-cover"
+        >
+          <source src="/hero-background.mp4" type="video/mp4" />
+        </video>
         <div className="hero-overlay absolute inset-0" />
         
         <div className="relative z-10 text-center text-white max-w-4xl mx-auto px-4">
