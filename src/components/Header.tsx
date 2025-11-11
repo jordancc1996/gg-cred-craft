@@ -26,13 +26,13 @@ const Header = () => {
           </NavLink>
 
           {/* Desktop Navigation */}
-          <nav className="hidden md:flex items-center space-x-8">
+          <nav className="hidden md:flex items-center space-x-6">
             {navItems.map((item) => (
               <NavLink
                 key={item.name}
                 to={item.path}
                 className={({ isActive }) =>
-                  `btn-luxury-ghost ${isActive ? "border-primary" : ""}`
+                  `btn-luxury-ghost text-sm ${isActive ? "border-primary" : ""}`
                 }
               >
                 {item.name}
