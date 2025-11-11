@@ -10,7 +10,7 @@ const Footer = () => {
           <div className="space-y-6">
             <h3 className="heading-md font-bold">GG Appraisals</h3>
             <p className="body-elegant text-primary-foreground/80">
-              Professional residential appraisals in Pennsylvania and Arizona. 
+              Professional residential appraisals in Pennsylvania. 
               Trusted by homeowners, real estate professionals, and investors for 
               fast, accurate property valuations.
             </p>
@@ -59,7 +59,7 @@ const Footer = () => {
               <div className="flex items-start space-x-3">
                 <MapPin size={18} className="text-primary-foreground/60 mt-1" />
                 <div className="text-primary-foreground/80">
-                  <p>Pennsylvania & Arizona</p>
+                  <p>Pennsylvania</p>
                   <p className="text-sm">Licensed Appraiser</p>
                 </div>
               </div>

@@ -120,16 +120,10 @@ const Services = () => {
       "telephone": "(267) 632-3162",
       "email": "jordan@ggappraisals.com"
     },
-    "areaServed": [
-      {
-        "@type": "State",
-        "name": "Pennsylvania"
-      },
-      {
-        "@type": "State",
-        "name": "Arizona"
-      }
-    ],
+    "areaServed": {
+      "@type": "State",
+      "name": "Pennsylvania"
+    },
     "offers": [
       {
         "@type": "Offer",
@@ -170,7 +164,7 @@ const Services = () => {
     <div className="min-h-screen">
       <SEO
         title="Professional Appraisal Services - Residential, Divorce & Estate Valuations"
-        description="Expert real estate appraisal services in PA & AZ. Residential appraisals, divorce & estate valuations, pre-listing appraisals, and mortgage support for investors. Fast 2-3 day turnaround. Licensed and insured appraisers."
+        description="Expert real estate appraisal services in PA. Residential appraisals, divorce & estate valuations, pre-listing appraisals, and mortgage support for investors. Fast 2-3 day turnaround. Licensed and insured appraisers."
         canonical="/services"
         schema={schema}
       />
@@ -189,7 +183,7 @@ const Services = () => {
           <div className="max-w-4xl mx-auto text-center">
             <h1 className="heading-xl mb-6 text-white">Professional Appraisal Services</h1>
             <p className="body-lg text-white/90 mb-8">
-              Comprehensive residential property valuations across Pennsylvania and Arizona. 
+              Comprehensive residential property valuations across Pennsylvania. 
               From standard appraisals to complex legal valuations, we provide the expertise 
               and documentation you need.
             </p>

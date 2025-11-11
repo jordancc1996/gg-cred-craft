@@ -16,7 +16,7 @@ const Home = () => {
     {
       icon: Shield,
       title: "Licensed & Insured",
-      description: "Fully licensed appraisers in Pennsylvania and Arizona"
+      description: "Fully licensed appraisers in Pennsylvania"
     },
     {
       icon: CheckCircle,
@@ -41,24 +41,18 @@ const Home = () => {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
     "name": "GG Appraisals",
-    "description": "Professional residential property appraisals in Pennsylvania and Arizona",
+    "description": "Professional residential property appraisals in Pennsylvania",
     "url": "https://www.ggappraisals.com",
     "telephone": "(267) 632-3162",
     "email": "jordan@ggappraisals.com",
     "address": {
       "@type": "PostalAddress",
-      "addressRegion": ["PA", "AZ"]
+      "addressRegion": "PA"
     },
-    "areaServed": [
-      {
-        "@type": "State",
-        "name": "Pennsylvania"
-      },
-      {
-        "@type": "State",
-        "name": "Arizona"
-      }
-    ],
+    "areaServed": {
+      "@type": "State",
+      "name": "Pennsylvania"
+    },
     "priceRange": "$$",
     "serviceType": ["Residential Property Appraisal", "Real Estate Valuation", "Estate Appraisal", "Divorce Appraisal"],
     "aggregateRating": {
@@ -71,8 +65,8 @@ const Home = () => {
   return (
     <div className="min-h-screen">
       <SEO
-        title="Fast, Credible Property Appraisals in PA & AZ"
-        description="Professional residential appraisals in Pennsylvania and Arizona. Trusted by homeowners, real estate agents, and investors for fast, accurate property valuations. Licensed appraisers delivering 2-3 day turnaround."
+        title="Fast, Credible Property Appraisals in PA"
+        description="Professional residential appraisals in Pennsylvania. Trusted by homeowners, real estate agents, and investors for fast, accurate property valuations. Licensed appraisers delivering 2-3 day turnaround."
         canonical="/"
         schema={schema}
       />
@@ -88,7 +82,7 @@ const Home = () => {
           <h1 className="heading-xl mb-6 fade-up">
             Fast, Credible Appraisals
             <br />
-            in PA & AZ
+            in Pennsylvania
           </h1>
           <p className="body-lg mb-8 fade-up fade-up-delay-1 max-w-2xl mx-auto">
             Professional residential property valuations trusted by homeowners, 
@@ -145,7 +139,7 @@ const Home = () => {
               </h2>
               <p className="body-lg text-muted-foreground mb-8">
                 From residential properties to complex <InternalLink to="/services">divorce and estate valuations</InternalLink>, 
-                we provide the expertise you need across Pennsylvania and Arizona markets. Need help with a <InternalLink to="/tax-appeals">property tax appeal</InternalLink>? We've got you covered.
+                we provide the expertise you need across Pennsylvania markets. Need help with a <InternalLink to="/tax-appeals">property tax appeal</InternalLink>? We've got you covered.
               </p>
               
               <div className="space-y-4 mb-8">

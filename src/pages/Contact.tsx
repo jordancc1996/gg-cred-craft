@@ -37,11 +37,6 @@ const Contact = () => {
       state: "Pennsylvania",
       counties: ["Philadelphia County", "Montgomery County", "Delaware County"],
       coverage: "Greater Philadelphia metropolitan area"
-    },
-    {
-      state: "Arizona",
-      counties: ["Maricopa County"], 
-      coverage: "Phoenix metropolitan area"
     }
   ];
 
@@ -71,44 +66,32 @@ const Contact = () => {
       "name": "GG Appraisals",
       "telephone": "(267) 632-3162",
       "email": "jordan@ggappraisals.com",
-      "areaServed": [
-        {
-          "@type": "State",
-          "name": "Pennsylvania",
-          "containsPlace": [
-            {
-              "@type": "AdministrativeArea",
-              "name": "Philadelphia County"
-            },
-            {
-              "@type": "AdministrativeArea",
-              "name": "Montgomery County"
-            },
-            {
-              "@type": "AdministrativeArea",
-              "name": "Delaware County"
-            }
-          ]
-        },
-        {
-          "@type": "State",
-          "name": "Arizona",
-          "containsPlace": [
-            {
-              "@type": "AdministrativeArea",
-              "name": "Maricopa County"
-            }
-          ]
-        }
-      ]
+      "areaServed": {
+        "@type": "State",
+        "name": "Pennsylvania",
+        "containsPlace": [
+          {
+            "@type": "AdministrativeArea",
+            "name": "Philadelphia County"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Montgomery County"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Delaware County"
+          }
+        ]
+      }
     }
   };
 
   return (
     <div className="min-h-screen">
       <SEO
-        title="Contact GG Appraisals - Property Appraisal Services in PA & AZ"
-        description="Contact GG Appraisals for professional property appraisal services in Pennsylvania and Arizona. Call (267) 632-3162 or email jordan@ggappraisals.com. Fast turnaround, licensed appraisers serving Philadelphia, Montgomery, Delaware, and Maricopa counties."
+        title="Contact GG Appraisals - Property Appraisal Services in PA"
+        description="Contact GG Appraisals for professional property appraisal services in Pennsylvania. Call (267) 632-3162 or email jordan@ggappraisals.com. Fast turnaround, licensed appraisers serving Philadelphia, Montgomery, and Delaware counties."
         canonical="/contact"
         schema={schema}
       />
@@ -202,7 +185,7 @@ const Contact = () => {
                   <div>
                     <h4 className="font-semibold mb-2">Licensing & Credentials</h4>
                     <p className="body-elegant">
-                      Licensed residential appraisers in Pennsylvania and Arizona. 
+                      Licensed residential appraisers in Pennsylvania. 
                       All appraisals comply with USPAP (Uniform Standards of Professional 
                       Appraisal Practice) guidelines.
                     </p>

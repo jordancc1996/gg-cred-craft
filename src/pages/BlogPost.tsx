@@ -8,64 +8,7 @@ const BlogPost = () => {
   const { id } = useParams();
   
   const blogPosts = {
-    "1": {
-      title: "Phoenix Market Outlook: Strong Growth Expected Through 2024",
-      date: "December 15, 2024",
-      readTime: "8 min read",
-      author: "Market Analysis Team",
-      image: "/api/placeholder/800/400",
-      content: `
-        <h2>Phoenix Real Estate Market Analysis</h2>
-        <p>The Phoenix real estate market continues to demonstrate exceptional resilience and growth potential as we head into 2024. Our comprehensive analysis reveals several key factors that position Phoenix as one of the nation's most promising real estate markets.</p>
-        
-        <h3>Population Growth Driving Demand</h3>
-        <p>Phoenix has experienced unprecedented population growth, with over 100,000 new residents annually. This influx is primarily driven by:</p>
-        <ul>
-          <li>Corporate relocations from high-tax states</li>
-          <li>Remote workers seeking affordable living</li>
-          <li>Retirees attracted to year-round sunshine</li>
-          <li>Young professionals in the expanding tech sector</li>
-        </ul>
-        
-        <h3>Employment Market Expansion</h3>
-        <p>The job market in Phoenix has expanded by 3.4% year-over-year, with particular strength in:</p>
-        <ul>
-          <li>Technology and software development</li>
-          <li>Healthcare and biotechnology</li>
-          <li>Financial services</li>
-          <li>Manufacturing and logistics</li>
-        </ul>
-        
-        <h3>Housing Inventory Challenges</h3>
-        <p>Despite increased construction activity, housing inventory remains critically low. New construction permits have increased by 15%, but this still falls short of demand. Key factors include:</p>
-        <ul>
-          <li>Limited developable land due to mountain preserves</li>
-          <li>Construction material costs and labor shortages</li>
-          <li>Regulatory delays in permit approvals</li>
-        </ul>
-        
-        <h3>Investment Opportunities</h3>
-        <p>For real estate investors, Phoenix offers multiple opportunities:</p>
-        <ul>
-          <li>Single-family rentals in emerging suburbs</li>
-          <li>Multi-family developments in urban corridors</li>
-          <li>Commercial properties in tech hubs</li>
-          <li>Short-term vacation rentals in resort areas</li>
-        </ul>
-        
-        <h3>Market Forecast</h3>
-        <p>Looking ahead to 2024, we project:</p>
-        <ul>
-          <li>5-7% appreciation in median home prices</li>
-          <li>Continued population growth of 2%+</li>
-          <li>Rental market strength with 4-6% increases</li>
-          <li>New construction gradually catching up to demand</li>
-        </ul>
-        
-        <p>Phoenix remains an attractive market for both homebuyers and investors, offering strong fundamentals and long-term growth potential.</p>
-      `
-    },
-    "2": {
+    "3": {
       title: "Philadelphia Investment Properties: Historic Neighborhoods Show Strong Returns",
       date: "December 10, 2024", 
       readTime: "6 min read",
@@ -134,7 +77,7 @@ const BlogPost = () => {
         <p>For investors seeking stable returns with appreciation potential, Philadelphia's historic neighborhoods offer a compelling opportunity in today's market.</p>
       `
     },
-    "3": {
+    "4": {
       title: "Interest Rate Impact: What Rising Rates Mean for Real Estate Investments",
       date: "December 8, 2024",
       readTime: "7 min read", 
@@ -223,7 +166,7 @@ const BlogPost = () => {
         <p>Successful real estate investors will adapt their strategies to current market conditions while maintaining focus on long-term wealth building through property ownership.</p>
       `
     },
-    "4": {
+    "5": {
       title: "Home Appraisal Process: What Every Homeowner Should Know",
       date: "December 5, 2024",
       readTime: "7 min read",
@@ -371,7 +314,7 @@ const BlogPost = () => {
         </ul>
         
         <h3>Working with Professional Appraisers</h3>
-        <p>Professional appraisers in Phoenix and Philadelphia provide:</p>
+        <p>Professional appraisers in Philadelphia provide:</p>
         <ul>
           <li>Licensed and certified expertise</li>
           <li>Objective, unbiased valuations</li>
@@ -383,7 +326,7 @@ const BlogPost = () => {
         <p>Understanding the appraisal process helps ensure you receive an accurate valuation that reflects your property's true market value in today's dynamic real estate environment.</p>
       `
     },
-    "5": {
+    "6": {
       title: "First-Time Buyer Programs: Navigating Government Assistance in 2024",
       date: "December 3, 2024",
       readTime: "5 min read",
@@ -425,15 +368,6 @@ const BlogPost = () => {
         </ul>
         
         <h3>State and Local Programs</h3>
-        
-        <h4>Arizona First-Time Buyer Assistance</h4>
-        <p>Arizona offers comprehensive support:</p>
-        <ul>
-          <li>Down Payment Assistance Program: Up to $15,000</li>
-          <li>Arizona Industrial Development Authority loans</li>
-          <li>Mortgage Credit Certificates for tax savings</li>
-          <li>PATH (Pathway to Purchase) counseling</li>
-        </ul>
         
         <h4>Pennsylvania Housing Programs</h4>
         <p>The Keystone State provides multiple options:</p>
@@ -517,8 +451,8 @@ const BlogPost = () => {
         <p>For those ready to take the step into homeownership, 2024 offers expanded opportunities through both established and new first-time buyer programs designed to make the dream of homeownership more attainable.</p>
       `
     },
-    "6": {
-      title: "Luxury Market Insights: High-End Properties Maintain Resilience", 
+    "7": {
+      title: "Luxury Market Insights: High-End Properties Maintain Resilience",
       date: "November 30, 2024",
       readTime: "8 min read",
       author: "Luxury Market Team",
@@ -538,11 +472,11 @@ const BlogPost = () => {
         
         <h3>Geographic Hotspots</h3>
         
-        <h4>Phoenix Luxury Market</h4>
-        <p>Scottsdale and Paradise Valley leading growth:</p>
+        <h4>Philadelphia Luxury Market</h4>
+        <p>Rittenhouse Square and Society Hill leading growth:</p>
         <ul>
-          <li>Median luxury price: $2.3 million</li>
-          <li>Annual appreciation: 11.5%</li>
+          <li>Median luxury price: $1.8 million</li>
+          <li>Annual appreciation: 9.2%</li>
           <li>Inventory: 4.2 months supply</li>
           <li>Primary buyers: Tech executives, retirees</li>
         </ul>

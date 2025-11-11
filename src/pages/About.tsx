@@ -10,7 +10,7 @@ const About = () => {
     {
       icon: Shield,
       title: "Licensed & Insured",
-      description: "Fully licensed appraisers in Pennsylvania and Arizona with comprehensive insurance coverage"
+      description: "Fully licensed appraisers in Pennsylvania with comprehensive insurance coverage"
     },
     {
       icon: Award,
@@ -20,7 +20,7 @@ const About = () => {
     {
       icon: MapPin,
       title: "Local Market Expertise", 
-      description: "Deep knowledge of local markets in Philadelphia, Montgomery County, Delaware County, and Maricopa County"
+      description: "Deep knowledge of local markets in Philadelphia, Montgomery County, and Delaware County"
     },
     {
       icon: Users,
@@ -34,11 +34,6 @@ const About = () => {
       state: "Pennsylvania",
       counties: ["Philadelphia County", "Montgomery County", "Delaware County"],
       description: "Serving the Greater Philadelphia metropolitan area with comprehensive residential appraisal services."
-    },
-    {
-      state: "Arizona", 
-      counties: ["Maricopa County"],
-      description: "Providing professional property valuations throughout the Phoenix metropolitan area."
     }
   ];
 
@@ -55,7 +50,7 @@ const About = () => {
     },
     {
       title: "Contact Us",
-      description: "Have questions? Get in touch with our team of licensed appraisers in Pennsylvania and Arizona.",
+      description: "Have questions? Get in touch with our team of licensed appraisers in Pennsylvania.",
       href: "/contact"
     }
   ];
@@ -64,46 +59,30 @@ const About = () => {
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
     "name": "GG Appraisals",
-    "description": "Professional residential appraisers committed to providing fast, accurate, and credible property valuations across Pennsylvania and Arizona",
+    "description": "Professional residential appraisers committed to providing fast, accurate, and credible property valuations across Pennsylvania",
     "url": "https://www.ggappraisals.com/about",
     "telephone": "(267) 632-3162",
     "email": "jordan@ggappraisals.com",
     "priceRange": "$$",
-    "areaServed": [
-      {
-        "@type": "State",
-        "name": "Pennsylvania"
-      },
-      {
-        "@type": "State",
-        "name": "Arizona"
+    "areaServed": {
+      "@type": "State",
+      "name": "Pennsylvania"
+    },
+    "hasCredential": {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "Professional License",
+      "recognizedBy": {
+        "@type": "Organization",
+        "name": "Pennsylvania State Board"
       }
-    ],
-    "hasCredential": [
-      {
-        "@type": "EducationalOccupationalCredential",
-        "credentialCategory": "Professional License",
-        "recognizedBy": {
-          "@type": "Organization",
-          "name": "Pennsylvania State Board"
-        }
-      },
-      {
-        "@type": "EducationalOccupationalCredential",
-        "credentialCategory": "Professional License",
-        "recognizedBy": {
-          "@type": "Organization",
-          "name": "Arizona Department of Real Estate"
-        }
-      }
-    ]
+    }
   };
 
   return (
     <div className="min-h-screen">
       <SEO
-        title="About GG Appraisals - Licensed Property Appraisers in PA & AZ"
-        description="Professional residential appraisers serving Pennsylvania and Arizona. Licensed, insured, and trusted by homeowners, real estate professionals, attorneys, and investors. Learn about our commitment to accuracy and exceptional service."
+        title="About GG Appraisals - Licensed Property Appraisers in PA"
+        description="Professional residential appraisers serving Pennsylvania. Licensed, insured, and trusted by homeowners, real estate professionals, attorneys, and investors. Learn about our commitment to accuracy and exceptional service."
         canonical="/about"
         schema={schema}
       />
@@ -123,8 +102,8 @@ const About = () => {
             <h1 className="heading-xl mb-6 text-white">About GG Appraisals</h1>
             <p className="body-lg text-white/90 mb-8">
               We are professional residential appraisers committed to providing 
-              fast, accurate, and credible property valuations across Pennsylvania 
-              and Arizona. Our expertise serves homeowners, real estate professionals, 
+              fast, accurate, and credible property valuations across Pennsylvania. 
+              Our expertise serves homeowners, real estate professionals, 
               attorneys, and investors who demand precision and reliability.
             </p>
           </div>
@@ -182,12 +161,12 @@ const About = () => {
             <h2 className="heading-lg mb-6">Our Service Areas</h2>
             <p className="body-lg text-muted-foreground max-w-2xl mx-auto">
               We provide comprehensive residential appraisal services across key 
-              markets in Pennsylvania and Arizona, bringing local expertise to 
+              markets in Pennsylvania, bringing local expertise to 
               every valuation.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
+          <div className="max-w-2xl mx-auto">
             {serviceAreas.map((area, index) => (
               <Card key={index} className="border-0 bg-background shadow-elegant">
                 <CardContent className="p-8">
@@ -219,7 +198,7 @@ const About = () => {
                 <Shield className="w-12 h-12 text-primary mx-auto mb-4" />
                 <h3 className="heading-md mb-2">Licensed</h3>
                 <p className="body-elegant">
-                  Fully licensed residential appraisers in Pennsylvania and Arizona
+                  Fully licensed residential appraisers in Pennsylvania
                 </p>
               </div>
               

@@ -12,17 +12,6 @@ import RelatedContent from "@/components/RelatedContent";
 const MarketInsights = () => {
   const blogPosts = [
     {
-      id: 1,
-      title: "Phoenix Market Outlook: Strong Growth Expected Through 2024",
-      excerpt: "Comprehensive analysis of Phoenix real estate trends, population growth drivers, and investment opportunities in the Arizona market.",
-      content: "The Phoenix real estate market continues to show remarkable resilience and growth potential. With strong job market expansion in the tech sector and continued population influx from other states, we expect sustained demand through 2024. Key factors include limited housing inventory, new construction permits increasing by 15%, and corporate relocations driving high-end property demand...",
-      date: "December 15, 2024",
-      readTime: "8 min read",
-      author: "Market Analysis Team",
-      featured: true,
-      image: "/api/placeholder/600/400"
-    },
-    {
       id: 2,
       title: "Philadelphia Investment Properties: Historic Neighborhoods Show Strong Returns",
       excerpt: "Analysis of rental yields and appreciation rates in Philadelphia's most sought-after historic districts.",
@@ -30,8 +19,8 @@ const MarketInsights = () => {
       date: "December 10, 2024",
       readTime: "6 min read",
       author: "Investment Research Team",
-      featured: false,
-      image: "/api/placeholder/400/300"
+      featured: true,
+      image: "/api/placeholder/600/400"
     },
     {
       id: 3,
@@ -78,15 +67,6 @@ const MarketInsights = () => {
       image: "/api/placeholder/400/300"
     }
   ];
-  const phoenixData = {
-    medianPrice: "$485,000",
-    priceChange: "+8.2%",
-    daysOnMarket: "45 days",
-    marketTrend: "up",
-    inventory: "Low",
-    activeListings: "12,450"
-  };
-
   const philadelphiaData = {
     medianPrice: "$325,000",
     priceChange: "+4.5%",
@@ -146,18 +126,6 @@ const MarketInsights = () => {
           </div>
         </div>
 
-        {location === "phoenix" && (
-          <div className="pt-4 border-t border-border">
-            <h4 className="font-semibold mb-2">Phoenix Market Highlights</h4>
-            <ul className="space-y-1 text-sm text-muted-foreground">
-              <li>• Strong population growth driving demand</li>
-              <li>• Tech industry expansion boosting employment</li>
-              <li>• Limited new construction vs. demand</li>
-              <li>• Popular with remote workers and retirees</li>
-            </ul>
-          </div>
-        )}
-
         {location === "philadelphia" && (
           <div className="pt-4 border-t border-border">
             <h4 className="font-semibold mb-2">Philadelphia Market Highlights</h4>
@@ -186,7 +154,7 @@ const MarketInsights = () => {
     },
     {
       title: "About Us",
-      description: "Learn about our team of licensed appraisers and their expertise in PA and AZ markets.",
+      description: "Learn about our team of licensed appraisers and their expertise in PA markets.",
       href: "/about"
     }
   ];
@@ -194,31 +162,25 @@ const MarketInsights = () => {
   const schema = {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    "name": "Real Estate Market Insights - PA & AZ",
-    "description": "Latest real estate market data, trends, and analysis for Phoenix, Arizona and Philadelphia, Pennsylvania",
+    "name": "Real Estate Market Insights - PA",
+    "description": "Latest real estate market data, trends, and analysis for Philadelphia, Pennsylvania",
     "publisher": {
       "@type": "Organization",
       "name": "GG Appraisals",
       "telephone": "(267) 632-3162",
       "email": "jordan@ggappraisals.com"
     },
-    "about": [
-      {
-        "@type": "Place",
-        "name": "Phoenix, Arizona"
-      },
-      {
-        "@type": "Place",
-        "name": "Philadelphia, Pennsylvania"
-      }
-    ]
+    "about": {
+      "@type": "Place",
+      "name": "Philadelphia, Pennsylvania"
+    }
   };
 
   return (
     <div className="min-h-screen">
       <SEO
-        title="Real Estate Market Insights - Phoenix AZ & Philadelphia PA"
-        description="Current real estate market data and trends for Phoenix, Arizona and Philadelphia, Pennsylvania. Expert market analysis, price forecasts, and investment insights from certified appraisers. Stay informed about property values and market conditions."
+        title="Real Estate Market Insights - Philadelphia PA"
+        description="Current real estate market data and trends for Philadelphia, Pennsylvania. Expert market analysis, price forecasts, and investment insights from certified appraisers. Stay informed about property values and market conditions."
         canonical="/market-insights"
         schema={schema}
       />
@@ -237,8 +199,8 @@ const MarketInsights = () => {
           <div className="text-center mb-12">
             <h1 className="heading-xl mb-6 text-white">Market Insights</h1>
             <p className="body-lg text-white/90 max-w-3xl mx-auto">
-              Stay informed with the latest real estate market data and trends in Phoenix, Arizona 
-              and Philadelphia, Pennsylvania. Our market insights help you make informed decisions 
+              Stay informed with the latest real estate market data and trends in Philadelphia, Pennsylvania. 
+              Our market insights help you make informed decisions 
               about property valuations and investments.
             </p>
           </div>
@@ -250,20 +212,14 @@ const MarketInsights = () => {
         <div className="container-luxury">
 
           <Tabs defaultValue="overview" className="w-full">
-            <TabsList className="grid w-full grid-cols-4 mb-8">
+            <TabsList className="grid w-full grid-cols-3 mb-8">
               <TabsTrigger value="overview">Market Overview</TabsTrigger>
               <TabsTrigger value="trends">Trends & Analysis</TabsTrigger>
-              <TabsTrigger value="forecast">Forecast</TabsTrigger>
               <TabsTrigger value="blog">Blog Posts</TabsTrigger>
             </TabsList>
 
             <TabsContent value="overview">
-              <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-                <MarketCard 
-                  title="Phoenix, Arizona"
-                  data={phoenixData}
-                  location="phoenix"
-                />
+              <div className="max-w-2xl mx-auto">
                 <MarketCard 
                   title="Philadelphia, Pennsylvania" 
                   data={philadelphiaData}
@@ -273,33 +229,7 @@ const MarketInsights = () => {
             </TabsContent>
 
             <TabsContent value="trends">
-              <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-                <Card className="border-0 bg-background shadow-elegant">
-                  <CardHeader>
-                    <CardTitle className="heading-md">Phoenix Market Trends</CardTitle>
-                  </CardHeader>
-                  <CardContent className="space-y-4">
-                    <div className="space-y-3">
-                      <div className="flex justify-between items-center">
-                        <span className="text-sm">Price Growth (YoY)</span>
-                        <span className="font-semibold text-green-600">+8.2%</span>
-                      </div>
-                      <div className="flex justify-between items-center">
-                        <span className="text-sm">Population Growth</span>
-                        <span className="font-semibold">+2.1%</span>
-                      </div>
-                      <div className="flex justify-between items-center">
-                        <span className="text-sm">Job Market Growth</span>
-                        <span className="font-semibold text-green-600">+3.4%</span>
-                      </div>
-                      <div className="flex justify-between items-center">
-                        <span className="text-sm">New Construction</span>
-                        <span className="font-semibold text-orange-600">Below Demand</span>
-                      </div>
-                    </div>
-                  </CardContent>
-                </Card>
-
+              <div className="max-w-2xl mx-auto">
                 <Card className="border-0 bg-background shadow-elegant">
                   <CardHeader>
                     <CardTitle className="heading-md">Philadelphia Market Trends</CardTitle>
@@ -321,64 +251,6 @@ const MarketInsights = () => {
                       <div className="flex justify-between items-center">
                         <span className="text-sm">Market Stability</span>
                         <span className="font-semibold text-green-600">High</span>
-                      </div>
-                    </div>
-                  </CardContent>
-                </Card>
-              </div>
-            </TabsContent>
-
-            <TabsContent value="forecast">
-              <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-                <Card className="border-0 bg-background shadow-elegant">
-                  <CardHeader>
-                    <CardTitle className="heading-md">Phoenix Forecast (Next 12 Months)</CardTitle>
-                  </CardHeader>
-                  <CardContent className="space-y-4">
-                    <div className="space-y-3">
-                      <div className="p-4 bg-luxury-cream rounded-sm">
-                        <h4 className="font-semibold mb-2 flex items-center gap-2">
-                          <TrendingUp className="w-4 h-4 text-green-600" />
-                          Expected Price Growth: 5-7%
-                        </h4>
-                        <p className="text-sm text-muted-foreground">
-                          Continued population influx and limited inventory expected to drive moderate price appreciation.
-                        </p>
-                      </div>
-                      <div className="space-y-2">
-                        <h5 className="font-medium">Key Factors:</h5>
-                        <ul className="text-sm text-muted-foreground space-y-1">
-                          <li>• Tech sector expansion continuing</li>
-                          <li>• New construction permits increasing</li>
-                          <li>• Interest rate sensitivity moderate</li>
-                        </ul>
-                      </div>
-                    </div>
-                  </CardContent>
-                </Card>
-
-                <Card className="border-0 bg-background shadow-elegant">
-                  <CardHeader>
-                    <CardTitle className="heading-md">Philadelphia Forecast (Next 12 Months)</CardTitle>
-                  </CardHeader>
-                  <CardContent className="space-y-4">
-                    <div className="space-y-3">
-                      <div className="p-4 bg-luxury-cream rounded-sm">
-                        <h4 className="font-semibold mb-2 flex items-center gap-2">
-                          <TrendingUp className="w-4 h-4 text-green-600" />
-                          Expected Price Growth: 3-5%
-                        </h4>
-                        <p className="text-sm text-muted-foreground">
-                          Steady, sustainable growth expected with strong fundamentals supporting the market.
-                        </p>
-                      </div>
-                      <div className="space-y-2">
-                        <h5 className="font-medium">Key Factors:</h5>
-                        <ul className="text-sm text-muted-foreground space-y-1">
-                          <li>• Healthcare sector stability</li>
-                          <li>• University presence supporting demand</li>
-                          <li>• Historic neighborhood appreciation</li>
-                        </ul>
                       </div>
                     </div>
                   </CardContent>
