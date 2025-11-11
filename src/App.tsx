@@ -8,7 +8,7 @@ import Header from "./components/Header";
 import Footer from "./components/Footer";
 import Home from "./pages/Home";
 import About from "./pages/About";
-import Services from "./pages/Services";
+import Appraisals from "./pages/Appraisals";
 import MarketInsights from "./pages/MarketInsights";
 import TaxAppeals from "./pages/TaxAppeals";
 import BlogPost from "./pages/BlogPost";
@@ -31,7 +31,7 @@ const App = () => (
               <Routes>
                 <Route path="/" element={<Home />} />
                 <Route path="/about" element={<About />} />
-                <Route path="/services" element={<Services />} />
+                <Route path="/appraisals" element={<Appraisals />} />
                 <Route path="/market-insights" element={<MarketInsights />} />
                 <Route path="/tax-appeals" element={<TaxAppeals />} />
                 <Route path="/blog/:id" element={<BlogPost />} />

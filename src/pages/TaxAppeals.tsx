@@ -70,9 +70,9 @@ const TaxAppeals = () => {
   };
   const relatedLinks = [
     {
-      title: "Our Services",
+      title: "Our Appraisals",
       description: "Explore our full range of appraisal services including residential, estate, and divorce valuations.",
-      href: "/services"
+      href: "/appraisals"
     },
     {
       title: "Request Appraisal",

@@ -154,9 +154,9 @@ const Home = () => {
                 Request Appraisal
               </Button>
             </NavLink>
-            <NavLink to="/services">
+            <NavLink to="/appraisals">
               <Button className="btn-luxury-outline text-lg px-10 py-5 text-white border-white hover:bg-white hover:text-primary">
-                View Services
+                View Appraisals
               </Button>
             </NavLink>
           </div>
@@ -197,7 +197,7 @@ const Home = () => {
                 Comprehensive Appraisal Services
               </h2>
               <p className="body-lg text-muted-foreground mb-8">
-                From residential properties to complex <InternalLink to="/services">divorce and estate valuations</InternalLink>, 
+                From residential properties to complex <InternalLink to="/appraisals">divorce and estate valuations</InternalLink>, 
                 we provide the expertise you need across Pennsylvania markets. Need help with a <InternalLink to="/tax-appeals">property tax appeal</InternalLink>? We've got you covered.
               </p>
               
@@ -210,7 +210,7 @@ const Home = () => {
                 ))}
               </div>
 
-              <NavLink to="/services">
+              <NavLink to="/appraisals">
                 <Button className="btn-luxury">Learn More</Button>
               </NavLink>
             </div>

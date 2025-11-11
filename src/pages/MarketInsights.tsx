@@ -143,9 +143,9 @@ const MarketInsights = () => {
 
   const relatedLinks = [
     {
-      title: "Our Services",
+      title: "Our Appraisals",
       description: "Discover how our professional appraisal services can help you make informed real estate decisions.",
-      href: "/services"
+      href: "/appraisals"
     },
     {
       title: "Request Appraisal",

@@ -39,9 +39,9 @@ const About = () => {
 
   const relatedLinks = [
     {
-      title: "Our Services",
+      title: "Our Appraisals",
       description: "Explore our comprehensive residential appraisal services including divorce valuations, estate appraisals, and pre-listing assessments.",
-      href: "/services"
+      href: "/appraisals"
     },
     {
       title: "Request Appraisal",

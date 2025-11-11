@@ -26,8 +26,8 @@ const Footer = () => {
               <NavLink to="/about" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
                 About Us
               </NavLink>
-              <NavLink to="/services" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
-                Appraisal Services
+              <NavLink to="/appraisals" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
+                Appraisals
               </NavLink>
               <NavLink to="/market-insights" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
                 Market Insights

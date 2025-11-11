@@ -47,9 +47,9 @@ const Contact = () => {
       href: "/request"
     },
     {
-      title: "Our Services",
+      title: "Our Appraisals",
       description: "Learn about our comprehensive appraisal services including residential, divorce, and estate valuations.",
-      href: "/services"
+      href: "/appraisals"
     },
     {
       title: "Market Insights",
