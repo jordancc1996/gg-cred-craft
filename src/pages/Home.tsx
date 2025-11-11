@@ -1,7 +1,13 @@
 import { NavLink } from "react-router-dom";
-import { CheckCircle, Clock, Shield, Star } from "lucide-react";
+import { CheckCircle, Clock, Shield, Star, ArrowRight, Calendar } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from "@/components/ui/accordion";
 import heroImage from "@/assets/pa-az-hero-background.png";
 import SEO from "@/components/SEO";
 import InternalLink from "@/components/InternalLink";
@@ -35,6 +41,54 @@ const Home = () => {
     "Divorce & Estate Valuations",
     "Pre-Listing Appraisals",
     "Mortgage Support for Investors"
+  ];
+
+  const featuredPosts = [
+    {
+      id: "1",
+      title: "Understanding Property Valuations in Pennsylvania",
+      excerpt: "Learn how professional appraisers determine property values and what factors influence your home's worth in the Pennsylvania market.",
+      date: "March 15, 2024"
+    },
+    {
+      id: "2",
+      title: "When You Need a Property Appraisal",
+      excerpt: "Discover the key situations where obtaining a professional appraisal is essential for homeowners and real estate professionals.",
+      date: "March 10, 2024"
+    },
+    {
+      id: "3",
+      title: "The Appraisal Process Explained",
+      excerpt: "A detailed walkthrough of what happens during a property appraisal, from initial inspection to final report delivery.",
+      date: "March 5, 2024"
+    }
+  ];
+
+  const faqs = [
+    {
+      question: "How long does an appraisal take?",
+      answer: "Most residential appraisals are completed within 2-3 business days from the time of inspection. The inspection itself typically takes 30-60 minutes, depending on the size and complexity of the property. Rush services are available for time-sensitive needs."
+    },
+    {
+      question: "What does an appraisal cost?",
+      answer: "Appraisal fees vary based on property type, size, and location. Residential appraisals in Pennsylvania typically range from $400-$600. Complex properties or unique situations may require additional time and expertise. Contact us for a specific quote for your property."
+    },
+    {
+      question: "What's the difference between an appraisal and a home inspection?",
+      answer: "An appraisal determines the market value of a property for financial purposes, while a home inspection evaluates the physical condition of the property. Appraisals are required by lenders for mortgages, while inspections are typically optional but recommended for buyers."
+    },
+    {
+      question: "Do I need to be present during the appraisal?",
+      answer: "While not required, it's helpful if someone is available to provide access to all areas of the property, including attic, basement, and garage. You're welcome to be present and can point out recent improvements or unique features that may affect value."
+    },
+    {
+      question: "What factors affect my property's appraised value?",
+      answer: "Key factors include location, property size, condition, age, recent comparable sales, local market trends, improvements and upgrades, lot size, and neighborhood characteristics. Our appraisers conduct thorough research to ensure accurate valuations."
+    },
+    {
+      question: "Are your appraisals accepted by all lenders?",
+      answer: "Yes, our licensed and certified appraisers meet all Pennsylvania state requirements and USPAP standards. Our appraisals are accepted by all major lenders, banks, credit unions, and mortgage companies throughout Pennsylvania."
+    }
   ];
 
   const schema = {
@@ -172,6 +226,85 @@ const Home = () => {
                   <cite>— Sarah M., Real Estate Agent</cite>
                 </footer>
               </blockquote>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Blog Section */}
+      <section className="section-padding bg-background">
+        <div className="container-luxury">
+          <div className="text-center mb-16">
+            <h2 className="heading-lg mb-6">Market Insights & Resources</h2>
+            <p className="body-lg text-muted-foreground max-w-2xl mx-auto">
+              Stay informed with our latest insights on Pennsylvania real estate markets, 
+              appraisal trends, and property valuation guidance.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+            {featuredPosts.map((post) => (
+              <Card key={post.id} className="border-0 shadow-elegant hover:shadow-lg transition-shadow">
+                <CardContent className="p-8">
+                  <div className="flex items-center text-sm text-muted-foreground mb-4">
+                    <Calendar className="w-4 h-4 mr-2" />
+                    {post.date}
+                  </div>
+                  <h3 className="heading-md mb-4">{post.title}</h3>
+                  <p className="body-elegant mb-6">{post.excerpt}</p>
+                  <NavLink to={`/blog/${post.id}`} className="inline-flex items-center text-primary hover:text-primary/80 transition-colors">
+                    Read More <ArrowRight className="w-4 h-4 ml-2" />
+                  </NavLink>
+                </CardContent>
+              </Card>
+            ))}
+          </div>
+
+          <div className="text-center">
+            <NavLink to="/market-insights">
+              <Button className="btn-luxury">
+                View All Articles
+              </Button>
+            </NavLink>
+          </div>
+        </div>
+      </section>
+
+      {/* FAQs Section */}
+      <section className="section-padding bg-luxury-cream">
+        <div className="container-luxury">
+          <div className="max-w-3xl mx-auto">
+            <div className="text-center mb-16">
+              <h2 className="heading-lg mb-6">Frequently Asked Questions</h2>
+              <p className="body-lg text-muted-foreground">
+                Get answers to common questions about property appraisals in Pennsylvania.
+              </p>
+            </div>
+
+            <Accordion type="single" collapsible className="space-y-4">
+              {faqs.map((faq, index) => (
+                <AccordionItem 
+                  key={index} 
+                  value={`item-${index}`}
+                  className="bg-background rounded-sm shadow-elegant px-6"
+                >
+                  <AccordionTrigger className="text-left hover:no-underline py-6">
+                    <span className="heading-sm">{faq.question}</span>
+                  </AccordionTrigger>
+                  <AccordionContent className="body-elegant pb-6">
+                    {faq.answer}
+                  </AccordionContent>
+                </AccordionItem>
+              ))}
+            </Accordion>
+
+            <div className="text-center mt-12">
+              <p className="body-lg mb-6">Still have questions?</p>
+              <NavLink to="/contact">
+                <Button className="btn-luxury">
+                  Contact Us
+                </Button>
+              </NavLink>
             </div>
           </div>
         </div>
