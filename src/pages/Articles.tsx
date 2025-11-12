@@ -143,8 +143,8 @@ const Articles = () => {
       <section className="section-luxury bg-gradient-to-br from-primary/5 via-background to-background">
         <div className="container-luxury">
           <div className="max-w-3xl mx-auto text-center">
-            <h2 className="heading-lg mb-6">Need a Professional Appraisal?</h2>
-            <p className="body-lg text-muted-foreground mb-8">
+            <h2 className="heading-lg mb-8">Need a Professional Appraisal?</h2>
+            <p className="body-lg text-muted-foreground mb-12">
               Get accurate property valuations from licensed Pennsylvania appraisers with 24-hour turnaround time.
             </p>
             <Link to="/request">
