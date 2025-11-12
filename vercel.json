@@ -6,6 +6,46 @@
       "permanent": true
     },
     {
+      "source": "/services/real-estate",
+      "destination": "https://www.ggappraisals.com/appraisals",
+      "permanent": true
+    },
+    {
+      "source": "/services/mortgage",
+      "destination": "https://www.ggappraisals.com/appraisals",
+      "permanent": true
+    },
+    {
+      "source": "/services/appraisals",
+      "destination": "https://www.ggappraisals.com/appraisals",
+      "permanent": true
+    },
+    {
+      "source": "/services/:path*",
+      "destination": "https://www.ggappraisals.com/appraisals",
+      "permanent": true
+    },
+    {
+      "source": "/reviews",
+      "destination": "https://www.ggappraisals.com/",
+      "permanent": true
+    },
+    {
+      "source": "/testimonials",
+      "destination": "https://www.ggappraisals.com/",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "destination": "https://www.ggappraisals.com/market-insights",
+      "permanent": true
+    },
+    {
+      "source": "/articles",
+      "destination": "https://www.ggappraisals.com/market-insights",
+      "permanent": true
+    },
+    {
       "source": "/:path(.*)",
       "has": [
         {
