@@ -1,7 +1,52 @@
 {
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/services",
+      "destination": "https://www.ggappraisals.com/appraisals",
+      "permanent": true
+    },
+    {
+      "source": "/services/real-estate",
+      "destination": "https://www.ggappraisals.com/appraisals",
+      "permanent": true
+    },
+    {
+      "source": "/services/mortgage",
+      "destination": "https://www.ggappraisals.com/appraisals",
+      "permanent": true
+    },
+    {
+      "source": "/services/appraisals",
+      "destination": "https://www.ggappraisals.com/appraisals",
+      "permanent": true
+    },
+    {
+      "source": "/services/:path*",
+      "destination": "https://www.ggappraisals.com/appraisals",
+      "permanent": true
+    },
+    {
+      "source": "/reviews",
+      "destination": "https://www.ggappraisals.com/",
+      "permanent": true
+    },
+    {
+      "source": "/testimonials",
+      "destination": "https://www.ggappraisals.com/",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "destination": "https://www.ggappraisals.com/market-insights",
+      "permanent": true
+    },
+    {
+      "source": "/articles",
+      "destination": "https://www.ggappraisals.com/market-insights",
+      "permanent": true
+    },
+    {
+      "source": "/:path(.*)",
       "has": [
         {
           "type": "host",
@@ -9,62 +54,6 @@
         }
       ],
       "destination": "https://www.ggappraisals.com/:path*",
-      "permanent": true
-    },
-    {
-      "source": "/:path*",
-      "has": [
-        {
-          "type": "host",
-          "value": "gg-cred-craft.vercel.app"
-        }
-      ],
-      "destination": "https://www.ggappraisals.com/:path*",
-      "permanent": true
-    },
-    {
-      "source": "/services",
-      "destination": "/appraisals",
-      "permanent": true
-    },
-    {
-      "source": "/services/real-estate",
-      "destination": "/appraisals",
-      "permanent": true
-    },
-    {
-      "source": "/services/mortgage",
-      "destination": "/appraisals",
-      "permanent": true
-    },
-    {
-      "source": "/services/appraisals",
-      "destination": "/appraisals",
-      "permanent": true
-    },
-    {
-      "source": "/services/:path*",
-      "destination": "/appraisals",
-      "permanent": true
-    },
-    {
-      "source": "/reviews",
-      "destination": "/",
-      "permanent": true
-    },
-    {
-      "source": "/testimonials",
-      "destination": "/",
-      "permanent": true
-    },
-    {
-      "source": "/blog",
-      "destination": "/market-insights",
-      "permanent": true
-    },
-    {
-      "source": "/articles",
-      "destination": "/market-insights",
       "permanent": true
     },
     {

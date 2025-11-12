@@ -20,7 +20,7 @@ const Contact = () => {
       icon: Mail,
       title: "Email",
       primary: "jordan@ggappraisals.com",
-      secondary: "jordancchaplin@gmail.com",
+      secondary: "Professional inquiries welcome",
       description: "Send us detailed information about your appraisal requirements for a comprehensive response."
     },
     {
@@ -65,7 +65,7 @@ const Contact = () => {
       "@type": "LocalBusiness",
       "name": "GG Appraisals",
       "telephone": "(267) 632-3162",
-      "email": ["jordan@ggappraisals.com", "jordancchaplin@gmail.com"],
+      "email": "jordan@ggappraisals.com",
       "areaServed": {
         "@type": "State",
         "name": "Pennsylvania",
@@ -91,7 +91,7 @@ const Contact = () => {
     <div className="min-h-screen">
       <SEO
         title="Contact GG Appraisals - Property Appraisal Services in PA"
-        description="Contact GG Appraisals for professional property appraisal services in Pennsylvania. Call (267) 632-3162 or email jordan@ggappraisals.com or jordancchaplin@gmail.com. Fast turnaround, licensed appraisers serving Philadelphia, Montgomery, and Delaware counties."
+        description="Contact GG Appraisals for professional property appraisal services in Pennsylvania. Call (267) 632-3162 or email jordan@ggappraisals.com. Fast turnaround, licensed appraisers serving Philadelphia, Montgomery, and Delaware counties."
         canonical="/contact"
         schema={schema}
       />
