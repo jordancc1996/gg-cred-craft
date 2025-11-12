@@ -57,6 +57,17 @@
       "permanent": true
     },
     {
+      "source": "/:path(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "gg-cred-craft.vercel.app"
+        }
+      ],
+      "destination": "https://www.ggappraisals.com/:path*",
+      "permanent": true
+    },
+    {
       "source": "/:path*/",
       "destination": "/:path*",
       "permanent": true
