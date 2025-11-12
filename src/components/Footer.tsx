@@ -54,7 +54,10 @@ const Footer = () => {
               </div>
               <div className="flex items-center space-x-3">
                 <Mail size={18} className="text-primary-foreground/60" />
-                <span className="text-primary-foreground/80">jordan@ggappraisals.com</span>
+                <div className="text-primary-foreground/80">
+                  <p>jordan@ggappraisals.com</p>
+                  <p>jordancchaplin@gmail.com</p>
+                </div>
               </div>
               <div className="flex items-start space-x-3">
                 <MapPin size={18} className="text-primary-foreground/60 mt-1" />
