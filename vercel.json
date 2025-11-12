@@ -2,12 +2,23 @@
   "redirects": [
     {
       "source": "/services",
-      "destination": "/appraisals",
+      "destination": "https://www.ggappraisals.com/appraisals",
       "permanent": true
     },
     {
-      "source": "/(.*)/",
-      "destination": "/$1",
+      "source": "/:path(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "ggappraisals.com"
+        }
+      ],
+      "destination": "https://www.ggappraisals.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*/",
+      "destination": "/:path*",
       "permanent": true
     }
   ],
@@ -24,6 +35,22 @@
         {
           "key": "X-Robots-Tag",
           "value": "index, follow"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=63072000; includeSubDomains; preload"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
         }
       ]
     }
