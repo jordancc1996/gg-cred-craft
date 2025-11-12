@@ -91,7 +91,7 @@ const Articles = () => {
       <section className="relative py-20 bg-gradient-to-br from-background via-background to-primary/5">
         <div className="container-luxury">
           <div className="max-w-3xl mx-auto text-center">
-            <h1 className="heading-xl mb-6">Appraisal Articles & Insights</h1>
+            <h1 className="heading-xl mb-6">Appraisal Articles</h1>
             <p className="body-lg text-muted-foreground">
               Educational content about residential property appraisals, valuations, and the appraisal process in Pennsylvania.
             </p>
