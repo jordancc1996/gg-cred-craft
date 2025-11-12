@@ -9,7 +9,7 @@ const Header = () => {
   const navItems = [
     { name: "About", path: "/about" },
     { name: "Appraisals", path: "/appraisals" },
-    { name: "Articles", path: "/market-insights" },
+    { name: "Articles", path: "/articles" },
     { name: "Market Insights", path: "/market-insights" },
     { name: "Tax Appeals", path: "/tax-appeals" },
     { name: "Contact", path: "/contact" },
