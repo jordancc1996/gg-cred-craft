@@ -1,72 +1,12 @@
-import { TrendingUp, TrendingDown, Home, MapPin, DollarSign, Calendar, Clock, ArrowRight } from "lucide-react";
+import { TrendingUp, TrendingDown, Home, MapPin, DollarSign, Calendar } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
-import { Button } from "@/components/ui/button";
-import { Link } from "react-router-dom";
 import marketInsightsHeroBg from "@/assets/market-insights-hero-bg.jpg";
 import SEO from "@/components/SEO";
 import Breadcrumb from "@/components/Breadcrumb";
 import RelatedContent from "@/components/RelatedContent";
 
 const MarketInsights = () => {
-  const blogPosts = [
-    {
-      id: 2,
-      title: "Philadelphia Investment Properties: Historic Neighborhoods Show Strong Returns",
-      excerpt: "Analysis of rental yields and appreciation rates in Philadelphia's most sought-after historic districts.",
-      content: "Philadelphia's historic neighborhoods continue to attract both local and out-of-state investors, with properties in areas like Rittenhouse Square and Society Hill showing consistent 6-8% annual appreciation...",
-      date: "December 10, 2024",
-      readTime: "6 min read",
-      author: "Investment Research Team",
-      featured: true,
-      image: "/api/placeholder/600/400"
-    },
-    {
-      id: 3,
-      title: "Interest Rate Impact: What Rising Rates Mean for Real Estate Investments",
-      excerpt: "Expert analysis on how changing interest rates affect property valuations and investment strategies in today's market.",
-      content: "As interest rates continue to fluctuate, real estate investors must adapt their strategies to maintain profitability. Recent data shows that while higher rates initially slow market activity, they also create opportunities for cash buyers and long-term investors...",
-      date: "December 8, 2024",
-      readTime: "7 min read",
-      author: "Financial Analysis Team",
-      featured: false,
-      image: "/api/placeholder/400/300"
-    },
-    {
-      id: 4,
-      title: "Home Appraisal Process: What Every Homeowner Should Know",
-      excerpt: "Complete guide to residential appraisals, from preparation to understanding your appraisal report and factors that affect home value.",
-      content: "Understanding the home appraisal process is crucial for homeowners, whether you're buying, selling, refinancing, or simply curious about your property's value...",
-      date: "December 5, 2024",
-      readTime: "7 min read",
-      author: "Residential Appraisal Team",
-      featured: false,
-      image: "/api/placeholder/400/300"
-    },
-    {
-      id: 5,
-      title: "First-Time Buyer Programs: Navigating Government Assistance in 2024",
-      excerpt: "Complete guide to federal and state programs helping first-time homebuyers enter the market.",
-      content: "First-time homebuyer programs continue to evolve, with new initiatives launched in 2024 to help address affordability concerns. From down payment assistance to favorable loan terms, these programs are making homeownership more accessible...",
-      date: "December 3, 2024",
-      readTime: "5 min read",
-      author: "Policy Research Team",
-      featured: false,
-      image: "/api/placeholder/400/300"
-    },
-    {
-      id: 6,
-      title: "Luxury Market Insights: High-End Properties Maintain Resilience",
-      excerpt: "Analysis of the luxury real estate segment and why premium properties continue to attract investors.",
-      content: "The luxury real estate market has shown remarkable resilience despite economic uncertainties. Properties above the $1 million threshold continue to see strong demand, particularly from international buyers and high-net-worth individuals seeking tangible assets...",
-      date: "November 30, 2024",
-      readTime: "8 min read",
-      author: "Luxury Market Team",
-      featured: false,
-      image: "/api/placeholder/400/300"
-    }
-  ];
   const philadelphiaData = {
     medianPrice: "$325,000",
     priceChange: "+4.5%",
@@ -143,19 +83,19 @@ const MarketInsights = () => {
 
   const relatedLinks = [
     {
-      title: "Our Appraisals",
-      description: "Discover how our professional appraisal services can help you make informed real estate decisions.",
-      href: "/appraisals"
+      title: "Trends & Analysis",
+      description: "Expert analysis of market trends and economic indicators affecting property values.",
+      href: "/trends-analysis"
+    },
+    {
+      title: "Blogs",
+      description: "Expert insights, success stories, and guidance on real estate investment.",
+      href: "/blogs"
     },
     {
       title: "Request Appraisal",
       description: "Get an accurate property valuation based on current market trends and data.",
       href: "/request"
-    },
-    {
-      title: "About Us",
-      description: "Learn about our team of licensed appraisers and their expertise in PA markets.",
-      href: "/about"
     }
   ];
 
@@ -189,6 +129,7 @@ const MarketInsights = () => {
         { label: "Home", href: "/" },
         { label: "Market Insights" }
       ]} />
+
       {/* Hero Section */}
       <section 
         className="section-padding relative bg-cover bg-center bg-no-repeat"
@@ -210,178 +151,39 @@ const MarketInsights = () => {
       {/* Main Content */}
       <section className="section-padding bg-luxury-cream">
         <div className="container-luxury">
-
-          <Tabs defaultValue="overview" className="w-full">
-            <TabsList className="grid w-full grid-cols-3 mb-8">
-              <TabsTrigger value="overview">Market Overview</TabsTrigger>
-              <TabsTrigger value="trends">Trends & Analysis</TabsTrigger>
-              <TabsTrigger value="blog">Blog Posts</TabsTrigger>
-            </TabsList>
-
-            <TabsContent value="overview">
-              <div className="max-w-2xl mx-auto">
-                <MarketCard 
-                  title="Philadelphia, Pennsylvania" 
-                  data={philadelphiaData}
-                  location="philadelphia"
-                />
-              </div>
-            </TabsContent>
-
-            <TabsContent value="trends">
-              <div className="max-w-2xl mx-auto">
-                <Card className="border-0 bg-background shadow-elegant">
-                  <CardHeader>
-                    <CardTitle className="heading-md">Philadelphia Market Trends</CardTitle>
-                  </CardHeader>
-                  <CardContent className="space-y-4">
-                    <div className="space-y-3">
-                      <div className="flex justify-between items-center">
-                        <span className="text-sm">Price Growth (YoY)</span>
-                        <span className="font-semibold text-green-600">+4.5%</span>
-                      </div>
-                      <div className="flex justify-between items-center">
-                        <span className="text-sm">Population Growth</span>
-                        <span className="font-semibold">+0.8%</span>
-                      </div>
-                      <div className="flex justify-between items-center">
-                        <span className="text-sm">Job Market Growth</span>
-                        <span className="font-semibold">+1.9%</span>
-                      </div>
-                      <div className="flex justify-between items-center">
-                        <span className="text-sm">Market Stability</span>
-                        <span className="font-semibold text-green-600">High</span>
-                      </div>
-                    </div>
-                  </CardContent>
-                </Card>
-              </div>
-            </TabsContent>
-
-            <TabsContent value="blog">
-              <div className="space-y-8">
-                <div className="text-center mb-12">
-                  <h2 className="heading-lg mb-4">Market Insights & Resources</h2>
-                  <p className="body-lg text-muted-foreground max-w-2xl mx-auto">
-                    Stay informed with the latest insights, success stories, and expert guidance on 
-                    your real estate investment journey.
-                  </p>
-                </div>
-
-                {/* Featured Post */}
-                {blogPosts.find(post => post.featured) && (
-                  <div className="mb-12">
-                    {(() => {
-                      const featuredPost = blogPosts.find(post => post.featured);
-                      return (
-                        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
-                          <div className="relative h-96 rounded-sm overflow-hidden">
-                            <img 
-                              src={featuredPost?.image} 
-                              alt={featuredPost?.title}
-                              className="w-full h-full object-cover"
-                            />
-                          </div>
-                          <div className="space-y-4">
-                            <Badge variant="secondary" className="text-xs font-medium">
-                              Featured Post
-                            </Badge>
-                            <h3 className="heading-lg">{featuredPost?.title}</h3>
-                            <p className="body-elegant text-muted-foreground">
-                              {featuredPost?.excerpt}
-                            </p>
-                            <div className="flex items-center gap-4 text-sm text-muted-foreground">
-                              <span>{featuredPost?.date}</span>
-                              <div className="flex items-center gap-1">
-                                <Clock className="w-4 h-4" />
-                                <span>{featuredPost?.readTime}</span>
-                              </div>
-                            </div>
-                            <Link to={`/blog/${featuredPost?.id}`}>
-                              <Button variant="outline" className="group">
-                                Read More
-                                <ArrowRight className="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1" />
-                              </Button>
-                            </Link>
-                          </div>
-                        </div>
-                      );
-                    })()}
-                  </div>
-                )}
-
-                {/* Other Posts */}
-                <div className="space-y-6">
-                  <h3 className="heading-md">Latest Posts</h3>
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    {blogPosts.filter(post => !post.featured).map((post) => (
-                      <Card key={post.id} className="border-0 bg-background shadow-elegant group hover:shadow-xl transition-shadow">
-                        <div className="relative h-48 overflow-hidden rounded-t-sm">
-                          <img 
-                            src={post.image} 
-                            alt={post.title}
-                            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-                          />
-                        </div>
-                        <CardContent className="p-6 space-y-4">
-                          <h4 className="heading-sm group-hover:text-primary transition-colors">
-                            {post.title}
-                          </h4>
-                          <p className="text-sm text-muted-foreground line-clamp-2">
-                            {post.excerpt}
-                          </p>
-                          <div className="flex items-center justify-between">
-                            <div className="flex items-center gap-2 text-xs text-muted-foreground">
-                              <span>{post.date}</span>
-                              <span>•</span>
-                              <span>{post.readTime}</span>
-                            </div>
-                            <Link to={`/blog/${post.id}`}>
-                              <Button variant="ghost" size="sm" className="text-primary hover:text-primary-dark">
-                                Read More <ArrowRight className="w-3 h-3 ml-1" />
-                              </Button>
-                            </Link>
-                          </div>
-                        </CardContent>
-                      </Card>
-                    ))}
-                  </div>
-                </div>
-              </div>
-            </TabsContent>
-          </Tabs>
-
-          <div className="mt-12 text-center bg-background p-8 rounded-sm shadow-elegant">
-            <h3 className="heading-md mb-4">Need Professional Market Analysis?</h3>
-            <p className="body-elegant mb-6 max-w-2xl mx-auto">
-              Our licensed appraisers provide detailed market analysis and comparative market analysis (CMA) 
-              reports tailored to your specific property and investment goals.
-            </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <a href="/contact" className="btn-luxury">Contact Our Team</a>
-              <a href="/request" className="btn-luxury-outline">Request Analysis</a>
+          <div className="max-w-2xl mx-auto">
+            <div className="text-center mb-12">
+              <h2 className="heading-lg mb-4">Philadelphia Market Overview</h2>
+              <p className="body-lg text-muted-foreground">
+                Current real estate market statistics and key indicators for the Philadelphia metropolitan area.
+              </p>
             </div>
+            <MarketCard 
+              title="Philadelphia, Pennsylvania" 
+              data={philadelphiaData}
+              location="philadelphia"
+            />
           </div>
         </div>
       </section>
 
-      <RelatedContent links={relatedLinks} title="Learn More" />
-
       {/* CTA Section */}
-      <section className="section-padding bg-primary text-primary-foreground">
-        <div className="container-luxury text-center">
-          <h2 className="heading-lg mb-6">Need a Professional Appraisal?</h2>
-          <p className="body-lg mb-8 max-w-2xl mx-auto opacity-90">
-            Get expert property valuation insights backed by current market data 
-            and years of experience.
-          </p>
-          <Link to="/request">
-            <Button className="btn-luxury-outline text-primary-foreground border-primary-foreground hover:bg-primary-foreground hover:text-primary">
+      <section className="section-padding bg-background">
+        <div className="container-luxury">
+          <div className="max-w-3xl mx-auto text-center">
+            <h2 className="heading-lg mb-4">Need an Accurate Property Valuation?</h2>
+            <p className="body-lg text-muted-foreground mb-8">
+              Our certified appraisers provide comprehensive valuations based on current market data and trends. 
+              Get your professional appraisal report with a 24-hour turnaround.
+            </p>
+            <a href="/request" className="btn-luxury inline-block">
               Request Appraisal
-            </Button>
-          </Link>
+            </a>
+          </div>
         </div>
       </section>
+
+      <RelatedContent links={relatedLinks} title="Explore More Resources" />
     </div>
   );
 };

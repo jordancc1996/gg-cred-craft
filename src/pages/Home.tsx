@@ -1,5 +1,5 @@
 import { NavLink } from "react-router-dom";
-import { CheckCircle, Clock, Shield, Star, ArrowRight, Calendar } from "lucide-react";
+import { CheckCircle, Clock, Shield, Star, ArrowRight, TrendingUp, BarChart3, BookOpen } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import {
@@ -231,41 +231,71 @@ const Home = () => {
         </div>
       </section>
 
-      {/* Blog Section */}
+      {/* Resources Section */}
       <section className="section-padding bg-background">
         <div className="container-luxury">
           <div className="text-center mb-16">
-            <h2 className="heading-lg mb-6">Market Insights & Resources</h2>
+            <h2 className="heading-lg mb-6">Explore Our Resources</h2>
             <p className="body-lg text-muted-foreground max-w-2xl mx-auto">
-              Stay informed with our latest insights on Pennsylvania real estate markets, 
-              appraisal trends, and property valuation guidance.
+              Stay informed with comprehensive market data, expert analysis, and investment insights 
+              for Pennsylvania real estate.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
-            {featuredPosts.map((post) => (
-              <Card key={post.id} className="border-0 shadow-elegant hover:shadow-lg transition-shadow">
-                <CardContent className="p-8">
-                  <div className="flex items-center text-sm text-muted-foreground mb-4">
-                    <Calendar className="w-4 h-4 mr-2" />
-                    {post.date}
-                  </div>
-                  <h3 className="heading-md mb-4">{post.title}</h3>
-                  <p className="body-elegant mb-6">{post.excerpt}</p>
-                  <NavLink to={`/blog/${post.id}`} className="inline-flex items-center text-primary hover:text-primary/80 transition-colors">
-                    Read More <ArrowRight className="w-4 h-4 ml-2" />
-                  </NavLink>
-                </CardContent>
-              </Card>
-            ))}
-          </div>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <Card className="border-0 shadow-elegant hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+              <CardContent className="p-8 text-center">
+                <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                  <TrendingUp className="w-8 h-8 text-primary" />
+                </div>
+                <h3 className="heading-md mb-4">Market Insights</h3>
+                <p className="body-elegant text-muted-foreground mb-6">
+                  Current real estate market data, statistics, and key indicators for Philadelphia and Pennsylvania.
+                </p>
+                <NavLink to="/market-insights">
+                  <Button variant="outline" className="group">
+                    View Data
+                    <ArrowRight className="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1" />
+                  </Button>
+                </NavLink>
+              </CardContent>
+            </Card>
 
-          <div className="text-center">
-            <NavLink to="/market-insights">
-              <Button className="btn-luxury">
-                View All Articles
-              </Button>
-            </NavLink>
+            <Card className="border-0 shadow-elegant hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+              <CardContent className="p-8 text-center">
+                <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                  <BarChart3 className="w-8 h-8 text-primary" />
+                </div>
+                <h3 className="heading-md mb-4">Trends & Analysis</h3>
+                <p className="body-elegant text-muted-foreground mb-6">
+                  Expert analysis of market trends, growth patterns, and economic indicators affecting property values.
+                </p>
+                <NavLink to="/trends-analysis">
+                  <Button variant="outline" className="group">
+                    Read Analysis
+                    <ArrowRight className="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1" />
+                  </Button>
+                </NavLink>
+              </CardContent>
+            </Card>
+
+            <Card className="border-0 shadow-elegant hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+              <CardContent className="p-8 text-center">
+                <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                  <BookOpen className="w-8 h-8 text-primary" />
+                </div>
+                <h3 className="heading-md mb-4">Investment Blog</h3>
+                <p className="body-elegant text-muted-foreground mb-6">
+                  Expert insights, success stories, and guidance on real estate investment in Pennsylvania.
+                </p>
+                <NavLink to="/blogs">
+                  <Button variant="outline" className="group">
+                    Read Posts
+                    <ArrowRight className="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1" />
+                  </Button>
+                </NavLink>
+              </CardContent>
+            </Card>
           </div>
         </div>
       </section>
