@@ -6,7 +6,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { HelmetProvider } from 'react-helmet-async';
 import Header from "./components/Header";
 import Footer from "./components/Footer";
-import CallToAction from "./components/CallToAction";
+import AppraisalRequestForm from "./components/AppraisalRequestForm";
 import Home from "./pages/Home";
 import About from "./pages/About";
 import Appraisals from "./pages/Appraisals";
@@ -47,7 +47,7 @@ const App = () => (
                 <Route path="*" element={<NotFound />} />
               </Routes>
             </main>
-            <CallToAction />
+            <AppraisalRequestForm />
             <Footer />
           </div>
         </BrowserRouter>
