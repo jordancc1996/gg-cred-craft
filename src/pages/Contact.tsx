@@ -244,28 +244,6 @@ const Contact = () => {
         </div>
       </section>
 
-      {/* CTA Section */}
-      <section className="section-padding bg-primary text-primary-foreground">
-        <div className="container-luxury text-center">
-          <h2 className="heading-lg mb-6">Ready to Get Started?</h2>
-          <p className="body-lg mb-8 max-w-2xl mx-auto opacity-90">
-            Contact us today to discuss your appraisal needs. Our professional team 
-            is ready to provide fast, accurate, and reliable property valuations.
-          </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <NavLink to="/request">
-              <Button className="btn-luxury-outline text-primary-foreground border-primary-foreground hover:bg-primary-foreground hover:text-primary">
-                Request Appraisal
-              </Button>
-            </NavLink>
-            <Button className="btn-luxury-ghost text-primary-foreground hover:border-primary-foreground">
-              <Phone className="w-4 h-4 mr-2" />
-              Call (267) 632-3162
-            </Button>
-          </div>
-        </div>
-      </section>
-
       <RelatedContent links={relatedLinks} title="Next Steps" />
     </div>
   );
