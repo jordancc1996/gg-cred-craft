@@ -339,22 +339,6 @@ const Home = () => {
           </div>
         </div>
       </section>
-
-      {/* CTA Section */}
-      <section className="section-padding bg-primary text-primary-foreground">
-        <div className="container-luxury text-center">
-          <h2 className="heading-lg mb-6">Ready to Get Started?</h2>
-          <p className="body-lg mb-8 max-w-2xl mx-auto opacity-90">
-            Get your professional property appraisal today. Our streamlined process 
-            makes it easy to request and receive your valuation quickly.
-          </p>
-          <NavLink to="/request">
-            <Button className="btn-luxury-outline text-primary-foreground border-primary-foreground hover:bg-primary-foreground hover:text-primary">
-              Request Your Appraisal
-            </Button>
-          </NavLink>
-        </div>
-      </section>
     </div>
   );
 };

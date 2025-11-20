@@ -189,22 +189,6 @@ const TrendsAnalysis = () => {
         </div>
       </section>
 
-      {/* CTA Section */}
-      <section className="section-padding bg-background">
-        <div className="container-luxury">
-          <div className="max-w-3xl mx-auto text-center">
-            <h2 className="heading-lg mb-4">Need Expert Property Valuation?</h2>
-            <p className="body-lg text-muted-foreground mb-8">
-              Our certified appraisers provide accurate valuations based on comprehensive market analysis 
-              and current trends. Get your professional appraisal report today.
-            </p>
-            <a href="/request" className="btn-luxury inline-block">
-              Request Appraisal
-            </a>
-          </div>
-        </div>
-      </section>
-
       <RelatedContent links={relatedLinks} title="Explore More Resources" />
     </div>
   );

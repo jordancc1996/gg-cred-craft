@@ -138,24 +138,6 @@ const Articles = () => {
           </div>
         </div>
       </section>
-
-      {/* CTA Section */}
-      <section className="section-luxury bg-gradient-to-br from-primary/5 via-background to-background">
-        <div className="container-luxury">
-          <div className="max-w-3xl mx-auto text-center">
-            <h2 className="heading-lg mb-6">Need a Professional Appraisal?</h2>
-            <p className="body-lg text-muted-foreground mb-8">
-              Get accurate property valuations from licensed Pennsylvania appraisers with 24-hour turnaround time.
-            </p>
-            <Link to="/request">
-              <Button size="lg" className="btn-luxury">
-                Request an Appraisal
-                <ArrowRight className="ml-2" size={20} />
-              </Button>
-            </Link>
-          </div>
-        </div>
-      </section>
     </div>
   );
 };

@@ -287,29 +287,6 @@ const Appraisals = () => {
       </section>
 
       <RelatedContent links={relatedLinks} title="Learn More" />
-
-      {/* CTA Section */}
-      <section className="section-padding bg-primary text-primary-foreground">
-        <div className="container-luxury text-center">
-          <h2 className="heading-lg mb-6">Need a Fast, Accurate Appraisal?</h2>
-          <p className="body-lg mb-8 max-w-2xl mx-auto opacity-90">
-            Get your residential property appraisal in 24 hours. Whether it's for divorce, 
-            refinancing, estate settlement, or buying/selling—we deliver when you need it.
-          </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <NavLink to="/request">
-              <Button className="btn-luxury-outline text-primary-foreground border-primary-foreground hover:bg-primary-foreground hover:text-primary">
-                Request 24-Hour Appraisal
-              </Button>
-            </NavLink>
-            <NavLink to="/contact">
-              <Button className="btn-luxury-ghost text-primary-foreground hover:border-primary-foreground">
-                Call (267) 632-3162
-              </Button>
-            </NavLink>
-          </div>
-        </div>
-      </section>
     </div>
   );
 };

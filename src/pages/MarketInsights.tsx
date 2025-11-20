@@ -167,22 +167,6 @@ const MarketInsights = () => {
         </div>
       </section>
 
-      {/* CTA Section */}
-      <section className="section-padding bg-background">
-        <div className="container-luxury">
-          <div className="max-w-3xl mx-auto text-center">
-            <h2 className="heading-lg mb-4">Need an Accurate Property Valuation?</h2>
-            <p className="body-lg text-muted-foreground mb-8">
-              Our certified appraisers provide comprehensive valuations based on current market data and trends. 
-              Get your professional appraisal report with a 24-hour turnaround.
-            </p>
-            <a href="/request" className="btn-luxury inline-block">
-              Request Appraisal
-            </a>
-          </div>
-        </div>
-      </section>
-
       <RelatedContent links={relatedLinks} title="Explore More Resources" />
     </div>
   );

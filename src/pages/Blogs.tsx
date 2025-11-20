@@ -219,22 +219,6 @@ const Blogs = () => {
         </div>
       </section>
 
-      {/* CTA Section */}
-      <section className="section-padding bg-background">
-        <div className="container-luxury">
-          <div className="max-w-3xl mx-auto text-center">
-            <h2 className="heading-lg mb-4">Ready to Invest in Real Estate?</h2>
-            <p className="body-lg text-muted-foreground mb-8">
-              Start with an accurate property valuation from our certified appraisers. 
-              Make informed investment decisions backed by professional analysis.
-            </p>
-            <a href="/request" className="btn-luxury inline-block">
-              Request Appraisal
-            </a>
-          </div>
-        </div>
-      </section>
-
       <RelatedContent links={relatedLinks} title="Explore More Resources" />
     </div>
   );

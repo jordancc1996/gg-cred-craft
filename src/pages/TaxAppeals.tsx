@@ -344,24 +344,6 @@ const TaxAppeals = () => {
       </section>
 
       <RelatedContent links={relatedLinks} title="Next Steps" />
-
-      {/* CTA Section */}
-      <section className="py-20 bg-primary text-primary-foreground">
-        <div className="container-luxury text-center">
-          <h2 className="heading-lg mb-4">Ready to Challenge Your Property Tax Assessment?</h2>
-          <p className="text-xl mb-8 opacity-90 max-w-3xl mx-auto">
-            Don't overpay on property taxes. Let our certified appraisers help you get 
-            the fair assessment you deserve.
-          </p>
-          <div className="flex justify-center">
-            <NavLink to="/request">
-              <Button size="lg" variant="secondary">
-                Request Tax Appeal Appraisal
-              </Button>
-            </NavLink>
-          </div>
-        </div>
-      </section>
     </div>
   );
 };
