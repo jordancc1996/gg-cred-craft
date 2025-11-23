@@ -2,36 +2,37 @@ import SEO from "@/components/SEO";
 import Breadcrumb from "@/components/Breadcrumb";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { BookOpen, TrendingUp, Shield, MapPin, Search } from "lucide-react";
+import { NavLink } from "react-router-dom";
 import educationHeroBg from "@/assets/services-hero-bg.jpg";
 
 const Education = () => {
   const coreConcepts = [
-    "Real Estate Terminology",
-    "Understanding Real Estate",
-    "Modeling",
-    "How to Analyze a Deal in 5 Minutes",
-    "How Are Real Estate Properties Sold",
-    "Learning the Principles"
+    { title: "Real Estate Terminology", path: "/education/real-estate-terminology" },
+    { title: "Understanding Real Estate", path: "/education/understanding-real-estate" },
+    { title: "Modeling", path: "/education/modeling" },
+    { title: "How to Analyze a Deal in 5 Minutes", path: "/education/analyze-deal" },
+    { title: "How Are Real Estate Properties Sold", path: "/education/how-properties-sold" },
+    { title: "Learning the Principles", path: "/education/learning-principles" }
   ];
 
   const valuationMetrics = [
-    "Cap Rate",
-    "Replacement Cost",
-    "Property Taxes"
+    { title: "Cap Rate", path: "/education/cap-rate" },
+    { title: "Replacement Cost", path: "/education/replacement-cost" },
+    { title: "Property Taxes", path: "/education/property-taxes" }
   ];
 
   const riskManagement = [
-    "Risk Management 101",
-    "Risk Management Example"
+    { title: "Risk Management 101", path: "/education/risk-management-101" },
+    { title: "Risk Management Example", path: "/education/risk-management-example" }
   ];
 
   const marketSelection = [
-    "How to Choose a Market Part 1",
-    "How to Choose a Market Part 2"
+    { title: "How to Choose a Market Part 1", path: "/education/choose-market-part-1" },
+    { title: "How to Choose a Market Part 2", path: "/education/choose-market-part-2" }
   ];
 
   const dueDiligence = [
-    "What to Look For in a Site Visit"
+    { title: "What to Look For in a Site Visit", path: "/education/site-visit" }
   ];
 
   const schema = {
@@ -91,16 +92,18 @@ const Education = () => {
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
               {coreConcepts.map((concept, index) => (
-                <Card key={index} className="border-0 shadow-elegant hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
-                  <CardHeader>
-                    <CardTitle className="text-xl">{concept}</CardTitle>
-                  </CardHeader>
-                  <CardContent>
-                    <p className="text-muted-foreground">
-                      Essential knowledge for understanding residential property valuation and appraisal fundamentals.
-                    </p>
-                  </CardContent>
-                </Card>
+                <NavLink key={index} to={concept.path} className="block">
+                  <Card className="border-0 shadow-elegant hover:shadow-xl transition-all duration-300 hover:-translate-y-1 cursor-pointer h-full">
+                    <CardHeader>
+                      <CardTitle className="text-xl">{concept.title}</CardTitle>
+                    </CardHeader>
+                    <CardContent>
+                      <p className="text-muted-foreground">
+                        Essential knowledge for understanding residential property valuation and appraisal fundamentals.
+                      </p>
+                    </CardContent>
+                  </Card>
+                </NavLink>
               ))}
             </div>
           </div>
@@ -115,16 +118,18 @@ const Education = () => {
             </div>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               {valuationMetrics.map((metric, index) => (
-                <Card key={index} className="border-0 shadow-elegant hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
-                  <CardHeader>
-                    <CardTitle className="text-xl">{metric}</CardTitle>
-                  </CardHeader>
-                  <CardContent>
-                    <p className="text-muted-foreground">
-                      Key metrics used in determining accurate property values and investment returns.
-                    </p>
-                  </CardContent>
-                </Card>
+                <NavLink key={index} to={metric.path} className="block">
+                  <Card className="border-0 shadow-elegant hover:shadow-xl transition-all duration-300 hover:-translate-y-1 cursor-pointer h-full">
+                    <CardHeader>
+                      <CardTitle className="text-xl">{metric.title}</CardTitle>
+                    </CardHeader>
+                    <CardContent>
+                      <p className="text-muted-foreground">
+                        Key metrics used in determining accurate property values and investment returns.
+                      </p>
+                    </CardContent>
+                  </Card>
+                </NavLink>
               ))}
             </div>
           </div>
@@ -139,16 +144,18 @@ const Education = () => {
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {riskManagement.map((topic, index) => (
-                <Card key={index} className="border-0 shadow-elegant hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
-                  <CardHeader>
-                    <CardTitle className="text-xl">{topic}</CardTitle>
-                  </CardHeader>
-                  <CardContent>
-                    <p className="text-muted-foreground">
-                      Learn strategies to identify and mitigate risks in residential real estate transactions.
-                    </p>
-                  </CardContent>
-                </Card>
+                <NavLink key={index} to={topic.path} className="block">
+                  <Card className="border-0 shadow-elegant hover:shadow-xl transition-all duration-300 hover:-translate-y-1 cursor-pointer h-full">
+                    <CardHeader>
+                      <CardTitle className="text-xl">{topic.title}</CardTitle>
+                    </CardHeader>
+                    <CardContent>
+                      <p className="text-muted-foreground">
+                        Learn strategies to identify and mitigate risks in residential real estate transactions.
+                      </p>
+                    </CardContent>
+                  </Card>
+                </NavLink>
               ))}
             </div>
           </div>
@@ -163,16 +170,18 @@ const Education = () => {
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {marketSelection.map((topic, index) => (
-                <Card key={index} className="border-0 shadow-elegant hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
-                  <CardHeader>
-                    <CardTitle className="text-xl">{topic}</CardTitle>
-                  </CardHeader>
-                  <CardContent>
-                    <p className="text-muted-foreground">
-                      Understand how to evaluate and select the right real estate markets in Pennsylvania.
-                    </p>
-                  </CardContent>
-                </Card>
+                <NavLink key={index} to={topic.path} className="block">
+                  <Card className="border-0 shadow-elegant hover:shadow-xl transition-all duration-300 hover:-translate-y-1 cursor-pointer h-full">
+                    <CardHeader>
+                      <CardTitle className="text-xl">{topic.title}</CardTitle>
+                    </CardHeader>
+                    <CardContent>
+                      <p className="text-muted-foreground">
+                        Understand how to evaluate and select the right real estate markets in Pennsylvania.
+                      </p>
+                    </CardContent>
+                  </Card>
+                </NavLink>
               ))}
             </div>
           </div>
@@ -187,16 +196,18 @@ const Education = () => {
             </div>
             <div className="grid grid-cols-1 gap-6 max-w-2xl">
               {dueDiligence.map((topic, index) => (
-                <Card key={index} className="border-0 shadow-elegant hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
-                  <CardHeader>
-                    <CardTitle className="text-xl">{topic}</CardTitle>
-                  </CardHeader>
-                  <CardContent>
-                    <p className="text-muted-foreground">
-                      Critical factors to examine during property inspections and site evaluations.
-                    </p>
-                  </CardContent>
-                </Card>
+                <NavLink key={index} to={topic.path} className="block">
+                  <Card className="border-0 shadow-elegant hover:shadow-xl transition-all duration-300 hover:-translate-y-1 cursor-pointer h-full">
+                    <CardHeader>
+                      <CardTitle className="text-xl">{topic.title}</CardTitle>
+                    </CardHeader>
+                    <CardContent>
+                      <p className="text-muted-foreground">
+                        Critical factors to examine during property inspections and site evaluations.
+                      </p>
+                    </CardContent>
+                  </Card>
+                </NavLink>
               ))}
             </div>
           </div>
