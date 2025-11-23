@@ -15,6 +15,7 @@ import Articles from "./pages/Articles";
 import MarketInsights from "./pages/MarketInsights";
 import TrendsAnalysis from "./pages/TrendsAnalysis";
 import Blogs from "./pages/Blogs";
+import Education from "./pages/Education";
 import TaxAppeals from "./pages/TaxAppeals";
 import BlogPost from "./pages/BlogPost";
 import Request from "./pages/Request";
@@ -42,6 +43,7 @@ const App = () => (
                 <Route path="/market-insights" element={<MarketInsights />} />
                 <Route path="/trends-analysis" element={<TrendsAnalysis />} />
                 <Route path="/blogs" element={<Blogs />} />
+                <Route path="/education" element={<Education />} />
                 <Route path="/tax-appeals" element={<TaxAppeals />} />
                 <Route path="/blog/:id" element={<BlogPost />} />
                 <Route path="/request" element={<Request />} />
