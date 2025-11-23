@@ -38,9 +38,11 @@ const Header = () => {
                 {item.name}
               </NavLink>
             ))}
-            <NavLink to="/request">
-              <Button className="btn-luxury">Request Appraisal</Button>
-            </NavLink>
+            <div className="ml-2">
+              <NavLink to="/request">
+                <Button className="btn-luxury">Request Appraisal</Button>
+              </NavLink>
+            </div>
           </nav>
 
           {/* Mobile Menu Button */}
