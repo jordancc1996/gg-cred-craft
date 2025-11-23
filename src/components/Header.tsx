@@ -22,11 +22,11 @@ const Header = () => {
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
           <NavLink to="/" className="flex items-center space-x-2">
-            <span className="heading-md font-bold text-primary">GG Appraisals</span>
+            <span className="heading-md font-bold text-primary whitespace-nowrap">GG Appraisals</span>
           </NavLink>
 
           {/* Desktop Navigation */}
-          <nav className="hidden md:flex items-center space-x-6">
+          <nav className="hidden md:flex items-center gap-8">
             {navItems.map((item) => (
               <NavLink
                 key={item.name}
