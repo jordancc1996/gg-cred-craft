@@ -21,6 +21,20 @@ import BlogPost from "./pages/BlogPost";
 import Request from "./pages/Request";
 import Contact from "./pages/Contact";
 import NotFound from "./pages/NotFound";
+import RealEstateTerminology from "./pages/education/RealEstateTerminology";
+import UnderstandingRealEstate from "./pages/education/UnderstandingRealEstate";
+import Modeling from "./pages/education/Modeling";
+import AnalyzeDeal from "./pages/education/AnalyzeDeal";
+import HowPropertiesSold from "./pages/education/HowPropertiesSold";
+import LearningPrinciples from "./pages/education/LearningPrinciples";
+import CapRate from "./pages/education/CapRate";
+import ReplacementCost from "./pages/education/ReplacementCost";
+import PropertyTaxes from "./pages/education/PropertyTaxes";
+import RiskManagement101 from "./pages/education/RiskManagement101";
+import RiskManagementExample from "./pages/education/RiskManagementExample";
+import ChooseMarketPart1 from "./pages/education/ChooseMarketPart1";
+import ChooseMarketPart2 from "./pages/education/ChooseMarketPart2";
+import SiteVisit from "./pages/education/SiteVisit";
 
 const queryClient = new QueryClient();
 
@@ -44,6 +58,20 @@ const App = () => (
                 <Route path="/trends-analysis" element={<TrendsAnalysis />} />
                 <Route path="/blogs" element={<Blogs />} />
                 <Route path="/education" element={<Education />} />
+                <Route path="/education/real-estate-terminology" element={<RealEstateTerminology />} />
+                <Route path="/education/understanding-real-estate" element={<UnderstandingRealEstate />} />
+                <Route path="/education/modeling" element={<Modeling />} />
+                <Route path="/education/analyze-deal" element={<AnalyzeDeal />} />
+                <Route path="/education/how-properties-sold" element={<HowPropertiesSold />} />
+                <Route path="/education/learning-principles" element={<LearningPrinciples />} />
+                <Route path="/education/cap-rate" element={<CapRate />} />
+                <Route path="/education/replacement-cost" element={<ReplacementCost />} />
+                <Route path="/education/property-taxes" element={<PropertyTaxes />} />
+                <Route path="/education/risk-management-101" element={<RiskManagement101 />} />
+                <Route path="/education/risk-management-example" element={<RiskManagementExample />} />
+                <Route path="/education/choose-market-part-1" element={<ChooseMarketPart1 />} />
+                <Route path="/education/choose-market-part-2" element={<ChooseMarketPart2 />} />
+                <Route path="/education/site-visit" element={<SiteVisit />} />
                 <Route path="/tax-appeals" element={<TaxAppeals />} />
                 <Route path="/blog/:id" element={<BlogPost />} />
                 <Route path="/request" element={<Request />} />
