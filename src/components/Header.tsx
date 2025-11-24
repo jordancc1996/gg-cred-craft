@@ -19,14 +19,14 @@ const Header = () => {
   return (
     <header className="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-sm border-b border-border">
       <div className="container-luxury">
-        <div className="flex items-center justify-between h-16">
+        <div className="flex items-center h-16">
           {/* Logo */}
           <NavLink to="/" className="flex items-center space-x-2">
             <span className="heading-md font-bold text-primary whitespace-nowrap">GG Appraisals</span>
           </NavLink>
 
           {/* Desktop Navigation */}
-          <nav className="hidden md:flex items-center gap-8">
+          <nav className="hidden md:flex items-center gap-8 ml-8 flex-1">
             {navItems.map((item) => (
               <NavLink
                 key={item.name}
@@ -38,7 +38,7 @@ const Header = () => {
                 {item.name}
               </NavLink>
             ))}
-            <div className="ml-2">
+            <div className="ml-auto">
               <NavLink to="/request">
                 <Button className="btn-luxury">Request Appraisal</Button>
               </NavLink>
