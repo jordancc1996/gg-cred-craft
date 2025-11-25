@@ -1,14 +1,39 @@
 import { useParams, Link } from "react-router-dom";
-import { ArrowLeft, Clock, Calendar, User } from "lucide-react";
+import { ArrowLeft, Clock, Calendar, User, Facebook, Twitter, Linkedin, Mail, MessageCircle, Link2, Check } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import SEO from "@/components/SEO";
+import { useState } from "react";
 import helocHeroImage from "@/assets/heloc-hero-home.jpg";
 import taxAppealsHero from "@/assets/tax-appeals-hero-bg.jpg";
 import articlePlaceholder from "@/assets/article-placeholder.jpg";
 
 const BlogPost = () => {
   const { id } = useParams();
+  const [copiedLink, setCopiedLink] = useState(false);
+
+  const handleCopyLink = () => {
+    const url = window.location.href;
+    navigator.clipboard.writeText(url);
+    setCopiedLink(true);
+    setTimeout(() => setCopiedLink(false), 2000);
+  };
+
+  const handleShare = (platform: string) => {
+    const url = encodeURIComponent(window.location.href);
+    const post = blogPosts[id as keyof typeof blogPosts];
+    const title = encodeURIComponent(post?.title || "");
+    
+    const shareUrls = {
+      facebook: `https://www.facebook.com/sharer/sharer.php?u=${url}`,
+      twitter: `https://twitter.com/intent/tweet?url=${url}&text=${title}`,
+      linkedin: `https://www.linkedin.com/sharing/share-offsite/?url=${url}`,
+      email: `mailto:?subject=${title}&body=Check out this article: ${url}`,
+      whatsapp: `https://wa.me/?text=${title} ${url}`
+    };
+    
+    window.open(shareUrls[platform as keyof typeof shareUrls], '_blank', 'width=600,height=400');
+  };
   
   // Blog Post Schema:
   // - image: Supports Unsplash URLs, uploaded images (imported from @/assets/), or articlePlaceholder
@@ -1270,30 +1295,6 @@ const BlogPost = () => {
   
   const post = blogPosts[id as keyof typeof blogPosts];
   
-  const getArticleSchema = (post: any, id: string) => ({
-    "@context": "https://schema.org",
-    "@type": "BlogPosting",
-    "headline": post.title,
-    "datePublished": post.date,
-    "author": {
-      "@type": "Person",
-      "name": post.author
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "GG Appraisals",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.ggappraisals.com/og-image.png"
-      }
-    },
-    "description": post.content.substring(0, 200).replace(/<[^>]*>/g, ''),
-    "mainEntityOfPage": {
-      "@type": "WebPage",
-      "@id": `https://www.ggappraisals.com/blog/${id}`
-    }
-  });
-  
   if (!post) {
     return (
       <div className="min-h-screen bg-luxury-cream flex items-center justify-center">
@@ -1319,9 +1320,33 @@ const BlogPost = () => {
     <div className="min-h-screen bg-luxury-cream">
       <SEO
         title={post.title}
-        description={post.content.substring(0, 160).replace(/<[^>]*>/g, '')}
+        description={post.content.replace(/<[^>]*>/g, '').substring(0, 160)}
         canonical={`/blog/${id}`}
-        schema={getArticleSchema(post, id as string)}
+        ogImage={typeof post.image === 'string' ? post.image : undefined}
+        schema={{
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": post.title,
+          "author": {
+            "@type": "Person",
+            "name": post.author
+          },
+          "datePublished": post.date,
+          "publisher": {
+            "@type": "Organization",
+            "name": "GG Appraisals",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://www.ggappraisals.com/og-image.png"
+            }
+          },
+          "description": post.content.replace(/<[^>]*>/g, '').substring(0, 160),
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": `https://www.ggappraisals.com/blog/${id}`
+          },
+          "image": typeof post.image === 'string' ? post.image : "https://www.ggappraisals.com/og-image.png"
+        }}
       />
       <div className="section-padding">
         <div className="container-luxury max-w-4xl">
@@ -1365,12 +1390,80 @@ const BlogPost = () => {
           </div>
           
           {/* Article Content */}
-          <div className="bg-background rounded-sm p-8 shadow-elegant">
-            <div 
-              className="prose prose-lg max-w-none"
-              dangerouslySetInnerHTML={{ __html: post.content }}
-            />
-          </div>
+          <article className="bg-background rounded-sm shadow-elegant">
+            <div className="max-w-[800px] mx-auto px-8 py-12">
+              <div 
+                className="article-content"
+                dangerouslySetInnerHTML={{ __html: post.content }}
+              />
+              
+              {/* Social Sharing Section */}
+              <section className="mt-16 pt-8 border-t border-border">
+                <h3 className="text-xl font-semibold mb-6 text-foreground">Share this article:</h3>
+                <div className="flex flex-wrap items-center gap-3">
+                  <Button
+                    onClick={() => handleShare('facebook')}
+                    variant="outline"
+                    size="icon"
+                    className="hover:bg-[#1877f2] hover:text-white hover:border-[#1877f2] transition-all duration-200 hover:scale-105"
+                    aria-label="Share on Facebook"
+                  >
+                    <Facebook className="h-5 w-5" />
+                  </Button>
+                  
+                  <Button
+                    onClick={() => handleShare('twitter')}
+                    variant="outline"
+                    size="icon"
+                    className="hover:bg-[#1da1f2] hover:text-white hover:border-[#1da1f2] transition-all duration-200 hover:scale-105"
+                    aria-label="Share on Twitter"
+                  >
+                    <Twitter className="h-5 w-5" />
+                  </Button>
+                  
+                  <Button
+                    onClick={() => handleShare('linkedin')}
+                    variant="outline"
+                    size="icon"
+                    className="hover:bg-[#0a66c2] hover:text-white hover:border-[#0a66c2] transition-all duration-200 hover:scale-105"
+                    aria-label="Share on LinkedIn"
+                  >
+                    <Linkedin className="h-5 w-5" />
+                  </Button>
+                  
+                  <Button
+                    onClick={() => handleShare('email')}
+                    variant="outline"
+                    size="icon"
+                    className="hover:bg-primary hover:text-primary-foreground transition-all duration-200 hover:scale-105"
+                    aria-label="Share via Email"
+                  >
+                    <Mail className="h-5 w-5" />
+                  </Button>
+                  
+                  <Button
+                    onClick={() => handleShare('whatsapp')}
+                    variant="outline"
+                    size="icon"
+                    className="hover:bg-[#25d366] hover:text-white hover:border-[#25d366] transition-all duration-200 hover:scale-105"
+                    aria-label="Share on WhatsApp"
+                  >
+                    <MessageCircle className="h-5 w-5" />
+                  </Button>
+                  
+                  <Button
+                    onClick={handleCopyLink}
+                    variant="outline"
+                    size="icon"
+                    className="hover:bg-secondary hover:text-secondary-foreground transition-all duration-200 hover:scale-105"
+                    aria-label="Copy link"
+                  >
+                    {copiedLink ? <Check className="h-5 w-5" /> : <Link2 className="h-5 w-5" />}
+                  </Button>
+                </div>
+              </section>
+            </div>
+          </article>
           
           {/* Call to Action */}
           <div className="mt-12 text-center bg-background p-8 rounded-sm shadow-elegant">
