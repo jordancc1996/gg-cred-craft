@@ -11,6 +11,7 @@ import taxAppealsHero from "@/assets/tax-appeals-hero-bg.jpg";
 const Articles = () => {
   // Article Schema:
   // - imageUrl: Supports Unsplash URLs, uploaded images, or stock photo URLs
+  // - slug: Generated from title for SEO-friendly URLs
   //   Examples:
   //   1. Unsplash: "https://images.unsplash.com/photo-123456?w=1200&h=600"
   //   2. Imported image: helocHeroImage (from @/assets/filename.jpg)
@@ -18,6 +19,7 @@ const Articles = () => {
   const articles = [
     {
       id: 1,
+      slug: "understanding-property-valuations-in-pennsylvania",
       title: "Understanding Property Valuations in Pennsylvania",
       excerpt: "Learn the key factors that influence residential property valuations in PA and how professional appraisals provide accurate market values.",
       date: "March 15, 2024",
@@ -27,6 +29,7 @@ const Articles = () => {
     },
     {
       id: 2,
+      slug: "when-do-you-need-a-home-appraisal",
       title: "When Do You Need a Home Appraisal?",
       excerpt: "Discover the common scenarios requiring a professional home appraisal, from refinancing to estate planning.",
       date: "March 10, 2024",
@@ -36,6 +39,7 @@ const Articles = () => {
     },
     {
       id: 3,
+      slug: "the-appraisal-process-what-to-expect",
       title: "The Appraisal Process: What to Expect",
       excerpt: "A comprehensive guide to the residential appraisal process, from initial contact to final report delivery.",
       date: "March 5, 2024",
@@ -45,6 +49,7 @@ const Articles = () => {
     },
     {
       id: 4,
+      slug: "common-appraisal-myths-debunked",
       title: "Common Appraisal Myths Debunked",
       excerpt: "Separating fact from fiction about property appraisals and understanding what really affects your home's value.",
       date: "February 28, 2024",
@@ -54,6 +59,7 @@ const Articles = () => {
     },
     {
       id: 5,
+      slug: "preparing-your-home-for-an-appraisal",
       title: "Preparing Your Home for an Appraisal",
       excerpt: "Simple steps homeowners can take to ensure their property is ready for a professional appraisal inspection.",
       date: "February 20, 2024",
@@ -63,6 +69,7 @@ const Articles = () => {
     },
     {
       id: 6,
+      slug: "how-location-impacts-property-value",
       title: "How Location Impacts Property Value",
       excerpt: "Understanding the critical role of location in property valuations and what makes Pennsylvania neighborhoods desirable.",
       date: "February 15, 2024",
@@ -72,6 +79,7 @@ const Articles = () => {
     },
     {
       id: 7,
+      slug: "getting-heloc-with-bad-credit",
       title: "Getting a HELOC with bad credit",
       excerpt: "Learn the requirements, strategies, and alternatives for securing a Home Equity Line of Credit even with a low credit score.",
       date: "November 24, 2025",
@@ -81,6 +89,7 @@ const Articles = () => {
     },
     {
       id: 8,
+      slug: "everything-you-need-to-know-about-property-taxes",
       title: "Everything You Need to Know About Property Taxes",
       excerpt: "Comprehensive guide to understanding, appealing, and reducing your property taxes with expert insights on exemptions, assessments, and tax-saving strategies.",
       date: "November 25, 2025",
@@ -169,7 +178,7 @@ const Articles = () => {
                       <Calendar size={16} />
                       <span>{article.date}</span>
                     </div>
-                    <Link to={`/blog/${article.id}`}>
+                    <Link to={`/blog/${article.slug}`}>
                       <Button variant="ghost" size="sm" className="group-hover:text-primary">
                         Read More
                         <ArrowRight size={16} className="ml-2 group-hover:translate-x-1 transition-transform" />
