@@ -73,7 +73,7 @@ const AppContent = () => {
           <Route path="/education/choose-market-part-2" element={<ChooseMarketPart2 />} />
           <Route path="/education/site-visit" element={<SiteVisit />} />
           <Route path="/tax-appeals" element={<TaxAppeals />} />
-          <Route path="/blog/:slug" element={<BlogPost />} />
+          <Route path="/articles/:slug" element={<BlogPost />} />
           <Route path="/request" element={<Request />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/privacy" element={<Privacy />} />
