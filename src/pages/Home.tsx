@@ -197,8 +197,9 @@ const Home = () => {
                 
                 <div className="text-center">
                   <Shield className="w-10 h-10 mx-auto mb-4" style={{ color: '#707070' }} />
-                  <h3 className="text-sm uppercase tracking-widest mb-2" style={{ fontFamily: 'var(--heading-font)', color: '#707070' }}>Licensed</h3>
-                  <p className="text-sm" style={{ color: '#808080' }}>PA Certified</p>
+                  <h3 className="text-sm uppercase tracking-widest mb-2" style={{ fontFamily: 'var(--heading-font)', color: '#707070' }}>Certified</h3>
+                  <p className="text-sm" style={{ color: '#808080' }}>Pennsylvania Certified</p>
+                  <p className="text-sm" style={{ color: '#808080' }}>Arizona Certified</p>
                 </div>
                 
                 <div className="text-center">
