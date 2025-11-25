@@ -20,7 +20,7 @@ const About = () => {
     {
       icon: MapPin,
       title: "Local Market Expertise", 
-      description: "Deep knowledge of local markets in Philadelphia, Montgomery County, and Delaware County"
+      description: "Deep knowledge of local markets in Philadelphia, Montgomery, Delaware, Chester, and Bucks Counties"
     },
     {
       icon: Users,
@@ -32,7 +32,7 @@ const About = () => {
   const serviceAreas = [
     {
       state: "Pennsylvania",
-      counties: ["Philadelphia County", "Montgomery County", "Delaware County"],
+      counties: ["Philadelphia County", "Montgomery County", "Delaware County", "Chester County", "Bucks County"],
       description: "Serving the Greater Philadelphia metropolitan area with comprehensive residential appraisal services."
     }
   ];
