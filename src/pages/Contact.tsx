@@ -1,5 +1,5 @@
-import { NavLink } from "react-router-dom";
-import { useState } from "react";
+import { NavLink, useLocation } from "react-router-dom";
+import { useState, useEffect } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import * as z from "zod";
@@ -29,6 +29,16 @@ type RenovationFormData = z.infer<typeof renovationFormSchema>;
 const Contact = () => {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const { toast } = useToast();
+  const location = useLocation();
+
+  useEffect(() => {
+    if (location.hash === '#renovation-financing') {
+      const element = document.getElementById('renovation-financing');
+      if (element) {
+        element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+  }, [location]);
 
   const renovationForm = useForm<RenovationFormData>({
     resolver: zodResolver(renovationFormSchema),
@@ -318,7 +328,7 @@ const Contact = () => {
       </section>
 
       {/* Renovation Financing Section */}
-      <section className="py-12 bg-muted/20">
+      <section id="renovation-financing" className="py-12 bg-muted/20">
         <div className="container-luxury max-w-2xl">
           <Card className="border-0 shadow-md">
             <CardHeader className="text-center pb-4">

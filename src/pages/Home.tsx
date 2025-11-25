@@ -154,7 +154,7 @@ const Home = () => {
                 Request Appraisal
               </Button>
             </NavLink>
-            <NavLink to="/contact">
+            <NavLink to="/contact#renovation-financing">
               <Button className="btn-luxury text-2xl px-16 py-8">
                 Ask About Financing
               </Button>
