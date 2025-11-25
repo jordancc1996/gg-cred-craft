@@ -4,6 +4,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import SEO from "@/components/SEO";
 import helocHeroImage from "@/assets/heloc-hero-home.jpg";
+import taxAppealsHero from "@/assets/tax-appeals-hero-bg.jpg";
 import articlePlaceholder from "@/assets/article-placeholder.jpg";
 
 const BlogPost = () => {
@@ -1151,6 +1152,117 @@ const BlogPost = () => {
           <p>The best tool I recommend people use to gauge your potential home value before an appraisal is "Wells Fargo Real Estate Estimator" or ask a Real Estate Agent that you know to pull potential comparables for your property. Some lenders also offer HELOC prequalifications with soft credit checks to see estimated offers without hurting your score.</p>
           
           <p>Understanding your options and preparing thoroughly gives you the best chance of securing a HELOC even with challenging credit circumstances. Professional guidance from both lenders and <a href="https://www.ggappraisals.com/" class="inline-link">licensed appraisers</a> can help navigate this complex process successfully.</p>
+        </div>
+      `
+    },
+    "8": {
+      title: "Everything You Need to Know About Property Taxes",
+      date: "November 25, 2025",
+      readTime: "12 min read",
+      author: "Jordan Chaplin, Licensed Appraiser",
+      category: "Tax Appeals",
+      image: taxAppealsHero,
+      content: `
+        <h2>Understanding Property Taxes</h2>
+        <p>Property taxes have climbed on average 27% from 2019 to 2025, due to increased property values resulting from national monetary policy, high inflation, and unchecked over-assessments. States experiencing the largest increases include Colorado, Georgia, and Florida, but rising property taxes can be experienced throughout the United States.</p>
+        
+        <h3>What Do Property Taxes Typically Pay For?</h3>
+        <p>Property taxes fund essential local services including:</p>
+        <ul>
+          <li>Public schools</li>
+          <li>Police and fire departments</li>
+          <li>Roads and infrastructure</li>
+          <li>Parks and recreation facilities</li>
+          <li>Libraries</li>
+          <li>Public safety services</li>
+          <li>Trash collection</li>
+          <li>Emergency responders</li>
+          <li>Local government operations</li>
+        </ul>
+        
+        <h3>How Are Property Taxes Assessed and Determined?</h3>
+        <p>Property taxes are typically based on the assessed value of your property multiplied by the local tax rate (mill rate). Assessors determine the assessed value through:</p>
+        <ul>
+          <li>Recent comparable sales</li>
+          <li>Similar property characteristics</li>
+          <li>Periodic reassessments</li>
+          <li>Occasionally mass appraisals</li>
+        </ul>
+        
+        <h2>Ways to Lower Your Property Tax Bill</h2>
+        
+        <h3>Homestead Exemption</h3>
+        <p>The homestead exemption reduces your property's assessed value if it's your primary residence. The exemption amount varies by state. Some states offer a flat dollar reduction while others provide a percentage reduction.</p>
+        <p>For example, in Philadelphia the homestead exemption reduces the taxable portion of your property assessment by $100,000 if you own a home and use it as your primary residence. To apply, you can fill out the application online, print it out, and send it by mail to the City of Philadelphia Department of Revenue.</p>
+        
+        <h3>Senior Exemptions</h3>
+        <p>Many states offer additional exemptions for homeowners over 65. These may include tax freezes or tax deferrals. In Philadelphia, the form can be found on phila.gov and can be filled out and sent to the Department of Revenue.</p>
+        
+        <h3>Disabled Homeowner Exemptions</h3>
+        <p>Special exemptions for disabled homeowners are available and are similar to the senior exemptions. Homeowners typically need to provide medical documentation of the disability in most states. Philadelphia does not have an exemption specifically for disabled homeowners.</p>
+        
+        <h3>Veteran Exemptions</h3>
+        <p>Tax exemptions are available for disabled veterans. The exemption is for any honorably discharged veteran who is 100% disabled and has a financial need. To apply in Philadelphia, you need to apply with the PA Department of Military and Veteran Affairs.</p>
+        
+        <h3>Low-Income or Hardship Exemptions</h3>
+        <p>Many jurisdictions offer relief programs for low-income homeowners. If a person's property tax bill exceeds a certain percentage of their income, they can receive a partial or complete tax break.</p>
+        <p>In Philadelphia, you can apply for a Real Estate Tax Freeze which will stop your bill from increasing if you meet income requirements regardless of age. You must own and live in the property as a primary residence. Under the low-income real estate tax freeze, the amount of property tax you pay each year will not increase even if your property assessment or the tax rate changes. To apply, you need to submit proof of income and proof of residency to the Philadelphia Tax Center.</p>
+        
+        <h3>Property Tax Appeals</h3>
+        <p>The most reliable and simple way to appeal your taxes is to get a real estate appraisal. According to the National Taxpayers Union, somewhere between 30-60% of taxable properties are over-assessed, yet only 5% of taxpayers appeal their assessments.</p>
+        <p>To appeal your property assessment with an appraisal, a homeowner must file an appeal with the Board of Revision of Taxes.</p>
+        
+        <h3>Using Comparable Sales to Support a Lower Value</h3>
+        <p>This is the preemptive step to deciding if it makes sense to get an appraisal. A homeowner should look up their property characteristics on a municipality real estate website (or Zillow) and find properties that match age, size, style, square footage, and location. If the recent sales sold for less than your assessed value, it makes sense to get an appraisal to appeal your property taxes.</p>
+        
+        <h3>Incorrect Property Records</h3>
+        <p>If your property records show incorrect square footage, number of rooms, lot size, or features that your property doesn't have, it may make sense to get an appraisal. Some municipalities will allow the homeowner to request a reinspection by the assessor's office. In Philadelphia, assessors do not do interior inspections so the way to appeal in this scenario is to hire a real estate appraiser.</p>
+        
+        <h3>Assessment Includes Renovations You Never Made</h3>
+        <p>If your assessment includes improvements, renovations, or additions that you have not made, this is a good opportunity to order an appraisal and point out these discrepancies to the appraiser.</p>
+        
+        <h3>Agricultural or Land-Use Valuations</h3>
+        <p>If you use your land for farming, timber, or wildlife management, you may qualify for tax savings or agricultural valuation, which significantly lowers your residential assessment. To apply, you need to contact your local municipality.</p>
+        
+        <h3>Green or Energy-Efficiency Exemptions</h3>
+        <p>Some municipalities offer tax reductions for solar panels, wind turbines, geothermal systems, or other renewable energy improvements. To apply or to find out if your municipality offers these exceptions, contact your local municipality office.</p>
+        
+        <h3>Property Classification</h3>
+        <p>Ensure your property is correctly classified. Misclassification can result in much higher taxes.</p>
+        
+        <h3>Tax Abatement Programs</h3>
+        <p>Check with your local municipality for any other exemptions. In Philadelphia, there are tax abatements available for new construction and recently renovated properties. The abatements are designed to help revitalize communities, retain residents, attract home and business owners to Philadelphia, and reduce development costs for commercial and residential projects.</p>
+        <p>The abatements are for 30 months and are available for new residential construction, improvements to existing unoccupied residential properties, and improvements to existing structures that are being converted to residential properties. To apply, you need to fill out an application with the Office of Property Assessment in Philadelphia.</p>
+        
+        <h3>Check for Other Local Exemptions</h3>
+        <p>Yes. Every municipality will have different local exemptions. These might include exemptions for firefighters, teachers, or other specific groups. Check with your city, county, or school district.</p>
+        
+        <h2>Hiring Professional Help</h2>
+        
+        <h3>Is It Worth Hiring a Lawyer or Company That Specializes in Appealing Property Taxes?</h3>
+        <p>No. Hiring a lawyer or tax specialist company will be substantially more expensive than simply hiring an appraiser. The easiest way to appeal taxes is to do the necessary research to confirm your assessed value is inflated and then hire a <a href="https://www.ggappraisals.com/" class="inline-link">real estate appraiser</a> to produce a report that will prove that your property is being over-assessed.</p>
+        
+        <h2>Additional Advice for Property Tax Appeals</h2>
+        <ul>
+          <li><strong>Broaden Your Search:</strong> For property assessment appeals, appraisers are allowed to broaden their search requirements and go back further in time to find the best comparables. This principle is the same for homeowners who are interested in doing their own research and finding comparables for their property. Go back 12-36 months and find the most similar property to your own.</li>
+          <li><strong>Be Prepared to Attend Hearings:</strong> Understand the appraisal and if you have any questions before your hearing, make sure to ask your appraiser so you can support your assessment. Your presence and testimony can strengthen your appeal.</li>
+        </ul>
+        
+        <h2>Data Sources</h2>
+        <ul>
+          <li><a href="https://www.cotality.com/insights/articles/why-did-property-taxes-go-up-2024" class="inline-link" target="_blank" rel="noopener noreferrer">CoreLogic</a></li>
+          <li><a href="https://www.attomdata.com/news/market-trends/home-sales-prices/2024-annual-tax-report/" class="inline-link" target="_blank" rel="noopener noreferrer">ATTOM</a></li>
+          <li><a href="https://www.maptive.com/interactive-maps/property-taxes-by-state/" class="inline-link" target="_blank" rel="noopener noreferrer">Maptive</a></li>
+          <li><a href="https://www.nahb.org/blog/2025/03/state-local-property-tax-collection-2024" class="inline-link" target="_blank" rel="noopener noreferrer">NAHB</a></li>
+        </ul>
+        
+        <div class="author-bio">
+          <h3>Expert Source</h3>
+          <p><strong>Jordan Chaplin</strong><br>
+          Owner, GG Appraisals<br>
+          Philadelphia, PA<br>
+          Email: <a href="mailto:jordan@ggappraisals.com" class="inline-link">jordan@ggappraisals.com</a> / <a href="mailto:jordancchaplin@gmail.com" class="inline-link">jordancchaplin@gmail.com</a><br>
+          Website: <a href="https://www.ggappraisals.com" class="inline-link" target="_blank" rel="noopener noreferrer">www.ggappraisals.com</a></p>
         </div>
       `
     }
