@@ -1,4 +1,5 @@
 import EducationDetailPage from "@/components/EducationDetailPage";
+import InternalLink from "@/components/InternalLink";
 
 const Modeling = () => {
   const content = (
@@ -153,7 +154,7 @@ const Modeling = () => {
         </ul>
         <div className="bg-primary/10 p-4 rounded-lg mt-4">
           <p className="body-text">
-            <strong>Professional Advantage:</strong> Licensed appraisers have access to comprehensive databases, specialized training, and experience that ensure accurate, defensible valuations meeting industry standards.
+            <strong>Professional Advantage:</strong> Licensed appraisers have access to comprehensive databases, specialized training, and experience that ensure <InternalLink to="/">accurate valuations</InternalLink> meeting industry standards. For professional residential property valuations with 24-hour turnaround, contact our certified team.
           </p>
         </div>
       </section>

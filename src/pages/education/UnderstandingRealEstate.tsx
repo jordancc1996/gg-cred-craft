@@ -1,4 +1,5 @@
 import EducationDetailPage from "@/components/EducationDetailPage";
+import InternalLink from "@/components/InternalLink";
 
 const UnderstandingRealEstate = () => {
   const content = (
@@ -155,13 +156,16 @@ const UnderstandingRealEstate = () => {
         <p className="body-text mb-4">
           While online estimates and comparative market analyses provide helpful information, professional appraisals offer:
         </p>
-        <ul className="list-disc pl-6 space-y-2 body-text">
-          <li>Unbiased, objective property valuations based on systematic analysis</li>
-          <li>Compliance with industry standards and regulations</li>
-          <li>Detailed documentation supporting the value conclusion</li>
-          <li>Professional expertise in identifying value-affecting factors</li>
-          <li>Recognition by lenders, courts, and government agencies</li>
-        </ul>
+          <ul className="list-disc pl-6 space-y-2 body-text">
+            <li>Unbiased, objective property valuations based on systematic analysis</li>
+            <li>Compliance with industry standards and regulations</li>
+            <li>Detailed documentation supporting the value conclusion</li>
+            <li>Professional expertise in identifying value-affecting factors</li>
+            <li>Recognition by lenders, courts, and government agencies</li>
+          </ul>
+          <p className="body-text mt-4">
+            For <InternalLink to="/">fast, credible appraisals</InternalLink> with 24-hour turnaround, our Pennsylvania-licensed team provides comprehensive residential property valuations for all purposes.
+          </p>
       </section>
     </div>
   );

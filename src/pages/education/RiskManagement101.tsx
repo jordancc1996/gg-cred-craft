@@ -1,5 +1,6 @@
 import SEO from "@/components/SEO";
 import Breadcrumb from "@/components/Breadcrumb";
+import InternalLink from "@/components/InternalLink";
 
 const RiskManagement101 = () => {
   return (
@@ -21,7 +22,7 @@ const RiskManagement101 = () => {
           <div className="container-luxury max-w-4xl">
             <h1 className="heading-hero mb-8">Risk Management 101</h1>
             <div className="space-y-6 body-text">
-              <p>Comprehensive educational content about identifying, assessing, and mitigating risks in residential real estate transactions including market risks, financial risks, property condition risks, and legal considerations specific to Pennsylvania properties.</p>
+              <p>Comprehensive educational content about identifying, assessing, and mitigating risks in residential real estate transactions including market risks, financial risks, property condition risks, and legal considerations specific to Pennsylvania properties. <InternalLink to="/">Professional residential property valuations</InternalLink> from certified appraisers provide critical risk assessment data for informed decision-making.</p>
             </div>
           </div>
         </section>

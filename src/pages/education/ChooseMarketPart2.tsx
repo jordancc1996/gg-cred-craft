@@ -1,5 +1,6 @@
 import SEO from "@/components/SEO";
 import Breadcrumb from "@/components/Breadcrumb";
+import InternalLink from "@/components/InternalLink";
 
 const ChooseMarketPart2 = () => {
   return (
@@ -21,7 +22,7 @@ const ChooseMarketPart2 = () => {
           <div className="container-luxury max-w-4xl">
             <h1 className="heading-hero mb-8">How to Choose a Market Part 2</h1>
             <div className="space-y-6 body-text">
-              <p>Advanced market selection covering supply-demand dynamics, investment timing, neighborhood lifecycle analysis, and comparative market evaluation across Pennsylvania metropolitan and rural areas.</p>
+              <p>Advanced market selection covering supply-demand dynamics, investment timing, neighborhood lifecycle analysis, and comparative market evaluation across Pennsylvania metropolitan and rural areas. Need <InternalLink to="/">fast, credible appraisals</InternalLink> to support your investment decisions? Our certified team delivers 24-hour turnaround.</p>
             </div>
           </div>
         </section>

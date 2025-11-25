@@ -1,4 +1,5 @@
 import EducationDetailPage from "@/components/EducationDetailPage";
+import InternalLink from "@/components/InternalLink";
 
 const AnalyzeDeal = () => {
   const content = (
@@ -221,7 +222,7 @@ const AnalyzeDeal = () => {
         </p>
         <ul className="list-disc pl-6 space-y-2 body-text">
           <li>Professional home inspection before making offers</li>
-          <li>Professional appraisal for lending purposes</li>
+          <li><InternalLink to="/">Professional residential property valuations</InternalLink> for lending purposes and investment decisions</li>
           <li>Title search and insurance</li>
           <li>Detailed review of all property disclosures</li>
           <li>Consultation with real estate professionals</li>
