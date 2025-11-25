@@ -155,7 +155,7 @@ const Home = () => {
               </Button>
             </NavLink>
             <NavLink to="/contact">
-              <Button variant="outline" className="text-2xl px-16 py-8 bg-white/10 backdrop-blur-sm border-white text-white hover:bg-white hover:text-primary">
+              <Button className="btn-luxury text-2xl px-16 py-8">
                 Ask About Financing
               </Button>
             </NavLink>
