@@ -21,6 +21,8 @@ import BlogPost from "./pages/BlogPost";
 import Request from "./pages/Request";
 import Contact from "./pages/Contact";
 import Privacy from "./pages/Privacy";
+import FAQ from "./pages/FAQ";
+import FAQDetail from "./pages/FAQDetail";
 import NotFound from "./pages/NotFound";
 import RealEstateTerminology from "./pages/education/RealEstateTerminology";
 import UnderstandingRealEstate from "./pages/education/UnderstandingRealEstate";
@@ -77,6 +79,8 @@ const AppContent = () => {
           <Route path="/request" element={<Request />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/privacy" element={<Privacy />} />
+          <Route path="/faq" element={<FAQ />} />
+          <Route path="/faq/:slug" element={<FAQDetail />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </main>
