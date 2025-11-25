@@ -75,7 +75,10 @@ const Footer = () => {
             <p className="text-primary-foreground/60 text-sm">
               © 2024 GG Appraisals. All rights reserved.
             </p>
-            <div className="flex space-x-6 text-sm">
+            <div className="flex flex-wrap justify-center gap-4 md:gap-6 text-sm">
+              <NavLink to="/privacy" className="text-primary-foreground/60 hover:text-primary-foreground transition-colors">
+                Privacy Policy
+              </NavLink>
               <span className="text-primary-foreground/60">Licensed Appraiser</span>
               <span className="text-primary-foreground/60">Insured & Bonded</span>
             </div>

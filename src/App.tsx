@@ -20,6 +20,7 @@ import TaxAppeals from "./pages/TaxAppeals";
 import BlogPost from "./pages/BlogPost";
 import Request from "./pages/Request";
 import Contact from "./pages/Contact";
+import Privacy from "./pages/Privacy";
 import NotFound from "./pages/NotFound";
 import RealEstateTerminology from "./pages/education/RealEstateTerminology";
 import UnderstandingRealEstate from "./pages/education/UnderstandingRealEstate";
@@ -78,6 +79,7 @@ const App = () => (
                 <Route path="/blog/:id" element={<BlogPost />} />
                 <Route path="/request" element={<Request />} />
                 <Route path="/contact" element={<Contact />} />
+                <Route path="/privacy" element={<Privacy />} />
                 <Route path="*" element={<NotFound />} />
               </Routes>
             </main>
