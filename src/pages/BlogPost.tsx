@@ -1321,7 +1321,7 @@ const BlogPost = () => {
   if (!currentPost && slug && /^\d+$/.test(slug)) {
     const oldIdPost = blogPosts[slug as keyof typeof blogPosts];
     if (oldIdPost) {
-      return <Navigate to={`/blog/${oldIdPost.slug}`} replace />;
+      return <Navigate to={`/articles/${oldIdPost.slug}`} replace />;
     }
   }
   
@@ -1331,9 +1331,9 @@ const BlogPost = () => {
     return (
       <div className="min-h-screen bg-luxury-cream flex items-center justify-center">
         <SEO
-          title="Post Not Found"
-          description="The blog post you're looking for could not be found."
-          canonical={`/blog/${slug}`}
+          title="Article Not Found"
+          description="The article you're looking for could not be found."
+          canonical={`/articles/${slug}`}
         />
         <div className="text-center">
           <h1 className="heading-xl mb-4">Post Not Found</h1>
@@ -1353,7 +1353,7 @@ const BlogPost = () => {
       <SEO
         title={post.title}
         description={post.content.replace(/<[^>]*>/g, '').substring(0, 160)}
-        canonical={`/blog/${post.slug}`}
+        canonical={`/articles/${post.slug}`}
         ogImage={typeof post.image === 'string' ? post.image : undefined}
         schema={{
           "@context": "https://schema.org",
@@ -1375,7 +1375,7 @@ const BlogPost = () => {
           "description": post.content.replace(/<[^>]*>/g, '').substring(0, 160),
           "mainEntityOfPage": {
             "@type": "WebPage",
-            "@id": `https://www.ggappraisals.com/blog/${post.slug}`
+            "@id": `https://www.ggappraisals.com/articles/${post.slug}`
           },
           "image": typeof post.image === 'string' ? post.image : "https://www.ggappraisals.com/og-image.png"
         }}

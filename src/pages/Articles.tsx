@@ -178,7 +178,7 @@ const Articles = () => {
                       <Calendar size={16} />
                       <span>{article.date}</span>
                     </div>
-                    <Link to={`/blog/${article.slug}`}>
+                    <Link to={`/articles/${article.slug}`}>
                       <Button variant="ghost" size="sm" className="group-hover:text-primary">
                         Read More
                         <ArrowRight size={16} className="ml-2 group-hover:translate-x-1 transition-transform" />
