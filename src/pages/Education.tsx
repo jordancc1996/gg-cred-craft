@@ -9,6 +9,7 @@ const Education = () => {
   const coreConcepts = [
     { title: "Real Estate Terminology", path: "/education/real-estate-terminology" },
     { title: "Understanding Real Estate", path: "/education/understanding-real-estate" },
+    { title: "Defining Good Real Estate", path: "/education/defining-good-real-estate" },
     { title: "Modeling", path: "/education/modeling" },
     { title: "How to Analyze a Deal in 5 Minutes", path: "/education/analyze-deal" },
     { title: "How Are Real Estate Properties Sold", path: "/education/how-properties-sold" },

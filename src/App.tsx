@@ -23,6 +23,7 @@ import Contact from "./pages/Contact";
 import NotFound from "./pages/NotFound";
 import RealEstateTerminology from "./pages/education/RealEstateTerminology";
 import UnderstandingRealEstate from "./pages/education/UnderstandingRealEstate";
+import DefiningGoodRealEstate from "./pages/education/DefiningGoodRealEstate";
 import Modeling from "./pages/education/Modeling";
 import AnalyzeDeal from "./pages/education/AnalyzeDeal";
 import HowPropertiesSold from "./pages/education/HowPropertiesSold";
@@ -58,8 +59,9 @@ const App = () => (
                 <Route path="/trends-analysis" element={<TrendsAnalysis />} />
                 <Route path="/blogs" element={<Blogs />} />
                 <Route path="/education" element={<Education />} />
-                <Route path="/education/real-estate-terminology" element={<RealEstateTerminology />} />
-                <Route path="/education/understanding-real-estate" element={<UnderstandingRealEstate />} />
+          <Route path="/education/real-estate-terminology" element={<RealEstateTerminology />} />
+          <Route path="/education/understanding-real-estate" element={<UnderstandingRealEstate />} />
+          <Route path="/education/defining-good-real-estate" element={<DefiningGoodRealEstate />} />
                 <Route path="/education/modeling" element={<Modeling />} />
                 <Route path="/education/analyze-deal" element={<AnalyzeDeal />} />
                 <Route path="/education/how-properties-sold" element={<HowPropertiesSold />} />
