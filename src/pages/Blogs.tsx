@@ -7,6 +7,7 @@ import marketInsightsHeroBg from "@/assets/market-insights-hero-bg.jpg";
 import SEO from "@/components/SEO";
 import Breadcrumb from "@/components/Breadcrumb";
 import RelatedContent from "@/components/RelatedContent";
+import InternalLink from "@/components/InternalLink";
 
 const Blogs = () => {
   const blogPosts = [
@@ -123,7 +124,7 @@ const Blogs = () => {
             <h1 className="heading-xl mb-6 text-white">Real Estate Investment Blog</h1>
             <p className="body-lg text-white/90 max-w-3xl mx-auto">
               Stay informed with the latest insights, success stories, and expert guidance on 
-              your real estate investment journey in Philadelphia and throughout Pennsylvania.
+              your real estate investment journey in Philadelphia and throughout Pennsylvania. Need <InternalLink to="/" className="text-white underline decoration-white/50 hover:decoration-white">professional residential property valuations</InternalLink>? We deliver accurate appraisals with 24-hour turnaround.
             </p>
           </div>
         </div>

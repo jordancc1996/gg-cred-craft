@@ -1,4 +1,5 @@
 import EducationDetailPage from "@/components/EducationDetailPage";
+import InternalLink from "@/components/InternalLink";
 
 const DefiningGoodRealEstate = () => {
   const content = (
@@ -86,7 +87,7 @@ const DefiningGoodRealEstate = () => {
 
       <section>
         <p className="mb-6">
-          Your property analysis shouldn't be entirely numbers and excel driven. There are other factors that are just as important in the real estate investment decision. You can be a very successful real estate investor without being deep in the numbers and that's the beauty of it.
+          Your property analysis shouldn't be entirely numbers and excel driven. There are other factors that are just as important in the real estate investment decision. You can be a very successful real estate investor without being deep in the numbers and that's the beauty of it. For <InternalLink to="/">accurate valuations</InternalLink> that consider both quantitative metrics and qualitative factors, professional appraisals provide comprehensive insight into property investment potential.
         </p>
       </section>
     </>

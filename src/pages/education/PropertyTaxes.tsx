@@ -1,5 +1,6 @@
 import SEO from "@/components/SEO";
 import Breadcrumb from "@/components/Breadcrumb";
+import InternalLink from "@/components/InternalLink";
 
 const PropertyTaxes = () => {
   return (
@@ -46,7 +47,7 @@ const PropertyTaxes = () => {
               <p>Assessed values don't always equal market value. Many Pennsylvania properties have assessed values based on outdated assessments, sometimes decades old, creating disparities between similar properties.</p>
 
               <h3 className="heading-sm mt-6 mb-3">Tax Appeals</h3>
-              <p>If you believe your assessment is too high relative to your property's market value, you can appeal. Professional appraisals provide the objective evidence needed to support successful appeals.</p>
+              <p>If you believe your assessment is too high relative to your property's market value, you can appeal. <InternalLink to="/">Fast, credible appraisals</InternalLink> provide the objective evidence needed to support successful tax appeals and potentially save thousands in annual property taxes.</p>
             </div>
           </div>
         </section>

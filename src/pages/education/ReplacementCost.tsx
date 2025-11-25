@@ -1,5 +1,6 @@
 import SEO from "@/components/SEO";
 import Breadcrumb from "@/components/Breadcrumb";
+import InternalLink from "@/components/InternalLink";
 
 const ReplacementCost = () => {
   return (
@@ -44,7 +45,7 @@ const ReplacementCost = () => {
               <p>Average replacement costs in Pennsylvania typically range from $120-$200 per square foot for standard construction, with luxury homes reaching $250-$400+ per square foot.</p>
 
               <h3 className="heading-sm mt-6 mb-3">Insurance Implications</h3>
-              <p>Homeowners insurance should cover the full replacement cost to ensure adequate protection. Market value and replacement cost often differ significantly, so separate calculations are essential.</p>
+              <p>Homeowners insurance should cover the full replacement cost to ensure adequate protection. Market value and replacement cost often differ significantly, so separate calculations are essential. For <InternalLink to="/">accurate valuations</InternalLink> of both market value and replacement cost, professional appraisals provide the comprehensive analysis you need.</p>
             </div>
           </div>
         </section>

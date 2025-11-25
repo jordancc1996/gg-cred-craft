@@ -1,5 +1,6 @@
 import SEO from "@/components/SEO";
 import Breadcrumb from "@/components/Breadcrumb";
+import InternalLink from "@/components/InternalLink";
 
 const RiskManagementExample = () => {
   return (
@@ -21,7 +22,7 @@ const RiskManagementExample = () => {
           <div className="container-luxury max-w-4xl">
             <h1 className="heading-hero mb-8">Risk Management Example</h1>
             <div className="space-y-6 body-text">
-              <p>Practical examples and case studies showing how to apply risk management principles to real Pennsylvania property transactions, including due diligence checklists and decision frameworks.</p>
+              <p>Practical examples and case studies showing how to apply risk management principles to real Pennsylvania property transactions, including due diligence checklists and decision frameworks. For <InternalLink to="/">accurate valuations</InternalLink> that help mitigate investment risk, professional appraisals provide essential due diligence.</p>
             </div>
           </div>
         </section>

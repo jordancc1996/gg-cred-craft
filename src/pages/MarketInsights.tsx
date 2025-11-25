@@ -5,6 +5,7 @@ import marketInsightsHeroBg from "@/assets/market-insights-hero-bg.jpg";
 import SEO from "@/components/SEO";
 import Breadcrumb from "@/components/Breadcrumb";
 import RelatedContent from "@/components/RelatedContent";
+import InternalLink from "@/components/InternalLink";
 
 const MarketInsights = () => {
   const philadelphiaData = {
@@ -142,7 +143,7 @@ const MarketInsights = () => {
             <p className="body-lg text-white/90 max-w-3xl mx-auto">
               Stay informed with the latest real estate market data and trends in Philadelphia, Pennsylvania. 
               Our market insights help you make informed decisions 
-              about property valuations and investments.
+              about property valuations and investments. For <InternalLink to="/" className="text-white underline decoration-white/50 hover:decoration-white">fast, credible appraisals</InternalLink> based on current market conditions, our certified team delivers 24-hour results.
             </p>
           </div>
         </div>

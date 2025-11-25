@@ -6,6 +6,7 @@ import servicesHeroBg from "@/assets/services-hero-bg.jpg";
 import SEO from "@/components/SEO";
 import Breadcrumb from "@/components/Breadcrumb";
 import RelatedContent from "@/components/RelatedContent";
+import InternalLink from "@/components/InternalLink";
 
 const Appraisals = () => {
   const scenarios = [
@@ -155,7 +156,7 @@ const Appraisals = () => {
             <h1 className="heading-xl mb-6 text-white">Fast, Accurate Appraisals When You Need Them</h1>
             <p className="body-lg text-white/90 mb-8">
               Whether you're navigating a divorce, buying or selling a home, refinancing, or appealing property taxes—
-              we deliver the professional appraisal you need with Pennsylvania's fastest turnaround.
+              our <InternalLink to="/" className="text-white underline decoration-white/50 hover:decoration-white">professional residential property valuations</InternalLink> deliver the accurate results you need with Pennsylvania's fastest turnaround.
             </p>
             <NavLink to="/request">
               <Button className="btn-luxury">Get Your 24-Hour Appraisal</Button>
@@ -247,7 +248,7 @@ const Appraisals = () => {
                 <div>
                   <h3 className="heading-md mb-3">No Compromise on Quality</h3>
                   <p className="body-elegant">
-                    Fast doesn't mean rushed. Every appraisal includes comprehensive market analysis, 
+                    Fast doesn't mean rushed. Our <InternalLink to="/">accurate valuations</InternalLink> include comprehensive market analysis, 
                     professional inspection, and detailed reporting that meets all lender and legal requirements.
                   </p>
                 </div>

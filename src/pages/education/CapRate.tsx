@@ -1,5 +1,6 @@
 import SEO from "@/components/SEO";
 import Breadcrumb from "@/components/Breadcrumb";
+import InternalLink from "@/components/InternalLink";
 
 const CapRate = () => {
   return (
@@ -44,7 +45,7 @@ const CapRate = () => {
               </ul>
 
               <h3 className="heading-sm mt-6 mb-3">Practical Applications</h3>
-              <p>Investors use cap rates to compare different investment opportunities, evaluate whether asking prices are reasonable, and estimate potential returns before detailed analysis.</p>
+              <p>Investors use cap rates to compare different investment opportunities, evaluate whether asking prices are reasonable, and estimate potential returns before detailed analysis. For <InternalLink to="/">professional residential property valuations</InternalLink> that consider cap rates and other investment metrics, our certified appraisers provide comprehensive assessments.</p>
             </div>
           </div>
         </section>

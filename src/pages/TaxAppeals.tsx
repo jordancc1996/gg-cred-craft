@@ -174,7 +174,7 @@ const TaxAppeals = () => {
               Real Estate Tax Appeals
             </h1>
             <p className="text-xl text-white/90 mb-8 leading-relaxed">
-              Challenge your property tax assessment with professional appraisal support. 
+              Challenge your property tax assessment with <InternalLink to="/" className="text-white underline decoration-white/50 hover:decoration-white">professional residential property valuations</InternalLink>. 
               Our certified appraisers help property owners reduce their tax burden through 
               accurate valuations and expert representation.
             </p>
@@ -195,7 +195,7 @@ const TaxAppeals = () => {
           <div className="text-center mb-16">
             <h2 className="heading-lg mb-4">Why Appeal Your Property Tax Assessment?</h2>
             <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
-              Property tax assessments don't always reflect true market value. Our expert appraisers 
+              Property tax assessments don't always reflect true market value. <InternalLink to="/">Fast, credible appraisals</InternalLink> from our expert team 
               help you challenge overvaluations and potentially save thousands annually.
             </p>
           </div>
