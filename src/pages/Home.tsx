@@ -167,11 +167,11 @@ const Home = () => {
       <section className="section-padding bg-luxury-cream">
         <div className="container-luxury">
           <div className="max-w-5xl mx-auto text-center">
-            <h2 className="text-4xl md:text-5xl lg:text-6xl font-light mb-12 tracking-wide" style={{ fontFamily: 'var(--heading-font)', color: 'hsl(30, 20%, 40%)' }}>
+            <h2 className="text-4xl md:text-5xl lg:text-6xl font-light mb-12 tracking-wide" style={{ fontFamily: 'var(--heading-font)', color: '#707070' }}>
               WHERE PRECISION MEETS UNWAVERING INTEGRITY
             </h2>
             
-            <div className="space-y-8 text-lg md:text-xl leading-relaxed" style={{ color: 'hsl(30, 15%, 45%)' }}>
+            <div className="space-y-8 text-lg md:text-xl leading-relaxed" style={{ color: '#707070' }}>
               <p style={{ fontFamily: 'var(--heading-font)', fontWeight: 300 }}>
                 With a focus on accuracy and professionalism, GG Appraisals is recognized as Pennsylvania's trusted partner 
                 for residential property valuations. Our licensed appraisers deliver not only the highest standards of technical 
@@ -190,27 +190,27 @@ const Home = () => {
             <div className="mt-16 pt-12 border-t border-primary/20">
               <div className="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-12">
                 <div className="text-center">
-                  <Clock className="w-10 h-10 mx-auto mb-4" style={{ color: 'hsl(30, 20%, 40%)' }} />
-                  <h3 className="text-sm uppercase tracking-widest mb-2" style={{ fontFamily: 'var(--heading-font)', color: 'hsl(30, 20%, 40%)' }}>Fast Turnaround</h3>
-                  <p className="text-sm" style={{ color: 'hsl(30, 15%, 50%)' }}>2-3 Business Days</p>
+                  <Clock className="w-10 h-10 mx-auto mb-4" style={{ color: '#707070' }} />
+                  <h3 className="text-sm uppercase tracking-widest mb-2" style={{ fontFamily: 'var(--heading-font)', color: '#707070' }}>Fast Turnaround</h3>
+                  <p className="text-sm" style={{ color: '#808080' }}>2-3 Business Days</p>
                 </div>
                 
                 <div className="text-center">
-                  <Shield className="w-10 h-10 mx-auto mb-4" style={{ color: 'hsl(30, 20%, 40%)' }} />
-                  <h3 className="text-sm uppercase tracking-widest mb-2" style={{ fontFamily: 'var(--heading-font)', color: 'hsl(30, 20%, 40%)' }}>Licensed</h3>
-                  <p className="text-sm" style={{ color: 'hsl(30, 15%, 50%)' }}>PA Certified</p>
+                  <Shield className="w-10 h-10 mx-auto mb-4" style={{ color: '#707070' }} />
+                  <h3 className="text-sm uppercase tracking-widest mb-2" style={{ fontFamily: 'var(--heading-font)', color: '#707070' }}>Licensed</h3>
+                  <p className="text-sm" style={{ color: '#808080' }}>PA Certified</p>
                 </div>
                 
                 <div className="text-center">
-                  <CheckCircle className="w-10 h-10 mx-auto mb-4" style={{ color: 'hsl(30, 20%, 40%)' }} />
-                  <h3 className="text-sm uppercase tracking-widest mb-2" style={{ fontFamily: 'var(--heading-font)', color: 'hsl(30, 20%, 40%)' }}>Accurate</h3>
-                  <p className="text-sm" style={{ color: 'hsl(30, 15%, 50%)' }}>Data-Driven</p>
+                  <CheckCircle className="w-10 h-10 mx-auto mb-4" style={{ color: '#707070' }} />
+                  <h3 className="text-sm uppercase tracking-widest mb-2" style={{ fontFamily: 'var(--heading-font)', color: '#707070' }}>Accurate</h3>
+                  <p className="text-sm" style={{ color: '#808080' }}>Data-Driven</p>
                 </div>
                 
                 <div className="text-center">
-                  <Star className="w-10 h-10 mx-auto mb-4" style={{ color: 'hsl(30, 20%, 40%)' }} />
-                  <h3 className="text-sm uppercase tracking-widest mb-2" style={{ fontFamily: 'var(--heading-font)', color: 'hsl(30, 20%, 40%)' }}>Trusted</h3>
-                  <p className="text-sm" style={{ color: 'hsl(30, 15%, 50%)' }}>By Professionals</p>
+                  <Star className="w-10 h-10 mx-auto mb-4" style={{ color: '#707070' }} />
+                  <h3 className="text-sm uppercase tracking-widest mb-2" style={{ fontFamily: 'var(--heading-font)', color: '#707070' }}>Trusted</h3>
+                  <p className="text-sm" style={{ color: '#808080' }}>By Professionals</p>
                 </div>
               </div>
             </div>
