@@ -136,7 +136,7 @@ const Home = () => {
       <section className="section-padding bg-luxury-cream">
         <div className="container-luxury">
           <div className="max-w-5xl mx-auto text-center">
-            <h2 className="text-4xl md:text-5xl lg:text-6xl font-light mb-12 tracking-wide" style={{ fontFamily: 'var(--heading-font)', color: '#707070' }}>
+            <h2 className="text-4xl md:text-5xl lg:text-6xl font-light mb-12 tracking-wide" style={{ fontFamily: 'var(--heading-font)', color: '#000000' }}>
               WHERE PRECISION MEETS UNWAVERING INTEGRITY
             </h2>
             
