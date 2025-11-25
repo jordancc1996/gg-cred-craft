@@ -1,5 +1,5 @@
 import { NavLink } from "react-router-dom";
-import { CheckCircle, Clock, Shield, Star, ArrowRight, TrendingUp, BarChart3, BookOpen } from "lucide-react";
+import { CheckCircle, Clock, Shield, Star, ArrowRight, TrendingUp, BarChart3, BookOpen, ClipboardCheck, FileText, GraduationCap, Scale, HelpCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import heroImage from "@/assets/pa-az-hero-background.png";
@@ -242,7 +242,79 @@ const Home = () => {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <Card className="border-0 shadow-elegant hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+              <CardContent className="p-8 text-center">
+                <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                  <ClipboardCheck className="w-8 h-8 text-primary" />
+                </div>
+                <h3 className="heading-md mb-4">Appraisals</h3>
+                <p className="body-elegant text-muted-foreground mb-6">
+                  Comprehensive appraisal services for residential properties, estates, and more.
+                </p>
+                <NavLink to="/appraisals">
+                  <Button variant="outline" className="group">
+                    Learn More
+                    <ArrowRight className="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1" />
+                  </Button>
+                </NavLink>
+              </CardContent>
+            </Card>
+
+            <Card className="border-0 shadow-elegant hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+              <CardContent className="p-8 text-center">
+                <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                  <FileText className="w-8 h-8 text-primary" />
+                </div>
+                <h3 className="heading-md mb-4">Articles</h3>
+                <p className="body-elegant text-muted-foreground mb-6">
+                  In-depth articles on property valuations, HELOCs, and real estate topics.
+                </p>
+                <NavLink to="/articles">
+                  <Button variant="outline" className="group">
+                    Read Articles
+                    <ArrowRight className="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1" />
+                  </Button>
+                </NavLink>
+              </CardContent>
+            </Card>
+
+            <Card className="border-0 shadow-elegant hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+              <CardContent className="p-8 text-center">
+                <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                  <GraduationCap className="w-8 h-8 text-primary" />
+                </div>
+                <h3 className="heading-md mb-4">Education</h3>
+                <p className="body-elegant text-muted-foreground mb-6">
+                  Learn real estate fundamentals, valuation metrics, and investment strategies.
+                </p>
+                <NavLink to="/education">
+                  <Button variant="outline" className="group">
+                    Start Learning
+                    <ArrowRight className="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1" />
+                  </Button>
+                </NavLink>
+              </CardContent>
+            </Card>
+
+            <Card className="border-0 shadow-elegant hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+              <CardContent className="p-8 text-center">
+                <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                  <Scale className="w-8 h-8 text-primary" />
+                </div>
+                <h3 className="heading-md mb-4">Tax Appeals</h3>
+                <p className="body-elegant text-muted-foreground mb-6">
+                  Expert guidance and resources for property tax appeals in Pennsylvania.
+                </p>
+                <NavLink to="/tax-appeals">
+                  <Button variant="outline" className="group">
+                    Get Started
+                    <ArrowRight className="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1" />
+                  </Button>
+                </NavLink>
+              </CardContent>
+            </Card>
+
             <Card className="border-0 shadow-elegant hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
               <CardContent className="p-8 text-center">
                 <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6">
@@ -250,7 +322,7 @@ const Home = () => {
                 </div>
                 <h3 className="heading-md mb-4">Market Insights</h3>
                 <p className="body-elegant text-muted-foreground mb-6">
-                  Current real estate market data, statistics, and key indicators for Philadelphia and Pennsylvania.
+                  Current real estate market data, statistics, and key indicators for Pennsylvania.
                 </p>
                 <NavLink to="/market-insights">
                   <Button variant="outline" className="group">
@@ -268,7 +340,7 @@ const Home = () => {
                 </div>
                 <h3 className="heading-md mb-4">Trends & Analysis</h3>
                 <p className="body-elegant text-muted-foreground mb-6">
-                  Expert analysis of market trends, growth patterns, and economic indicators affecting property values.
+                  Expert analysis of market trends, growth patterns, and economic indicators.
                 </p>
                 <NavLink to="/trends-analysis">
                   <Button variant="outline" className="group">
@@ -286,11 +358,29 @@ const Home = () => {
                 </div>
                 <h3 className="heading-md mb-4">Investment Blog</h3>
                 <p className="body-elegant text-muted-foreground mb-6">
-                  Expert insights, success stories, and guidance on real estate investment in Pennsylvania.
+                  Expert insights, success stories, and guidance on real estate investment.
                 </p>
                 <NavLink to="/blogs">
                   <Button variant="outline" className="group">
                     Read Posts
+                    <ArrowRight className="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1" />
+                  </Button>
+                </NavLink>
+              </CardContent>
+            </Card>
+
+            <Card className="border-0 shadow-elegant hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+              <CardContent className="p-8 text-center">
+                <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                  <HelpCircle className="w-8 h-8 text-primary" />
+                </div>
+                <h3 className="heading-md mb-4">FAQ</h3>
+                <p className="body-elegant text-muted-foreground mb-6">
+                  Frequently asked questions about property appraisals and our services.
+                </p>
+                <NavLink to="/faq">
+                  <Button variant="outline" className="group">
+                    Get Answers
                     <ArrowRight className="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1" />
                   </Button>
                 </NavLink>
