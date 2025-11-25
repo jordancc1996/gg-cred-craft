@@ -54,6 +54,14 @@ const Articles = () => {
       date: "February 15, 2024",
       category: "Valuations",
       readTime: "5 min read"
+    },
+    {
+      id: 7,
+      title: "How to Get a HELOC with Bad Credit",
+      excerpt: "Learn the requirements, strategies, and alternatives for securing a Home Equity Line of Credit even with a low credit score.",
+      date: "March 20, 2024",
+      category: "Financing",
+      readTime: "8 min read"
     }
   ];
 
