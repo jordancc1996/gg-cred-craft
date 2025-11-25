@@ -1,15 +1,16 @@
-import { useParams, Link } from "react-router-dom";
+import { useParams, Link, Navigate } from "react-router-dom";
 import { ArrowLeft, Clock, Calendar, User, Facebook, Twitter, Linkedin, Mail, MessageCircle, Link2, Check } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import SEO from "@/components/SEO";
-import { useState } from "react";
+import { useState, useMemo } from "react";
+import { slugify } from "@/lib/slugify";
 import helocHeroImage from "@/assets/heloc-hero-home.jpg";
 import taxAppealsHero from "@/assets/tax-appeals-hero-bg.jpg";
 import articlePlaceholder from "@/assets/article-placeholder.jpg";
 
 const BlogPost = () => {
-  const { id } = useParams();
+  const { slug } = useParams();
   const [copiedLink, setCopiedLink] = useState(false);
 
   const handleCopyLink = () => {
@@ -21,7 +22,7 @@ const BlogPost = () => {
 
   const handleShare = (platform: string) => {
     const url = encodeURIComponent(window.location.href);
-    const post = blogPosts[id as keyof typeof blogPosts];
+    const post = currentPost;
     const title = encodeURIComponent(post?.title || "");
     
     const shareUrls = {
@@ -37,6 +38,7 @@ const BlogPost = () => {
   
   // Blog Post Schema:
   // - image: Supports Unsplash URLs, uploaded images (imported from @/assets/), or articlePlaceholder
+  //   - slug: SEO-friendly URL slug generated from title
   //   To add a custom image:
   //   1. Download/upload image to src/assets/
   //   2. Import at top: import myImage from "@/assets/my-image.jpg"
@@ -44,6 +46,8 @@ const BlogPost = () => {
   //   Or paste Unsplash URL directly: image: "https://images.unsplash.com/photo-..."
   const blogPosts = {
     "1": {
+      id: 1,
+      slug: "understanding-property-valuations-in-pennsylvania",
       title: "Understanding Property Valuations in Pennsylvania",
       date: "March 15, 2024",
       readTime: "5 min read",
@@ -148,6 +152,8 @@ const BlogPost = () => {
       `
     },
     "2": {
+      id: 2,
+      slug: "when-do-you-need-a-home-appraisal",
       title: "When Do You Need a Home Appraisal?",
       date: "March 10, 2024",
       readTime: "4 min read",
@@ -295,6 +301,8 @@ const BlogPost = () => {
       `
     },
     "3": {
+      id: 3,
+      slug: "the-appraisal-process-what-to-expect",
       title: "The Appraisal Process: What to Expect",
       date: "March 5, 2024",
       readTime: "6 min read",
@@ -487,6 +495,8 @@ const BlogPost = () => {
       `
     },
     "4": {
+      id: 4,
+      slug: "common-appraisal-myths-debunked",
       title: "Common Appraisal Myths Debunked",
       date: "February 28, 2024",
       readTime: "5 min read",
@@ -655,6 +665,8 @@ const BlogPost = () => {
       `
     },
     "5": {
+      id: 5,
+      slug: "preparing-your-home-for-an-appraisal",
       title: "Preparing Your Home for an Appraisal",
       date: "February 20, 2024",
       readTime: "4 min read",
@@ -853,6 +865,8 @@ const BlogPost = () => {
       `
     },
     "6": {
+      id: 6,
+      slug: "how-location-impacts-property-value",
       title: "How Location Impacts Property Value",
       date: "February 15, 2024",
       readTime: "5 min read",
@@ -1074,6 +1088,8 @@ const BlogPost = () => {
       `
     },
     "7": {
+      id: 7,
+      slug: "getting-heloc-with-bad-credit",
       title: "Understanding Home Equity Lines of Credit and Bad Credit",
       date: "March 20, 2024",
       readTime: "8 min read",
@@ -1181,6 +1197,8 @@ const BlogPost = () => {
       `
     },
     "8": {
+      id: 8,
+      slug: "everything-you-need-to-know-about-property-taxes",
       title: "Everything You Need to Know About Property Taxes",
       date: "November 25, 2025",
       readTime: "12 min read",
@@ -1293,15 +1311,29 @@ const BlogPost = () => {
     }
   };
   
-  const post = blogPosts[id as keyof typeof blogPosts];
+  // Find post by slug
+  const currentPost = useMemo(() => {
+    const postsArray = Object.values(blogPosts);
+    return postsArray.find(post => post.slug === slug);
+  }, [slug]);
+
+  // Redirect to new slug-based URL if accessing by old numeric ID
+  if (!currentPost && slug && /^\d+$/.test(slug)) {
+    const oldIdPost = blogPosts[slug as keyof typeof blogPosts];
+    if (oldIdPost) {
+      return <Navigate to={`/blog/${oldIdPost.slug}`} replace />;
+    }
+  }
   
+  const post = currentPost;
+
   if (!post) {
     return (
       <div className="min-h-screen bg-luxury-cream flex items-center justify-center">
         <SEO
           title="Post Not Found"
           description="The blog post you're looking for could not be found."
-          canonical={`/blog/${id}`}
+          canonical={`/blog/${slug}`}
         />
         <div className="text-center">
           <h1 className="heading-xl mb-4">Post Not Found</h1>
@@ -1321,7 +1353,7 @@ const BlogPost = () => {
       <SEO
         title={post.title}
         description={post.content.replace(/<[^>]*>/g, '').substring(0, 160)}
-        canonical={`/blog/${id}`}
+        canonical={`/blog/${post.slug}`}
         ogImage={typeof post.image === 'string' ? post.image : undefined}
         schema={{
           "@context": "https://schema.org",
@@ -1343,7 +1375,7 @@ const BlogPost = () => {
           "description": post.content.replace(/<[^>]*>/g, '').substring(0, 160),
           "mainEntityOfPage": {
             "@type": "WebPage",
-            "@id": `https://www.ggappraisals.com/blog/${id}`
+            "@id": `https://www.ggappraisals.com/blog/${post.slug}`
           },
           "image": typeof post.image === 'string' ? post.image : "https://www.ggappraisals.com/og-image.png"
         }}
