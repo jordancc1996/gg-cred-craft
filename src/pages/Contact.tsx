@@ -1,13 +1,86 @@
 import { NavLink } from "react-router-dom";
+import { useState } from "react";
+import { useForm } from "react-hook-form";
+import { zodResolver } from "@hookform/resolvers/zod";
+import * as z from "zod";
 import { Phone, Mail, MapPin, MessageCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { Input } from "@/components/ui/input";
+import { Textarea } from "@/components/ui/textarea";
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
+import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "@/components/ui/form";
+import { useToast } from "@/hooks/use-toast";
 import contactHeroBg from "@/assets/contact-hero-bg.jpg";
 import SEO from "@/components/SEO";
 import Breadcrumb from "@/components/Breadcrumb";
 import RelatedContent from "@/components/RelatedContent";
 
+const renovationFormSchema = z.object({
+  name: z.string().trim().min(2, "Name must be at least 2 characters").max(100, "Name must be less than 100 characters"),
+  email: z.string().trim().email("Please enter a valid email address").max(255, "Email must be less than 255 characters"),
+  phone: z.string().trim().optional(),
+  projectType: z.string().min(1, "Please select a project type"),
+  message: z.string().trim().max(1000, "Message must be less than 1000 characters").optional(),
+});
+
+type RenovationFormData = z.infer<typeof renovationFormSchema>;
+
 const Contact = () => {
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const { toast } = useToast();
+
+  const renovationForm = useForm<RenovationFormData>({
+    resolver: zodResolver(renovationFormSchema),
+    defaultValues: {
+      name: "",
+      email: "",
+      phone: "",
+      projectType: "",
+      message: "",
+    },
+  });
+
+  const onRenovationSubmit = async (data: RenovationFormData) => {
+    setIsSubmitting(true);
+    
+    try {
+      const formData = new FormData();
+      formData.append('name', data.name);
+      formData.append('email', data.email);
+      formData.append('phone', data.phone || '');
+      formData.append('projectType', data.projectType);
+      formData.append('message', data.message || '');
+      formData.append('subject', 'Renovation Financing Inquiry');
+
+      const response = await fetch('https://formcarry.com/s/kTs2MVrCcU9', {
+        method: 'POST',
+        body: formData,
+        headers: {
+          'Accept': 'application/json'
+        }
+      });
+
+      if (response.ok) {
+        toast({
+          title: "Inquiry Submitted!",
+          description: "We'll get back to you soon about your renovation financing options.",
+        });
+        
+        renovationForm.reset();
+      } else {
+        throw new Error('Form submission failed');
+      }
+    } catch (error) {
+      toast({
+        title: "Submission Error",
+        description: "Please try again or email us directly at jordan@ggappraisals.com.",
+        variant: "destructive",
+      });
+    } finally {
+      setIsSubmitting(false);
+    }
+  };
   const contactMethods = [
     {
       icon: Phone,
@@ -241,6 +314,122 @@ const Contact = () => {
               </Card>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* Renovation Financing Section */}
+      <section className="py-12 bg-muted/20">
+        <div className="container-luxury max-w-2xl">
+          <Card className="border-0 shadow-md">
+            <CardHeader className="text-center pb-4">
+              <CardTitle className="text-2xl font-bold text-foreground">
+                Got a Renovation Project in Mind?
+              </CardTitle>
+              <p className="text-base text-muted-foreground mt-3 leading-relaxed">
+                Great! I help folks find the right financing to make their projects happen. Whether it's a flip, 
+                a rental rehab, or your dream home makeover, let's chat about loan options that could work for you.
+              </p>
+            </CardHeader>
+            <CardContent>
+              <Form {...renovationForm}>
+                <form onSubmit={renovationForm.handleSubmit(onRenovationSubmit)} className="space-y-4">
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <FormField
+                      control={renovationForm.control}
+                      name="name"
+                      render={({ field }) => (
+                        <FormItem>
+                          <FormLabel>Name *</FormLabel>
+                          <FormControl>
+                            <Input placeholder="Your name" {...field} />
+                          </FormControl>
+                          <FormMessage />
+                        </FormItem>
+                      )}
+                    />
+
+                    <FormField
+                      control={renovationForm.control}
+                      name="email"
+                      render={({ field }) => (
+                        <FormItem>
+                          <FormLabel>Email *</FormLabel>
+                          <FormControl>
+                            <Input type="email" placeholder="your@email.com" {...field} />
+                          </FormControl>
+                          <FormMessage />
+                        </FormItem>
+                      )}
+                    />
+                  </div>
+
+                  <FormField
+                    control={renovationForm.control}
+                    name="phone"
+                    render={({ field }) => (
+                      <FormItem>
+                        <FormLabel>Phone (Optional)</FormLabel>
+                        <FormControl>
+                          <Input type="tel" placeholder="(555) 123-4567" {...field} />
+                        </FormControl>
+                        <FormMessage />
+                      </FormItem>
+                    )}
+                  />
+
+                  <FormField
+                    control={renovationForm.control}
+                    name="projectType"
+                    render={({ field }) => (
+                      <FormItem>
+                        <FormLabel>Project Type *</FormLabel>
+                        <Select onValueChange={field.onChange} value={field.value}>
+                          <FormControl>
+                            <SelectTrigger>
+                              <SelectValue placeholder="Select project type" />
+                            </SelectTrigger>
+                          </FormControl>
+                          <SelectContent>
+                            <SelectItem value="Fix & Flip">Fix & Flip</SelectItem>
+                            <SelectItem value="Rental Property Rehab">Rental Property Rehab</SelectItem>
+                            <SelectItem value="Primary Residence Renovation">Primary Residence Renovation</SelectItem>
+                            <SelectItem value="Other">Other</SelectItem>
+                          </SelectContent>
+                        </Select>
+                        <FormMessage />
+                      </FormItem>
+                    )}
+                  />
+
+                  <FormField
+                    control={renovationForm.control}
+                    name="message"
+                    render={({ field }) => (
+                      <FormItem>
+                        <FormLabel>Brief Message (Optional)</FormLabel>
+                        <FormControl>
+                          <Textarea
+                            placeholder="Tell us about your project..."
+                            className="min-h-[80px] resize-none"
+                            {...field}
+                          />
+                        </FormControl>
+                        <FormMessage />
+                      </FormItem>
+                    )}
+                  />
+
+                  <Button 
+                    type="submit" 
+                    className="w-full"
+                    disabled={isSubmitting}
+                  >
+                    {isSubmitting ? "Submitting..." : "Ask About Financing"}
+                  </Button>
+                </form>
+              </Form>
+            </CardContent>
+          </Card>
         </div>
       </section>
 
