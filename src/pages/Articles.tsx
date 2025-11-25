@@ -57,7 +57,7 @@ const Articles = () => {
     },
     {
       id: 7,
-      title: "How to Get a HELOC with Bad Credit",
+      title: "Understanding Home Equity Lines of Credit and Bad Credit",
       excerpt: "Learn the requirements, strategies, and alternatives for securing a Home Equity Line of Credit even with a low credit score.",
       date: "March 20, 2024",
       category: "Financing",
