@@ -163,27 +163,57 @@ const Home = () => {
         </div>
       </section>
 
-      {/* Features Section */}
+      {/* Why Choose Section */}
       <section className="section-padding bg-luxury-cream">
         <div className="container-luxury">
-          <div className="text-center mb-16">
-            <h2 className="heading-lg mb-6">Why Choose GG Appraisals</h2>
-            <p className="body-lg text-muted-foreground max-w-2xl mx-auto">
-              We combine years of experience with cutting-edge technology to deliver 
-              the most accurate and timely property valuations in the industry. <InternalLink to="/about">Learn more about our team</InternalLink>.
-            </p>
-          </div>
+          <div className="max-w-5xl mx-auto text-center">
+            <h2 className="text-4xl md:text-5xl lg:text-6xl font-light mb-12 tracking-wide" style={{ fontFamily: 'var(--heading-font)', color: 'hsl(30, 20%, 40%)' }}>
+              WHERE PRECISION MEETS UNWAVERING INTEGRITY
+            </h2>
+            
+            <div className="space-y-8 text-lg md:text-xl leading-relaxed" style={{ color: 'hsl(30, 15%, 45%)' }}>
+              <p style={{ fontFamily: 'var(--heading-font)', fontWeight: 300 }}>
+                With a focus on accuracy and professionalism, GG Appraisals is recognized as Pennsylvania's trusted partner 
+                for residential property valuations. Our licensed appraisers deliver not only the highest standards of technical 
+                excellence, but also a fully transparent and client-centered approach, where every appraisal is tailored to meet 
+                your specific needs—whether for mortgage support, estate planning, divorce settlements, or pre-listing assessments.
+              </p>
+              
+              <p style={{ fontFamily: 'var(--heading-font)', fontWeight: 300 }}>
+                At the heart of GG Appraisals lies an unwavering commitment: to provide property valuations that are as timely 
+                as they are credible. Our dedication extends beyond mere numbers; guided by deep local market expertise and 
+                rigorous analytical standards, our team transforms complex data into clear, defensible valuations that stand up 
+                to scrutiny from lenders, attorneys, and courts across the Commonwealth.
+              </p>
+            </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-            {features.map((feature, index) => (
-              <Card key={index} className="border-0 bg-background shadow-elegant">
-                <CardContent className="p-8 text-center">
-                  <feature.icon className="w-12 h-12 text-primary mx-auto mb-4" />
-                  <h3 className="heading-md mb-3">{feature.title}</h3>
-                  <p className="body-elegant">{feature.description}</p>
-                </CardContent>
-              </Card>
-            ))}
+            <div className="mt-16 pt-12 border-t border-primary/20">
+              <div className="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-12">
+                <div className="text-center">
+                  <Clock className="w-10 h-10 mx-auto mb-4" style={{ color: 'hsl(30, 20%, 40%)' }} />
+                  <h3 className="text-sm uppercase tracking-widest mb-2" style={{ fontFamily: 'var(--heading-font)', color: 'hsl(30, 20%, 40%)' }}>Fast Turnaround</h3>
+                  <p className="text-sm" style={{ color: 'hsl(30, 15%, 50%)' }}>2-3 Business Days</p>
+                </div>
+                
+                <div className="text-center">
+                  <Shield className="w-10 h-10 mx-auto mb-4" style={{ color: 'hsl(30, 20%, 40%)' }} />
+                  <h3 className="text-sm uppercase tracking-widest mb-2" style={{ fontFamily: 'var(--heading-font)', color: 'hsl(30, 20%, 40%)' }}>Licensed</h3>
+                  <p className="text-sm" style={{ color: 'hsl(30, 15%, 50%)' }}>PA Certified</p>
+                </div>
+                
+                <div className="text-center">
+                  <CheckCircle className="w-10 h-10 mx-auto mb-4" style={{ color: 'hsl(30, 20%, 40%)' }} />
+                  <h3 className="text-sm uppercase tracking-widest mb-2" style={{ fontFamily: 'var(--heading-font)', color: 'hsl(30, 20%, 40%)' }}>Accurate</h3>
+                  <p className="text-sm" style={{ color: 'hsl(30, 15%, 50%)' }}>Data-Driven</p>
+                </div>
+                
+                <div className="text-center">
+                  <Star className="w-10 h-10 mx-auto mb-4" style={{ color: 'hsl(30, 20%, 40%)' }} />
+                  <h3 className="text-sm uppercase tracking-widest mb-2" style={{ fontFamily: 'var(--heading-font)', color: 'hsl(30, 20%, 40%)' }}>Trusted</h3>
+                  <p className="text-sm" style={{ color: 'hsl(30, 15%, 50%)' }}>By Professionals</p>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
