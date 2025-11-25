@@ -6,6 +6,7 @@ import SEO from "@/components/SEO";
 import Breadcrumb from "@/components/Breadcrumb";
 import articlePlaceholder from "@/assets/article-placeholder.jpg";
 import helocHeroImage from "@/assets/heloc-hero-home.jpg";
+import taxAppealsHero from "@/assets/tax-appeals-hero-bg.jpg";
 
 const Articles = () => {
   // Article Schema:
@@ -77,6 +78,15 @@ const Articles = () => {
       category: "Financing",
       readTime: "8 min read",
       imageUrl: helocHeroImage // Custom hero image for this article
+    },
+    {
+      id: 8,
+      title: "Everything You Need to Know About Property Taxes",
+      excerpt: "Comprehensive guide to understanding, appealing, and reducing your property taxes with expert insights on exemptions, assessments, and tax-saving strategies.",
+      date: "November 25, 2025",
+      category: "Tax Appeals",
+      readTime: "12 min read",
+      imageUrl: taxAppealsHero
     }
   ];
 
