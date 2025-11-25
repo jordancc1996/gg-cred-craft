@@ -4,10 +4,18 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import SEO from "@/components/SEO";
 import helocHeroImage from "@/assets/heloc-hero-home.jpg";
+import articlePlaceholder from "@/assets/article-placeholder.jpg";
 
 const BlogPost = () => {
   const { id } = useParams();
   
+  // Blog Post Schema:
+  // - image: Supports Unsplash URLs, uploaded images (imported from @/assets/), or articlePlaceholder
+  //   To add a custom image:
+  //   1. Download/upload image to src/assets/
+  //   2. Import at top: import myImage from "@/assets/my-image.jpg"
+  //   3. Use in image field: image: myImage
+  //   Or paste Unsplash URL directly: image: "https://images.unsplash.com/photo-..."
   const blogPosts = {
     "1": {
       title: "Understanding Property Valuations in Pennsylvania",
@@ -15,7 +23,7 @@ const BlogPost = () => {
       readTime: "5 min read",
       author: "Jordan Chaplin, Licensed Appraiser",
       category: "Valuations",
-      image: "/api/placeholder/800/400",
+      image: articlePlaceholder,
       content: `
         <h2>Key Factors Influencing Residential Property Valuations in PA</h2>
         <p>Understanding how residential properties are valued in Pennsylvania is essential for homeowners, buyers, and sellers. Professional appraisals provide accurate market values based on comprehensive analysis of multiple factors that influence your property's worth.</p>
@@ -119,7 +127,7 @@ const BlogPost = () => {
       readTime: "4 min read",
       author: "Jordan Chaplin, Licensed Appraiser",
       category: "Homeowners",
-      image: "/api/placeholder/800/400",
+      image: articlePlaceholder,
       content: `
         <h2>Common Scenarios Requiring Professional Home Appraisals</h2>
         <p>A professional home appraisal provides an objective assessment of your property's market value. While some situations legally require an appraisal, others simply benefit from having accurate, documented valuation information.</p>
@@ -266,7 +274,7 @@ const BlogPost = () => {
       readTime: "6 min read",
       author: "Jordan Chaplin, Licensed Appraiser",
       category: "Process",
-      image: "/api/placeholder/800/400",
+      image: articlePlaceholder,
       content: `
         <h2>A Comprehensive Guide to the Residential Appraisal Process</h2>
         <p>Understanding what happens during a residential appraisal helps reduce anxiety and ensures you're prepared when an appraiser visits your Pennsylvania home. From initial contact to final report delivery, here's exactly what to expect.</p>
@@ -458,7 +466,7 @@ const BlogPost = () => {
       readTime: "5 min read",
       author: "Jordan Chaplin, Licensed Appraiser",
       category: "Education",
-      image: "/api/placeholder/800/400",
+      image: articlePlaceholder,
       content: `
         <h2>Separating Fact from Fiction About Property Appraisals</h2>
         <p>Misconceptions about property appraisals can lead to unrealistic expectations and poor decisions. Understanding what really affects your home's value helps you navigate the appraisal process confidently and make informed real estate choices.</p>
@@ -626,7 +634,7 @@ const BlogPost = () => {
       readTime: "4 min read",
       author: "Jordan Chaplin, Licensed Appraiser",
       category: "Homeowners",
-      image: "/api/placeholder/800/400",
+      image: articlePlaceholder,
       content: `
         <h2>Simple Steps to Ensure Your Property is Appraisal-Ready</h2>
         <p>While you can't change your home's size, location, or age, you can take steps to ensure the appraiser sees your property at its best. These simple preparations help ensure an accurate valuation that reflects your home's true market value.</p>
@@ -824,7 +832,7 @@ const BlogPost = () => {
       readTime: "5 min read",
       author: "Jordan Chaplin, Licensed Appraiser",
       category: "Valuations",
-      image: "/api/placeholder/800/400",
+      image: articlePlaceholder,
       content: `
         <h2>Understanding the Critical Role of Location in Pennsylvania Property Valuations</h2>
         <p>The real estate adage "location, location, location" remains profoundly true. In Pennsylvania, location factors can create value differences of 50% or more between otherwise similar properties. Understanding these factors helps you make informed buying, selling, and investment decisions.</p>

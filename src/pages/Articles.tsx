@@ -4,8 +4,16 @@ import { Button } from "@/components/ui/button";
 import { Calendar, ArrowRight } from "lucide-react";
 import SEO from "@/components/SEO";
 import Breadcrumb from "@/components/Breadcrumb";
+import articlePlaceholder from "@/assets/article-placeholder.jpg";
+import helocHeroImage from "@/assets/heloc-hero-home.jpg";
 
 const Articles = () => {
+  // Article Schema:
+  // - imageUrl: Supports Unsplash URLs, uploaded images, or stock photo URLs
+  //   Examples:
+  //   1. Unsplash: "https://images.unsplash.com/photo-123456?w=1200&h=600"
+  //   2. Imported image: helocHeroImage (from @/assets/filename.jpg)
+  //   3. Default placeholder: articlePlaceholder
   const articles = [
     {
       id: 1,
@@ -13,7 +21,8 @@ const Articles = () => {
       excerpt: "Learn the key factors that influence residential property valuations in PA and how professional appraisals provide accurate market values.",
       date: "March 15, 2024",
       category: "Valuations",
-      readTime: "5 min read"
+      readTime: "5 min read",
+      imageUrl: articlePlaceholder // Can be replaced with Unsplash URL or custom image
     },
     {
       id: 2,
@@ -21,7 +30,8 @@ const Articles = () => {
       excerpt: "Discover the common scenarios requiring a professional home appraisal, from refinancing to estate planning.",
       date: "March 10, 2024",
       category: "Homeowners",
-      readTime: "4 min read"
+      readTime: "4 min read",
+      imageUrl: articlePlaceholder // Can be replaced with Unsplash URL or custom image
     },
     {
       id: 3,
@@ -29,7 +39,8 @@ const Articles = () => {
       excerpt: "A comprehensive guide to the residential appraisal process, from initial contact to final report delivery.",
       date: "March 5, 2024",
       category: "Process",
-      readTime: "6 min read"
+      readTime: "6 min read",
+      imageUrl: articlePlaceholder // Can be replaced with Unsplash URL or custom image
     },
     {
       id: 4,
@@ -37,7 +48,8 @@ const Articles = () => {
       excerpt: "Separating fact from fiction about property appraisals and understanding what really affects your home's value.",
       date: "February 28, 2024",
       category: "Education",
-      readTime: "5 min read"
+      readTime: "5 min read",
+      imageUrl: articlePlaceholder // Can be replaced with Unsplash URL or custom image
     },
     {
       id: 5,
@@ -45,7 +57,8 @@ const Articles = () => {
       excerpt: "Simple steps homeowners can take to ensure their property is ready for a professional appraisal inspection.",
       date: "February 20, 2024",
       category: "Homeowners",
-      readTime: "4 min read"
+      readTime: "4 min read",
+      imageUrl: articlePlaceholder // Can be replaced with Unsplash URL or custom image
     },
     {
       id: 6,
@@ -53,7 +66,8 @@ const Articles = () => {
       excerpt: "Understanding the critical role of location in property valuations and what makes Pennsylvania neighborhoods desirable.",
       date: "February 15, 2024",
       category: "Valuations",
-      readTime: "5 min read"
+      readTime: "5 min read",
+      imageUrl: articlePlaceholder // Can be replaced with Unsplash URL or custom image
     },
     {
       id: 7,
@@ -61,7 +75,8 @@ const Articles = () => {
       excerpt: "Learn the requirements, strategies, and alternatives for securing a Home Equity Line of Credit even with a low credit score.",
       date: "March 20, 2024",
       category: "Financing",
-      readTime: "8 min read"
+      readTime: "8 min read",
+      imageUrl: helocHeroImage // Custom hero image for this article
     }
   ];
 
@@ -112,12 +127,23 @@ const Articles = () => {
         <div className="container-luxury">
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {articles.map((article) => (
-              <Card key={article.id} className="card-luxury group hover:shadow-lg transition-all duration-300">
-                <CardHeader>
-                  <div className="flex items-center justify-between mb-4">
-                    <span className="text-xs font-semibold text-primary uppercase tracking-wider">
+              <Card key={article.id} className="card-luxury group hover:shadow-lg transition-all duration-300 overflow-hidden">
+                {/* Article Image */}
+                <div className="relative h-48 overflow-hidden">
+                  <img 
+                    src={article.imageUrl} 
+                    alt={article.title}
+                    className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+                  />
+                  <div className="absolute top-4 left-4">
+                    <span className="inline-block px-3 py-1 text-xs font-semibold text-white bg-primary/90 backdrop-blur-sm uppercase tracking-wider rounded-sm">
                       {article.category}
                     </span>
+                  </div>
+                </div>
+                
+                <CardHeader>
+                  <div className="flex items-center justify-between mb-2">
                     <span className="text-xs text-muted-foreground">{article.readTime}</span>
                   </div>
                   <CardTitle className="heading-sm group-hover:text-primary transition-colors">
