@@ -34,7 +34,8 @@ const Home = () => {
     "Residential Appraisals",
     "Divorce & Estate Valuations",
     "Pre-Listing Appraisals",
-    "Mortgage Support for Investors"
+    "Mortgage Support for Investors",
+    "Financing Support for Property Renovations"
   ];
 
   const featuredPosts = [
