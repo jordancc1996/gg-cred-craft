@@ -148,10 +148,15 @@ const Home = () => {
             real estate professionals, and investors. Licensed appraisers 
             delivering accurate results when you need them.
           </p>
-          <div className="flex justify-center fade-up fade-up-delay-2">
+          <div className="flex flex-col sm:flex-row gap-4 justify-center fade-up fade-up-delay-2">
             <NavLink to="/request">
               <Button className="btn-luxury text-2xl px-16 py-8">
                 Request Appraisal
+              </Button>
+            </NavLink>
+            <NavLink to="/contact">
+              <Button variant="outline" className="text-2xl px-16 py-8 bg-white/10 backdrop-blur-sm border-white text-white hover:bg-white hover:text-primary">
+                Ask About Financing
               </Button>
             </NavLink>
           </div>
