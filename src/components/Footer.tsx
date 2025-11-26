@@ -73,7 +73,7 @@ const Footer = () => {
         <div className="border-t border-primary-foreground/20 mt-12 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             <p className="text-primary-foreground/60 text-sm">
-              © 2024 GG Appraisals. All rights reserved.
+              © 2025 GG Appraisals. All rights reserved.
             </p>
             <div className="flex flex-wrap justify-center gap-4 md:gap-6 text-sm">
               <NavLink to="/privacy" className="text-primary-foreground/60 hover:text-primary-foreground transition-colors">
