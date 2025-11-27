@@ -49,7 +49,7 @@ const ChooseMarketPart1 = () => {
         />
         <section className="section-padding">
           <div className="container-luxury max-w-4xl">
-            <h1 className="heading-hero mb-8">How to Choose a Market</h1>
+            <h1 className="text-5xl md:text-6xl font-bold mb-12 text-primary">How to Choose a Market</h1>
             <div className="space-y-6 body-text">
               <p>
                 Most first-time investors focus on areas with good demographics, high population growth, low crime and an abundance of amenities. While this is all good for deciding where to live it often times does not translate directly to making money on a real estate deal. To make money on real estate you have to focus on factors that directly correlate with the upside scenario of the transaction.
