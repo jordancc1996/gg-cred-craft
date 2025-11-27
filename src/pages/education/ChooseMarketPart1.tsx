@@ -3,12 +3,41 @@ import Breadcrumb from "@/components/Breadcrumb";
 import InternalLink from "@/components/InternalLink";
 
 const ChooseMarketPart1 = () => {
+  const schema = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "How to Choose a Market - Part 1",
+    "description": "Comprehensive guide to finding and evaluating real estate markets with low competition and high potential for outsized returns. Learn how to identify mispriced assets, analyze submarkets, and understand cap rates and spreads for successful real estate investing.",
+    "author": {
+      "@type": "Organization",
+      "name": "GG Appraisals"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "GG Appraisals",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.ggappraisals.com/og-image.png"
+      }
+    },
+    "datePublished": "2025-01-01",
+    "dateModified": "2025-01-01",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://www.ggappraisals.com/education/choose-market-part-1"
+    },
+    "keywords": "real estate market selection, investment market analysis, cap rate analysis, submarket analysis, real estate investing strategy, mispriced assets, market efficiency, tier 2 cities, tier 3 cities, real estate competition, stabilized yield, market cap rate, real estate submarkets",
+    "articleSection": "Real Estate Education",
+    "educationalLevel": "Intermediate"
+  };
+
   return (
     <>
       <SEO
-        title="How to Choose a Market Part 1"
-        description="Essential factors for evaluating and selecting real estate markets in Pennsylvania."
+        title="How to Choose a Market Part 1 - Real Estate Market Selection Guide"
+        description="Comprehensive guide to finding and evaluating real estate markets with low competition and high potential for outsized returns. Learn how to identify mispriced assets, analyze submarkets, and understand cap rates and spreads for successful real estate investing."
         canonical="/education/choose-market-part-1"
+        schema={schema}
       />
       <article>
         <Breadcrumb
