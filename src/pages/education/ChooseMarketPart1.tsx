@@ -6,7 +6,7 @@ const ChooseMarketPart1 = () => {
   const schema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "How to Choose a Market - Part 1",
+    "headline": "Market and Submarket Selection - Part 1",
     "description": "Comprehensive guide to finding and evaluating real estate markets with low competition and high potential for outsized returns. Learn how to identify mispriced assets, analyze submarkets, and understand cap rates and spreads for successful real estate investing.",
     "author": {
       "@type": "Organization",
@@ -34,7 +34,7 @@ const ChooseMarketPart1 = () => {
   return (
     <>
       <SEO
-        title="How to Choose a Market Part 1 - Real Estate Market Selection Guide"
+        title="Market and Submarket Selection Part 1 - Real Estate Market Selection Guide"
         description="Comprehensive guide to finding and evaluating real estate markets with low competition and high potential for outsized returns. Learn how to identify mispriced assets, analyze submarkets, and understand cap rates and spreads for successful real estate investing."
         canonical="/education/choose-market-part-1"
         schema={schema}
@@ -44,12 +44,12 @@ const ChooseMarketPart1 = () => {
           items={[
             { label: "Home", href: "/" },
             { label: "Education", href: "/education" },
-            { label: "Choose a Market Part 1", href: "/education/choose-market-part-1" }
+            { label: "Market and Submarket Selection Part 1", href: "/education/choose-market-part-1" }
           ]}
         />
         <section className="section-padding">
           <div className="container-luxury max-w-4xl">
-            <h1 className="text-5xl md:text-6xl font-bold mb-12 text-primary">How to Choose a Market</h1>
+            <h1 className="text-5xl md:text-6xl font-bold mb-12 text-primary">Market and Submarket Selection</h1>
             <div className="space-y-6 body-text">
               <p>
                 Most first-time investors focus on areas with good demographics, high population growth, low crime and an abundance of amenities. While this is all good for deciding where to live it often times does not translate directly to making money on a real estate deal. To make money on real estate you have to focus on factors that directly correlate with the upside scenario of the transaction.
