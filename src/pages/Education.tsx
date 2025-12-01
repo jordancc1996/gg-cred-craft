@@ -28,8 +28,8 @@ const Education = () => {
   ];
 
   const marketSelection = [
-    { title: "How to Choose a Market Part 1", path: "/education/choose-market-part-1" },
-    { title: "How to Choose a Market Part 2", path: "/education/choose-market-part-2" }
+    { title: "Market and Submarket Selection Part 1", path: "/education/choose-market-part-1" },
+    { title: "Market and Submarket Selection Part 2", path: "/education/choose-market-part-2" }
   ];
 
   const dueDiligence = [
