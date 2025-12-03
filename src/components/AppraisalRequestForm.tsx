@@ -75,9 +75,14 @@ const AppraisalRequestForm = () => {
       const response = await fetch('https://formcarry.com/s/kTs2MVrCcU9', {
         method: 'POST',
         body: formData,
+        headers: {
+          'Accept': 'application/json',
+        },
       });
 
-      if (response.ok) {
+      const result = await response.json();
+
+      if (response.ok && result.status === 'success') {
         toast({
           title: "Request Submitted Successfully!",
           description: "We'll contact you within 24 hours to schedule your appraisal.",
@@ -85,7 +90,7 @@ const AppraisalRequestForm = () => {
         
         form.reset();
       } else {
-        throw new Error('Form submission failed');
+        throw new Error(result.message || 'Form submission failed');
       }
     } catch (error) {
       toast({
