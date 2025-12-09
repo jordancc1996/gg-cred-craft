@@ -1494,6 +1494,35 @@ const BlogPost = () => {
                   </Button>
                 </div>
               </section>
+              
+              {/* Related Articles Section */}
+              <section className="mt-12 pt-8 border-t border-border">
+                <h3 className="text-xl font-semibold mb-6 text-foreground">Related Articles</h3>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  {Object.values(blogPosts)
+                    .filter(p => p.slug !== post.slug)
+                    .slice(0, 4)
+                    .map(relatedPost => (
+                      <Link 
+                        key={relatedPost.id} 
+                        to={`/articles/${relatedPost.slug}`}
+                        className="group flex gap-4 p-4 rounded-lg bg-luxury-cream hover:bg-accent/10 transition-colors"
+                      >
+                        <img 
+                          src={relatedPost.image} 
+                          alt={relatedPost.title}
+                          className="w-20 h-20 object-cover rounded-md flex-shrink-0"
+                        />
+                        <div className="flex flex-col justify-center min-w-0">
+                          <h4 className="font-medium text-sm line-clamp-2 group-hover:text-primary transition-colors">
+                            {relatedPost.title}
+                          </h4>
+                          <span className="text-xs text-muted-foreground mt-1">{relatedPost.readTime}</span>
+                        </div>
+                      </Link>
+                    ))}
+                </div>
+              </section>
             </div>
           </article>
           
