@@ -93,10 +93,11 @@
       "permanent": true
     }
   ],
-  "rewrites": [
+  "routes": [
+    { "handle": "filesystem" },
     {
-      "source": "/((?!api|_next|favicon|og-image|robots|sitemap).*)",
-      "destination": "/index.html"
+      "src": "/(.*)",
+      "dest": "/index.html"
     }
   ],
   "headers": [
