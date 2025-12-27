@@ -1,9 +1,10 @@
-import { Link } from "react-router-dom";
+import { Link, NavLink } from "react-router-dom";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Calendar, ArrowRight } from "lucide-react";
 import SEO from "@/components/SEO";
 import Breadcrumb from "@/components/Breadcrumb";
+import RelatedContent from "@/components/RelatedContent";
 import articlePlaceholder from "@/assets/article-placeholder.jpg";
 import helocHeroImage from "@/assets/heloc-hero-home.jpg";
 import taxAppealsHero from "@/assets/tax-appeals-hero-bg.jpg";
@@ -191,6 +192,27 @@ const Articles = () => {
           </div>
         </div>
       </section>
+
+      <RelatedContent
+        title="Explore More Resources"
+        links={[
+          {
+            title: "Education Center",
+            description: "Learn real estate fundamentals, valuation metrics, and investment strategies through our comprehensive guides.",
+            href: "/education"
+          },
+          {
+            title: "Market Insights",
+            description: "Stay informed with the latest real estate market data and trends for Philadelphia and Pennsylvania.",
+            href: "/market-insights"
+          },
+          {
+            title: "Request Appraisal",
+            description: "Ready to get started? Request a professional property appraisal with fast 24-48 hour turnaround.",
+            href: "/request"
+          }
+        ]}
+      />
     </div>
   );
 };

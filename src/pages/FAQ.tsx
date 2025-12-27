@@ -1,6 +1,7 @@
 import SEO from "@/components/SEO";
 import Breadcrumb from "@/components/Breadcrumb";
-import { Link } from "react-router-dom";
+import RelatedContent from "@/components/RelatedContent";
+import { Link, NavLink } from "react-router-dom";
 import { faqData } from "@/data/faqData";
 import { ChevronRight } from "lucide-react";
 
@@ -102,6 +103,27 @@ const FAQ = () => {
             </div>
           </div>
         </section>
+
+        <RelatedContent
+          title="Learn More"
+          links={[
+            {
+              title: "Our Services",
+              description: "Explore our comprehensive appraisal services including residential, divorce, and estate valuations.",
+              href: "/appraisals"
+            },
+            {
+              title: "Articles",
+              description: "In-depth educational articles about property valuations and the appraisal process.",
+              href: "/articles"
+            },
+            {
+              title: "About Us",
+              description: "Learn about our team of licensed appraisers and our commitment to accuracy and service.",
+              href: "/about"
+            }
+          ]}
+        />
       </article>
     </>
   );

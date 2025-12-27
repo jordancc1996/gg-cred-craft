@@ -5,20 +5,92 @@ const Footer = () => {
   return (
     <footer className="bg-primary text-primary-foreground">
       <div className="container-luxury section-padding">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
           {/* Company Info */}
           <div className="space-y-6">
-            <h3 className="heading-md font-bold">GG Appraisals</h3>
+            <NavLink to="/" className="inline-block">
+              <h3 className="heading-md font-bold hover:text-primary-foreground/80 transition-colors">
+                GG Appraisals
+              </h3>
+            </NavLink>
             <p className="body-elegant text-primary-foreground/80">
               Professional residential appraisals in Pennsylvania. 
               Trusted by homeowners, real estate professionals, and investors for 
               fast, accurate property valuations.
             </p>
+            <div className="space-y-3">
+              <div className="flex items-center space-x-3">
+                <Phone size={18} className="text-primary-foreground/60" />
+                <a href="tel:267-632-3162" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
+                  (267) 632-3162
+                </a>
+              </div>
+              <div className="flex items-center space-x-3">
+                <Mail size={18} className="text-primary-foreground/60" />
+                <a href="mailto:jordan@ggappraisals.com" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
+                  jordan@ggappraisals.com
+                </a>
+              </div>
+              <div className="flex items-start space-x-3">
+                <MapPin size={18} className="text-primary-foreground/60 mt-1" />
+                <div className="text-primary-foreground/80">
+                  <p>Pennsylvania & Arizona</p>
+                  <p className="text-sm">Licensed Appraiser</p>
+                </div>
+              </div>
+            </div>
           </div>
 
-          {/* Quick Links */}
+          {/* Services */}
           <div className="space-y-6">
-            <h4 className="text-xl font-semibold">Quick Links</h4>
+            <h4 className="text-xl font-semibold">Our Services</h4>
+            <nav className="flex flex-col space-y-3">
+              <NavLink to="/appraisals" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
+                Residential Appraisals
+              </NavLink>
+              <NavLink to="/appraisals" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
+                Divorce & Estate Valuations
+              </NavLink>
+              <NavLink to="/appraisals" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
+                Pre-Listing Appraisals
+              </NavLink>
+              <NavLink to="/tax-appeals" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
+                Property Tax Appeals
+              </NavLink>
+              <NavLink to="/request" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
+                Request Appraisal
+              </NavLink>
+            </nav>
+          </div>
+
+          {/* Resources */}
+          <div className="space-y-6">
+            <h4 className="text-xl font-semibold">Resources</h4>
+            <nav className="flex flex-col space-y-3">
+              <NavLink to="/articles" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
+                Articles
+              </NavLink>
+              <NavLink to="/education" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
+                Education Center
+              </NavLink>
+              <NavLink to="/market-insights" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
+                Market Insights
+              </NavLink>
+              <NavLink to="/trends-analysis" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
+                Trends & Analysis
+              </NavLink>
+              <NavLink to="/blogs" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
+                Investment Blog
+              </NavLink>
+              <NavLink to="/faq" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
+                FAQ
+              </NavLink>
+            </nav>
+          </div>
+
+          {/* Company */}
+          <div className="space-y-6">
+            <h4 className="text-xl font-semibold">Company</h4>
             <nav className="flex flex-col space-y-3">
               <NavLink to="/" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
                 Home
@@ -26,47 +98,13 @@ const Footer = () => {
               <NavLink to="/about" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
                 About Us
               </NavLink>
-              <NavLink to="/appraisals" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
-                Appraisals
-              </NavLink>
-              <NavLink to="/market-insights" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
-                Market Insights
-              </NavLink>
-              <NavLink to="/tax-appeals" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
-                Tax Appeals
-              </NavLink>
-              <NavLink to="/request" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
-                Request Appraisal
-              </NavLink>
               <NavLink to="/contact" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
-                Contact Us
+                Contact
+              </NavLink>
+              <NavLink to="/privacy" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
+                Privacy Policy
               </NavLink>
             </nav>
-          </div>
-
-          {/* Contact Info */}
-          <div className="space-y-6">
-            <h4 className="text-xl font-semibold">Contact Info</h4>
-            <div className="space-y-4">
-              <div className="flex items-center space-x-3">
-                <Phone size={18} className="text-primary-foreground/60" />
-                <span className="text-primary-foreground/80">(267) 632-3162</span>
-              </div>
-              <div className="flex items-center space-x-3">
-                <Mail size={18} className="text-primary-foreground/60" />
-                <div className="text-primary-foreground/80">
-                  <p>jordan@ggappraisals.com</p>
-                  <p>jordancchaplin@gmail.com</p>
-                </div>
-              </div>
-              <div className="flex items-start space-x-3">
-                <MapPin size={18} className="text-primary-foreground/60 mt-1" />
-                <div className="text-primary-foreground/80">
-                  <p>Pennsylvania</p>
-                  <p className="text-sm">Licensed Appraiser</p>
-                </div>
-              </div>
-            </div>
           </div>
         </div>
 
@@ -76,11 +114,19 @@ const Footer = () => {
               © 2025 GG Appraisals. All rights reserved.
             </p>
             <div className="flex flex-wrap justify-center gap-4 md:gap-6 text-sm">
-              <NavLink to="/privacy" className="text-primary-foreground/60 hover:text-primary-foreground transition-colors">
-                Privacy Policy
+              <NavLink to="/about" className="text-primary-foreground/60 hover:text-primary-foreground transition-colors">
+                About
               </NavLink>
-              <span className="text-primary-foreground/60">Licensed Appraiser</span>
-              <span className="text-primary-foreground/60">Insured & Bonded</span>
+              <NavLink to="/appraisals" className="text-primary-foreground/60 hover:text-primary-foreground transition-colors">
+                Services
+              </NavLink>
+              <NavLink to="/contact" className="text-primary-foreground/60 hover:text-primary-foreground transition-colors">
+                Contact
+              </NavLink>
+              <NavLink to="/privacy" className="text-primary-foreground/60 hover:text-primary-foreground transition-colors">
+                Privacy
+              </NavLink>
+              <span className="text-primary-foreground/60">Licensed & Insured</span>
             </div>
           </div>
         </div>
