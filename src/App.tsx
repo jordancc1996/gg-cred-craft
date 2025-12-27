@@ -20,6 +20,7 @@ import Blogs from "./pages/Blogs";
 import Education from "./pages/Education";
 import TaxAppeals from "./pages/TaxAppeals";
 import BlogPost from "./pages/BlogPost";
+import BlogDetail from "./pages/BlogDetail";
 import Request from "./pages/Request";
 import Contact from "./pages/Contact";
 import Privacy from "./pages/Privacy";
@@ -103,6 +104,7 @@ const buildBreadcrumbs = (pathname: string): Crumb[] => {
     // Make dynamic detail pages human-readable without needing SSR.
     if (segments[0] === "articles" && segments.length > 1 && isLast) label = "Article";
     if (segments[0] === "faq" && segments.length > 1 && isLast) label = "FAQ Answer";
+    if (segments[0] === "blog" && segments.length > 1 && isLast) label = "Blog Post";
 
     crumbs.push(isLast ? { label } : { label, href: accumulated });
   }
@@ -182,6 +184,7 @@ const AppContent = () => {
           <Route path="/education/site-visit" element={<SiteVisit />} />
           <Route path="/tax-appeals" element={<TaxAppeals />} />
           <Route path="/articles/:slug" element={<BlogPost />} />
+          <Route path="/blog/:id" element={<BlogDetail />} />
           <Route path="/request" element={<Request />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/privacy" element={<Privacy />} />
