@@ -390,6 +390,73 @@ const Home = () => {
         </div>
       </section>
 
+      {/* Quick Links (Internal + External) */}
+      <section className="section-padding bg-luxury-cream">
+        <div className="container-luxury">
+          <div className="text-center mb-12">
+            <h2 className="heading-lg mb-4">Quick Links & Real Estate Resources</h2>
+            <p className="body-lg text-muted-foreground max-w-3xl mx-auto">
+              Explore key pages across GG Appraisals and reference trusted Philadelphia and
+              national real estate resources.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-10">
+            <div className="bg-background rounded-sm shadow-elegant p-8">
+              <h3 className="heading-md mb-4">Popular pages</h3>
+              <nav aria-label="Homepage internal links" className="grid grid-cols-1 sm:grid-cols-2 gap-y-3 gap-x-6">
+                <InternalLink to="/about">About GG Appraisals</InternalLink>
+                <InternalLink to="/appraisals">Appraisal Services</InternalLink>
+                <InternalLink to="/request">Request an Appraisal</InternalLink>
+                <InternalLink to="/contact">Contact</InternalLink>
+                <InternalLink to="/articles">Articles</InternalLink>
+                <InternalLink to="/education">Education Center</InternalLink>
+                <InternalLink to="/market-insights">Market Insights</InternalLink>
+                <InternalLink to="/trends-analysis">Trends & Analysis</InternalLink>
+                <InternalLink to="/blogs">Investment Blog</InternalLink>
+                <InternalLink to="/tax-appeals">Tax Appeals</InternalLink>
+                <InternalLink to="/faq">FAQ</InternalLink>
+                <InternalLink to="/privacy">Privacy Policy</InternalLink>
+              </nav>
+            </div>
+
+            <div className="bg-background rounded-sm shadow-elegant p-8">
+              <h3 className="heading-md mb-4">External real estate resources</h3>
+              <p className="body-elegant text-muted-foreground mb-6">
+                These publications and data sources help homeowners and investors track market
+                conditions and industry updates.
+              </p>
+              <nav aria-label="Homepage external links" className="grid grid-cols-1 gap-3">
+                <a href="https://www.inquirer.com/real-estate/" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-primary/80 underline decoration-primary/30 hover:decoration-primary transition-colors font-medium">
+                  Philadelphia Inquirer Real Estate
+                </a>
+                <a href="https://www.bizjournals.com/philadelphia/news/real-estate" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-primary/80 underline decoration-primary/30 hover:decoration-primary transition-colors font-medium">
+                  Philadelphia Business Journal — Real Estate
+                </a>
+                <a href="https://www.inman.com/" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-primary/80 underline decoration-primary/30 hover:decoration-primary transition-colors font-medium">
+                  Inman (National Real Estate News)
+                </a>
+                <a href="https://www.housingwire.com/" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-primary/80 underline decoration-primary/30 hover:decoration-primary transition-colors font-medium">
+                  HousingWire
+                </a>
+                <a href="https://www.nar.realtor/research-and-statistics" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-primary/80 underline decoration-primary/30 hover:decoration-primary transition-colors font-medium">
+                  National Association of Realtors — Research
+                </a>
+                <a href="https://www.realtor.com/realestateandhomes-search/Philadelphia_PA" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-primary/80 underline decoration-primary/30 hover:decoration-primary transition-colors font-medium">
+                  Realtor.com — Philadelphia Listings
+                </a>
+              </nav>
+            </div>
+          </div>
+
+          <div className="mt-10 text-center">
+            <NavLink to="/request">
+              <Button className="btn-luxury">Request an Appraisal</Button>
+            </NavLink>
+          </div>
+        </div>
+      </section>
+
     </div>
   );
 };
