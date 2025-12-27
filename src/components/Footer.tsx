@@ -67,25 +67,99 @@ const Footer = () => {
           <div className="space-y-6">
             <h4 className="text-xl font-semibold">Resources</h4>
             <nav className="flex flex-col space-y-3">
-              <NavLink to="/articles" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
+              <NavLink
+                to="/articles"
+                className="text-primary-foreground/80 hover:text-primary-foreground transition-colors"
+              >
                 Articles
               </NavLink>
-              <NavLink to="/education" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
+              <NavLink
+                to="/education"
+                className="text-primary-foreground/80 hover:text-primary-foreground transition-colors"
+              >
                 Education Center
               </NavLink>
-              <NavLink to="/market-insights" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
+              <NavLink
+                to="/market-insights"
+                className="text-primary-foreground/80 hover:text-primary-foreground transition-colors"
+              >
                 Market Insights
               </NavLink>
-              <NavLink to="/trends-analysis" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
+              <NavLink
+                to="/trends-analysis"
+                className="text-primary-foreground/80 hover:text-primary-foreground transition-colors"
+              >
                 Trends & Analysis
               </NavLink>
-              <NavLink to="/blogs" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
+              <NavLink
+                to="/blogs"
+                className="text-primary-foreground/80 hover:text-primary-foreground transition-colors"
+              >
                 Investment Blog
               </NavLink>
-              <NavLink to="/faq" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
+              <NavLink
+                to="/faq"
+                className="text-primary-foreground/80 hover:text-primary-foreground transition-colors"
+              >
                 FAQ
               </NavLink>
             </nav>
+
+            <div className="pt-2">
+              <h5 className="text-sm font-semibold text-primary-foreground/90">
+                External real estate resources
+              </h5>
+              <div className="mt-3 flex flex-col space-y-3">
+                <a
+                  href="https://www.inquirer.com/real-estate/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-primary-foreground/80 hover:text-primary-foreground transition-colors"
+                >
+                  Philadelphia Inquirer Real Estate
+                </a>
+                <a
+                  href="https://www.bizjournals.com/philadelphia/news/real-estate"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-primary-foreground/80 hover:text-primary-foreground transition-colors"
+                >
+                  Philadelphia Business Journal (Real Estate)
+                </a>
+                <a
+                  href="https://www.inman.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-primary-foreground/80 hover:text-primary-foreground transition-colors"
+                >
+                  Inman (National Real Estate News)
+                </a>
+                <a
+                  href="https://www.housingwire.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-primary-foreground/80 hover:text-primary-foreground transition-colors"
+                >
+                  HousingWire
+                </a>
+                <a
+                  href="https://www.nar.realtor/research-and-statistics"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-primary-foreground/80 hover:text-primary-foreground transition-colors"
+                >
+                  National Association of Realtors (Research)
+                </a>
+                <a
+                  href="https://www.realtor.com/realestateandhomes-search/Philadelphia_PA"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-primary-foreground/80 hover:text-primary-foreground transition-colors"
+                >
+                  Realtor.com — Philadelphia Listings
+                </a>
+              </div>
+            </div>
           </div>
 
           {/* Company */}
