@@ -2,7 +2,7 @@ import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react-swc";
 import path from "path";
 import { componentTagger } from "lovable-tagger";
-import vitePrerender from "vite-plugin-prerender";
+import prerender from "@prerenderer/rollup-plugin";
 
 // Routes to prerender at build time for SEO
 const prerenderRoutes = [
@@ -30,20 +30,14 @@ export default defineConfig(({ mode }) => ({
   plugins: [
     react(),
     mode === "development" && componentTagger(),
-    // Only prerender in production build
     mode === "production" &&
-      vitePrerender({
-        staticDir: path.join(__dirname, "dist"),
+      prerender({
         routes: prerenderRoutes,
-        renderer: new vitePrerender.PuppeteerRenderer({
-          // Wait for React to render
-          renderAfterTime: 2000,
+        renderer: "@prerenderer/renderer-puppeteer",
+        rendererOptions: {
+          // App dispatches this event once the route is rendered
+          renderAfterDocumentEvent: "prerender-ready",
           headless: true,
-        }),
-        postProcess(renderedRoute) {
-          // Ensure the route is preserved
-          renderedRoute.route = renderedRoute.originalRoute;
-          return renderedRoute;
         },
       }),
   ].filter(Boolean),
