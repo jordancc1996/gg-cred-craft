@@ -87,10 +87,6 @@ const About = () => {
         schema={schema}
       />
       
-      <Breadcrumb items={[
-        { label: "Home", href: "/" },
-        { label: "About Us" }
-      ]} />
       {/* Hero Section */}
       <section 
         className="section-padding relative bg-cover bg-center bg-no-repeat"
