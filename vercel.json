@@ -53,11 +53,6 @@
       "permanent": true
     },
     {
-      "source": "/articles",
-      "destination": "/market-insights",
-      "permanent": true
-    },
-    {
       "source": "/blog/1",
       "destination": "/articles/understanding-property-valuations-in-pennsylvania",
       "permanent": true
@@ -127,10 +122,6 @@
         {
           "key": "Referrer-Policy",
           "value": "strict-origin-when-cross-origin"
-        },
-        {
-          "key": "Link",
-          "value": "<https://www.ggappraisals.com>; rel=\"canonical\""
         }
       ]
     }
