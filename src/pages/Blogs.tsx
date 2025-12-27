@@ -8,6 +8,7 @@ import SEO from "@/components/SEO";
 import Breadcrumb from "@/components/Breadcrumb";
 import RelatedContent from "@/components/RelatedContent";
 import InternalLink from "@/components/InternalLink";
+import ExternalResources from "@/components/ExternalResources";
 import { investmentBlogPosts } from "@/data/investmentBlogData";
 
 const Blogs = () => {
@@ -164,6 +165,8 @@ const Blogs = () => {
           </div>
         </div>
       </section>
+
+      <ExternalResources />
 
       <RelatedContent links={relatedLinks} title="Explore More Resources" />
     </div>

@@ -3,6 +3,7 @@ import { Link, Navigate, useParams } from "react-router-dom";
 import SEO from "@/components/SEO";
 import Breadcrumb from "@/components/Breadcrumb";
 import RelatedContent from "@/components/RelatedContent";
+import ExternalResources from "@/components/ExternalResources";
 import { investmentBlogPosts } from "@/data/investmentBlogData";
 import { ArrowLeft, Clock, Calendar, User } from "lucide-react";
 import InternalLink from "@/components/InternalLink";
@@ -110,6 +111,8 @@ const BlogDetail = () => {
           </div>
         </div>
       </section>
+
+      <ExternalResources title="Industry & Market Resources" />
 
       <RelatedContent
         title="You Might Also Like"
