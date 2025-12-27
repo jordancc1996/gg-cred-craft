@@ -1,4 +1,3 @@
-import { useEffect } from "react";
 import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
@@ -114,12 +113,6 @@ const AppContent = () => {
   const location = useLocation();
   const isContactPage = location.pathname === "/contact";
   const crumbs = buildBreadcrumbs(location.pathname);
-
-  // Only hide the static fallback once React has actually mounted.
-  // This prevents a "blank" DOM for bots/browsers that execute some JS but don't fully render the SPA.
-  useEffect(() => {
-    document.getElementById("static-content")?.classList.add("hydrated");
-  }, []);
 
   return (
     <div className="min-h-screen flex flex-col">
