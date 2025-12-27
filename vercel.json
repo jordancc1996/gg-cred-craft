@@ -1,15 +1,16 @@
 {
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/:path(.*)",
       "has": [
         {
           "type": "host",
           "value": "ggappraisals.com"
         }
       ],
-      "destination": "https://www.ggappraisals.com/:path*",
-      "permanent": true
+      "destination": "https://www.ggappraisals.com/:path",
+      "permanent": true,
+      "statusCode": 301
     },
     {
       "source": "/services",
