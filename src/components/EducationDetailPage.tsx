@@ -1,29 +1,34 @@
 import SEO from "@/components/SEO";
 import Breadcrumb from "@/components/Breadcrumb";
 import { ReactNode } from "react";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { ArrowLeft } from "lucide-react";
 
 interface EducationDetailPageProps {
   title: string;
   description: string;
   content: ReactNode;
+  /** Optional: provide explicit canonical if different from current route */
+  canonical?: string;
 }
 
-const EducationDetailPage = ({ title, description, content }: EducationDetailPageProps) => {
+const EducationDetailPage = ({ title, description, content, canonical }: EducationDetailPageProps) => {
+  const location = useLocation();
+  const canonicalUrl = canonical || location.pathname;
+
   return (
     <>
       <SEO
         title={title}
         description={description}
-        canonical={`/education/${title.toLowerCase().replace(/\s+/g, '-')}`}
+        canonical={canonicalUrl}
       />
       <article>
         <Breadcrumb
           items={[
             { label: "Home", href: "/" },
             { label: "Education", href: "/education" },
-            { label: title, href: `/education/${title.toLowerCase().replace(/\s+/g, '-')}` }
+            { label: title }
           ]}
         />
         <section className="section-padding">
