@@ -35,7 +35,18 @@
     </script>
     <style>
       #static-content { font-family: Georgia, serif; max-width: 1000px; margin: 0 auto; padding: 20px; line-height: 1.7; }
-      #static-content.hydrated { display: none; }
+      /* SEO-safe hiding: content remains in DOM and accessible to crawlers */
+      #static-content.hydrated { 
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+      }
       .static-header { background: #1a1a1a; color: white; padding: 15px 20px; margin: -20px -20px 30px; }
       .static-nav { display: flex; flex-wrap: wrap; gap: 15px; justify-content: center; list-style: none; margin: 0; padding: 0; }
       .static-nav a { color: white; text-decoration: none; }
