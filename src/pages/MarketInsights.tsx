@@ -5,6 +5,7 @@ import marketInsightsHeroBg from "@/assets/market-insights-hero-bg.jpg";
 import SEO from "@/components/SEO";
 import Breadcrumb from "@/components/Breadcrumb";
 import RelatedContent from "@/components/RelatedContent";
+import ExternalResources from "@/components/ExternalResources";
 import InternalLink from "@/components/InternalLink";
 
 const MarketInsights = () => {
@@ -167,6 +168,8 @@ const MarketInsights = () => {
           </div>
         </div>
       </section>
+
+      <ExternalResources />
 
       <RelatedContent links={relatedLinks} title="Explore More Resources" />
     </div>

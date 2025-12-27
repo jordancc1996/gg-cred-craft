@@ -5,6 +5,7 @@ import { Calendar, ArrowRight } from "lucide-react";
 import SEO from "@/components/SEO";
 import Breadcrumb from "@/components/Breadcrumb";
 import RelatedContent from "@/components/RelatedContent";
+import ExternalResources from "@/components/ExternalResources";
 import articlePlaceholder from "@/assets/article-placeholder.jpg";
 import helocHeroImage from "@/assets/heloc-hero-home.jpg";
 import taxAppealsHero from "@/assets/tax-appeals-hero-bg.jpg";
@@ -192,6 +193,8 @@ const Articles = () => {
           </div>
         </div>
       </section>
+
+      <ExternalResources />
 
       <RelatedContent
         title="Explore More Resources"
