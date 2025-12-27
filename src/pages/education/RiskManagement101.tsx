@@ -6,8 +6,8 @@ const RiskManagement101 = () => {
   return (
     <>
       <SEO
-        title="Risk Management 101"
-        description="Learn the fundamentals of risk management in residential real estate transactions and property ownership."
+        title="Real Estate Risk Management 101 - Investment Guide | GG Appraisals"
+        description="Learn essential risk management strategies for residential real estate. Identify market, financial, and property condition risks before buying in Pennsylvania."
         canonical="/education/risk-management-101"
       />
       <article>

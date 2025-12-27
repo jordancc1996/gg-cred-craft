@@ -6,8 +6,8 @@ const CapRate = () => {
   return (
     <>
       <SEO
-        title="Cap Rate - Valuation Metrics"
-        description="Understanding capitalization rate and its application in real estate valuation and investment analysis."
+        title="Cap Rate Explained - Real Estate Valuation Metrics | GG Appraisals"
+        description="Master the capitalization rate (cap rate) formula for real estate investing. Learn how to calculate, interpret, and compare cap rates for Pennsylvania investment properties."
         canonical="/education/cap-rate"
       />
       <article>
