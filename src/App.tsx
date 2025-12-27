@@ -1,11 +1,13 @@
+import { useEffect } from "react";
 import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
-import { HelmetProvider } from 'react-helmet-async';
+import { HelmetProvider } from "react-helmet-async";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
+import Breadcrumb from "./components/Breadcrumb";
 import AppraisalRequestForm from "./components/AppraisalRequestForm";
 import ScrollToTop from "./components/ScrollToTop";
 import Home from "./pages/Home";
@@ -42,14 +44,88 @@ import SiteVisit from "./pages/education/SiteVisit";
 
 const queryClient = new QueryClient();
 
+type Crumb = { label: string; href?: string };
+
+const humanizeSegment = (segment: string) =>
+  segment
+    .split("-")
+    .filter(Boolean)
+    .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
+    .join(" ");
+
+const routeLabels: Record<string, string> = {
+  "/about": "About",
+  "/appraisals": "Appraisals",
+  "/articles": "Articles",
+  "/market-insights": "Market Insights",
+  "/education": "Education",
+  "/tax-appeals": "Tax Appeals",
+  "/faq": "FAQ",
+  "/contact": "Contact",
+  "/request": "Request Appraisal",
+  "/blogs": "Investment Blog",
+  "/trends-analysis": "Trends & Analysis",
+  "/privacy": "Privacy Policy",
+
+  // Education routes
+  "/education/real-estate-terminology": "Real Estate Terminology",
+  "/education/understanding-real-estate": "Understanding Real Estate",
+  "/education/defining-good-real-estate": "Defining Good Real Estate",
+  "/education/modeling": "Modeling",
+  "/education/analyze-deal": "Analyze a Deal",
+  "/education/how-properties-sold": "How Properties Sold",
+  "/education/learning-principles": "Learning Principles",
+  "/education/cap-rate": "Cap Rate",
+  "/education/replacement-cost": "Replacement Cost",
+  "/education/property-taxes": "Property Taxes",
+  "/education/risk-management-101": "Risk Management 101",
+  "/education/risk-management-example": "Risk Management Example",
+  "/education/choose-market-part-1": "Choose Market (Part 1)",
+  "/education/choose-market-part-2": "Choose Market (Part 2)",
+  "/education/site-visit": "Site Visit",
+};
+
+const buildBreadcrumbs = (pathname: string): Crumb[] => {
+  if (pathname === "/") return [];
+
+  const segments = pathname.split("/").filter(Boolean);
+  const crumbs: Crumb[] = [{ label: "Home", href: "/" }];
+
+  let accumulated = "";
+  for (let i = 0; i < segments.length; i++) {
+    const seg = segments[i];
+    accumulated += `/${seg}`;
+
+    const isLast = i === segments.length - 1;
+
+    let label = routeLabels[accumulated] ?? humanizeSegment(seg);
+
+    // Make dynamic detail pages human-readable without needing SSR.
+    if (segments[0] === "articles" && segments.length > 1 && isLast) label = "Article";
+    if (segments[0] === "faq" && segments.length > 1 && isLast) label = "FAQ Answer";
+
+    crumbs.push(isLast ? { label } : { label, href: accumulated });
+  }
+
+  return crumbs;
+};
+
 const AppContent = () => {
   const location = useLocation();
   const isContactPage = location.pathname === "/contact";
+  const crumbs = buildBreadcrumbs(location.pathname);
+
+  // Only hide the static fallback once React has actually mounted.
+  // This prevents a "blank" DOM for bots/browsers that execute some JS but don't fully render the SPA.
+  useEffect(() => {
+    document.getElementById("static-content")?.classList.add("hydrated");
+  }, []);
 
   return (
     <div className="min-h-screen flex flex-col">
       <Header />
       <main className="flex-1 pt-16">
+        {crumbs.length > 0 && <Breadcrumb items={crumbs} />}
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />
@@ -59,20 +135,50 @@ const AppContent = () => {
           <Route path="/trends-analysis" element={<TrendsAnalysis />} />
           <Route path="/blogs" element={<Blogs />} />
           <Route path="/education" element={<Education />} />
-          <Route path="/education/real-estate-terminology" element={<RealEstateTerminology />} />
-          <Route path="/education/understanding-real-estate" element={<UnderstandingRealEstate />} />
-          <Route path="/education/defining-good-real-estate" element={<DefiningGoodRealEstate />} />
+          <Route
+            path="/education/real-estate-terminology"
+            element={<RealEstateTerminology />}
+          />
+          <Route
+            path="/education/understanding-real-estate"
+            element={<UnderstandingRealEstate />}
+          />
+          <Route
+            path="/education/defining-good-real-estate"
+            element={<DefiningGoodRealEstate />}
+          />
           <Route path="/education/modeling" element={<Modeling />} />
           <Route path="/education/analyze-deal" element={<AnalyzeDeal />} />
-          <Route path="/education/how-properties-sold" element={<HowPropertiesSold />} />
-          <Route path="/education/learning-principles" element={<LearningPrinciples />} />
+          <Route
+            path="/education/how-properties-sold"
+            element={<HowPropertiesSold />}
+          />
+          <Route
+            path="/education/learning-principles"
+            element={<LearningPrinciples />}
+          />
           <Route path="/education/cap-rate" element={<CapRate />} />
-          <Route path="/education/replacement-cost" element={<ReplacementCost />} />
+          <Route
+            path="/education/replacement-cost"
+            element={<ReplacementCost />}
+          />
           <Route path="/education/property-taxes" element={<PropertyTaxes />} />
-          <Route path="/education/risk-management-101" element={<RiskManagement101 />} />
-          <Route path="/education/risk-management-example" element={<RiskManagementExample />} />
-          <Route path="/education/choose-market-part-1" element={<ChooseMarketPart1 />} />
-          <Route path="/education/choose-market-part-2" element={<ChooseMarketPart2 />} />
+          <Route
+            path="/education/risk-management-101"
+            element={<RiskManagement101 />}
+          />
+          <Route
+            path="/education/risk-management-example"
+            element={<RiskManagementExample />}
+          />
+          <Route
+            path="/education/choose-market-part-1"
+            element={<ChooseMarketPart1 />}
+          />
+          <Route
+            path="/education/choose-market-part-2"
+            element={<ChooseMarketPart2 />}
+          />
           <Route path="/education/site-visit" element={<SiteVisit />} />
           <Route path="/tax-appeals" element={<TaxAppeals />} />
           <Route path="/articles/:slug" element={<BlogPost />} />
