@@ -98,6 +98,12 @@
       "permanent": true
     }
   ],
+  "rewrites": [
+    {
+      "source": "/((?!api|_next|favicon|og-image|robots|sitemap).*)",
+      "destination": "/index.html"
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",
@@ -121,6 +127,10 @@
         {
           "key": "Referrer-Policy",
           "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Link",
+          "value": "<https://www.ggappraisals.com>; rel=\"canonical\""
         }
       ]
     }
