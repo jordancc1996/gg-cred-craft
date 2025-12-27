@@ -1,5 +1,6 @@
 import SEO from "@/components/SEO";
 import Breadcrumb from "@/components/Breadcrumb";
+import RelatedContent from "@/components/RelatedContent";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { BookOpen, TrendingUp, Shield, MapPin, Search } from "lucide-react";
 import { NavLink } from "react-router-dom";
@@ -213,6 +214,27 @@ const Education = () => {
             </div>
           </div>
         </section>
+
+        <RelatedContent
+          title="Continue Learning"
+          links={[
+            {
+              title: "Read Our Articles",
+              description: "In-depth articles on property valuations, HELOCs, tax appeals, and real estate insights.",
+              href: "/articles"
+            },
+            {
+              title: "Market Insights",
+              description: "Current real estate market data and trends for Philadelphia and Pennsylvania.",
+              href: "/market-insights"
+            },
+            {
+              title: "Request Appraisal",
+              description: "Put your knowledge to work - get a professional property appraisal with fast turnaround.",
+              href: "/request"
+            }
+          ]}
+        />
       </article>
     </>
   );
