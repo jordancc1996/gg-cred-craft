@@ -103,28 +103,58 @@ const Appraisals = () => {
   const schema = {
     "@context": "https://schema.org",
     "@type": "Service",
-    "serviceType": "24 Hour Residential Real Estate Appraisal Services",
+    "@id": "https://www.ggappraisals.com/appraisals#service",
+    "name": "24 Hour Residential Real Estate Appraisal Services",
+    "serviceType": "Residential Property Appraisal",
+    "url": "https://www.ggappraisals.com/appraisals",
+    "description": "24 hour residential appraisal turnaround for divorce, estate settlement, refinancing, buying, selling, and tax appeals in Pennsylvania.",
     "provider": {
       "@type": "LocalBusiness",
+      "@id": "https://www.ggappraisals.com/#organization",
       "name": "GG Appraisals",
-      "telephone": "(267) 632-3162",
-      "email": "jordan@ggappraisals.com"
-    },
-    "areaServed": {
-      "@type": "State",
-      "name": "Pennsylvania"
-    },
-    "description": "24 hour residential appraisal turnaround for divorce, estate settlement, refinancing, buying, selling, and tax appeals in Pennsylvania.",
-    "offers": [
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "24 Hour Residential Appraisals",
-          "description": "Fast turnaround residential property valuations for all purposes"
-        }
+      "telephone": "+1-267-632-3162",
+      "email": "jordan@ggappraisals.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Philadelphia",
+        "addressRegion": "PA",
+        "addressCountry": "US"
       }
-    ]
+    },
+    "areaServed": [
+      { "@type": "State", "name": "Pennsylvania" },
+      { "@type": "State", "name": "Arizona" }
+    ],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Appraisal Services",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "24 Hour Residential Appraisals",
+            "description": "Fast turnaround residential property valuations"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Divorce & Estate Appraisals",
+            "description": "Court-admissible valuations for legal proceedings"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Tax Appeal Appraisals",
+            "description": "Professional valuations to support property tax appeals"
+          }
+        }
+      ]
+    }
   };
 
   return (

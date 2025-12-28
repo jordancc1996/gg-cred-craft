@@ -57,23 +57,42 @@ const About = () => {
 
   const schema = {
     "@context": "https://schema.org",
-    "@type": "ProfessionalService",
-    "name": "GG Appraisals",
-    "description": "Professional residential appraisers committed to providing fast, accurate, and credible property valuations across Pennsylvania",
+    "@type": "AboutPage",
+    "@id": "https://www.ggappraisals.com/about#webpage",
+    "name": "About GG Appraisals - Licensed Property Appraisers in PA",
+    "description": "Professional residential appraisers serving Pennsylvania. Licensed, insured, and trusted by homeowners, real estate professionals, attorneys, and investors.",
     "url": "https://www.ggappraisals.com/about",
-    "telephone": "(267) 632-3162",
-    "email": "jordan@ggappraisals.com",
-    "priceRange": "$$",
-    "areaServed": {
-      "@type": "State",
-      "name": "Pennsylvania"
+    "isPartOf": {
+      "@type": "WebSite",
+      "@id": "https://www.ggappraisals.com/#website",
+      "name": "GG Appraisals",
+      "url": "https://www.ggappraisals.com"
     },
-    "hasCredential": {
-      "@type": "EducationalOccupationalCredential",
-      "credentialCategory": "Professional License",
-      "recognizedBy": {
-        "@type": "Organization",
-        "name": "Pennsylvania State Board"
+    "mainEntity": {
+      "@type": "LocalBusiness",
+      "@id": "https://www.ggappraisals.com/#organization",
+      "name": "GG Appraisals",
+      "telephone": "+1-267-632-3162",
+      "email": "jordan@ggappraisals.com",
+      "priceRange": "$$",
+      "image": "https://www.ggappraisals.com/og-image.png",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Philadelphia",
+        "addressRegion": "PA",
+        "addressCountry": "US"
+      },
+      "areaServed": [
+        { "@type": "State", "name": "Pennsylvania" },
+        { "@type": "State", "name": "Arizona" }
+      ],
+      "hasCredential": {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "Professional License",
+        "recognizedBy": {
+          "@type": "Organization",
+          "name": "Pennsylvania State Real Estate Commission"
+        }
       }
     }
   };

@@ -19,6 +19,16 @@ const FAQ = () => {
   const schema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
+    "@id": "https://www.ggappraisals.com/faq#webpage",
+    "name": "Frequently Asked Questions - GG Appraisals",
+    "description": "Find answers to common questions about residential appraisals, our service areas, turnaround times, pricing, and more.",
+    "url": "https://www.ggappraisals.com/faq",
+    "isPartOf": {
+      "@type": "WebSite",
+      "@id": "https://www.ggappraisals.com/#website",
+      "name": "GG Appraisals",
+      "url": "https://www.ggappraisals.com"
+    },
     "mainEntity": faqData.map(faq => ({
       "@type": "Question",
       "name": faq.question,

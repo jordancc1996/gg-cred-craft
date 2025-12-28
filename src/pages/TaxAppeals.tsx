@@ -135,18 +135,28 @@ const TaxAppeals = () => {
   const schema = {
     "@context": "https://schema.org",
     "@type": "Service",
-    "serviceType": "Property Tax Appeal Services",
+    "@id": "https://www.ggappraisals.com/tax-appeals#service",
+    "name": "Property Tax Appeal Appraisal Services",
+    "serviceType": "Property Tax Appeal Appraisal",
+    "url": "https://www.ggappraisals.com/tax-appeals",
+    "description": "Professional property appraisal services for real estate tax appeals. Certified appraisers help property owners reduce their tax burden through accurate valuations and expert representation.",
     "provider": {
       "@type": "LocalBusiness",
+      "@id": "https://www.ggappraisals.com/#organization",
       "name": "GG Appraisals",
-      "telephone": "(267) 632-3162",
-      "email": "jordan@ggappraisals.com"
+      "telephone": "+1-267-632-3162",
+      "email": "jordan@ggappraisals.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Philadelphia",
+        "addressRegion": "PA",
+        "addressCountry": "US"
+      }
     },
     "areaServed": {
       "@type": "State",
       "name": "Pennsylvania"
-    },
-    "description": "Professional property appraisal services for real estate tax appeals. Certified appraisers help property owners reduce their tax burden through accurate valuations and expert representation."
+    }
   };
 
   return (

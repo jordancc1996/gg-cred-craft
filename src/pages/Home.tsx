@@ -62,26 +62,37 @@ const Home = () => {
 
   const schema = {
     "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    "name": "GG Appraisals",
-    "description": "Professional residential property appraisals in Pennsylvania",
+    "@type": "WebPage",
+    "@id": "https://www.ggappraisals.com/#webpage",
+    "name": "Fast, Credible Property Appraisals in Pennsylvania | GG Appraisals",
+    "description": "Professional residential appraisals in Pennsylvania. Trusted by homeowners, real estate agents, and investors for fast, accurate property valuations.",
     "url": "https://www.ggappraisals.com",
-    "telephone": "(267) 632-3162",
-    "email": "jordan@ggappraisals.com",
-    "address": {
-      "@type": "PostalAddress",
-      "addressRegion": "PA"
+    "isPartOf": {
+      "@type": "WebSite",
+      "@id": "https://www.ggappraisals.com/#website",
+      "name": "GG Appraisals",
+      "url": "https://www.ggappraisals.com"
     },
-    "areaServed": {
-      "@type": "State",
-      "name": "Pennsylvania"
+    "about": {
+      "@type": "LocalBusiness",
+      "@id": "https://www.ggappraisals.com/#organization",
+      "name": "GG Appraisals",
+      "telephone": "+1-267-632-3162",
+      "email": "jordan@ggappraisals.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Philadelphia",
+        "addressRegion": "PA",
+        "addressCountry": "US"
+      },
+      "areaServed": [
+        { "@type": "State", "name": "Pennsylvania" },
+        { "@type": "State", "name": "Arizona" }
+      ]
     },
-    "priceRange": "$$",
-    "serviceType": ["Residential Property Appraisal", "Real Estate Valuation", "Estate Appraisal", "Divorce Appraisal"],
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "5.0",
-      "reviewCount": "47"
+    "speakable": {
+      "@type": "SpeakableSpecification",
+      "cssSelector": ["h1", ".body-lg"]
     }
   };
 

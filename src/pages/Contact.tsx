@@ -144,29 +144,36 @@ const Contact = () => {
   const schema = {
     "@context": "https://schema.org",
     "@type": "ContactPage",
+    "@id": "https://www.ggappraisals.com/contact#webpage",
+    "name": "Contact GG Appraisals - Property Appraisal Services in PA",
+    "description": "Contact GG Appraisals for professional property appraisal services in Pennsylvania.",
+    "url": "https://www.ggappraisals.com/contact",
+    "isPartOf": {
+      "@type": "WebSite",
+      "@id": "https://www.ggappraisals.com/#website",
+      "name": "GG Appraisals",
+      "url": "https://www.ggappraisals.com"
+    },
     "mainEntity": {
       "@type": "LocalBusiness",
+      "@id": "https://www.ggappraisals.com/#organization",
       "name": "GG Appraisals",
-      "telephone": "(267) 632-3162",
-      "email": ["jordan@ggappraisals.com", "jordancchaplin@gmail.com"],
-      "areaServed": {
-        "@type": "State",
-        "name": "Pennsylvania",
-        "containsPlace": [
-          {
-            "@type": "AdministrativeArea",
-            "name": "Philadelphia County"
-          },
-          {
-            "@type": "AdministrativeArea",
-            "name": "Montgomery County"
-          },
-          {
-            "@type": "AdministrativeArea",
-            "name": "Delaware County"
-          }
-        ]
-      }
+      "telephone": "+1-267-632-3162",
+      "email": "jordan@ggappraisals.com",
+      "image": "https://www.ggappraisals.com/og-image.png",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Philadelphia",
+        "addressRegion": "PA",
+        "addressCountry": "US"
+      },
+      "areaServed": [
+        { "@type": "AdministrativeArea", "name": "Philadelphia County" },
+        { "@type": "AdministrativeArea", "name": "Montgomery County" },
+        { "@type": "AdministrativeArea", "name": "Delaware County" },
+        { "@type": "AdministrativeArea", "name": "Chester County" },
+        { "@type": "AdministrativeArea", "name": "Bucks County" }
+      ]
     }
   };
 
