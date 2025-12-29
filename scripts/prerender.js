@@ -2,25 +2,22 @@
  * Prerender script for static HTML generation
  * 
  * This script generates static HTML files for all routes at build time.
- * It runs AFTER the client build completes and uses ts-node to directly
- * import and render React components to static HTML.
+ * It runs AFTER both client and SSR builds complete.
  * 
- * Usage: node --loader ts-node/esm scripts/prerender.ts
- * Or via Vite: SSR=true npx vite build && node scripts/prerender.js
+ * Usage: node scripts/prerender.js
+ * Run after: npm run build && SSR=true npm run build
  */
 
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
-import { renderToString } from 'react-dom/server';
-import React from 'react';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const distDir = path.resolve(__dirname, '../dist');
 
-// All routes to prerender
+// All 53 routes to prerender (matching sitemap.xml)
 const allRoutes = [
-  // Static pages
+  // Main pages (13)
   "/",
   "/about",
   "/appraisals",
@@ -29,6 +26,35 @@ const allRoutes = [
   "/trends-analysis",
   "/blogs",
   "/education",
+  "/tax-appeals",
+  "/faq",
+  "/contact",
+  "/request",
+  "/privacy",
+  
+  // Articles (8)
+  "/articles/understanding-property-valuations-in-pennsylvania",
+  "/articles/when-do-you-need-a-home-appraisal",
+  "/articles/the-appraisal-process-what-to-expect",
+  "/articles/common-appraisal-myths-debunked",
+  "/articles/preparing-your-home-for-an-appraisal",
+  "/articles/how-location-impacts-property-value",
+  "/articles/getting-heloc-with-bad-credit",
+  "/articles/everything-you-need-to-know-about-property-taxes",
+  
+  // FAQ pages (10)
+  "/faq/how-long-does-residential-appraisal-take",
+  "/faq/what-areas-do-you-serve",
+  "/faq/what-types-of-properties-do-you-appraise",
+  "/faq/how-much-does-appraisal-cost",
+  "/faq/what-information-needed-for-appraisal",
+  "/faq/can-you-help-with-property-tax-appeals",
+  "/faq/do-you-provide-estate-settlement-appraisals",
+  "/faq/difference-between-appraisal-and-inspection",
+  "/faq/can-i-be-present-during-appraisal",
+  "/faq/do-you-offer-renovation-financing-referrals",
+  
+  // Education pages (15)
   "/education/real-estate-terminology",
   "/education/understanding-real-estate",
   "/education/defining-good-real-estate",
@@ -44,37 +70,6 @@ const allRoutes = [
   "/education/choose-market-part-1",
   "/education/choose-market-part-2",
   "/education/site-visit",
-  "/tax-appeals",
-  "/faq",
-  "/contact",
-  "/request",
-  "/privacy",
-  // Article pages
-  "/articles/understanding-property-valuations-in-pennsylvania",
-  "/articles/when-do-you-need-a-home-appraisal",
-  "/articles/the-appraisal-process-what-to-expect",
-  "/articles/common-appraisal-myths-debunked",
-  "/articles/preparing-your-home-for-an-appraisal",
-  "/articles/how-location-impacts-property-value",
-  "/articles/getting-heloc-with-bad-credit",
-  "/articles/everything-you-need-to-know-about-property-taxes",
-  // FAQ pages
-  "/faq/how-long-does-residential-appraisal-take",
-  "/faq/what-areas-do-you-serve",
-  "/faq/what-types-of-properties-do-you-appraise",
-  "/faq/how-much-does-appraisal-cost",
-  "/faq/what-information-needed-for-appraisal",
-  "/faq/can-you-help-with-property-tax-appeals",
-  "/faq/do-you-provide-estate-settlement-appraisals",
-  "/faq/difference-between-appraisal-and-inspection",
-  "/faq/can-i-be-present-during-appraisal",
-  "/faq/do-you-offer-renovation-financing-referrals",
-  // Blog pages (investment blog)
-  "/blog/2",
-  "/blog/3",
-  "/blog/4",
-  "/blog/5",
-  "/blog/6",
 ];
 
 async function prerender() {
@@ -85,7 +80,7 @@ async function prerender() {
   
   if (!fs.existsSync(serverPath)) {
     console.error(`❌ Server bundle not found at: ${serverPath}`);
-    console.error('   Make sure to run: SSR=true npx vite build');
+    console.error('   Make sure to run: SSR=true npm run build');
     process.exit(1);
   }
   
@@ -96,20 +91,21 @@ async function prerender() {
   
   if (!fs.existsSync(templatePath)) {
     console.error(`❌ Client template not found at: ${templatePath}`);
-    console.error('   Make sure to run: npx vite build');
+    console.error('   Make sure to run: npm run build');
     process.exit(1);
   }
   
   const template = fs.readFileSync(templatePath, 'utf-8');
   
-  console.log(`📋 Found ${allRoutes.length} routes to prerender:\n`);
+  console.log(`📋 Prerendering ${allRoutes.length} routes:\n`);
   
   let successCount = 0;
   let errorCount = 0;
+  const errors = [];
   
   for (const route of allRoutes) {
     try {
-      process.stdout.write(`  Rendering: ${route}... `);
+      process.stdout.write(`  ${route}... `);
       
       // Render the route
       const { html: appHtml, helmet } = render(route);
@@ -117,34 +113,55 @@ async function prerender() {
       // Build the complete HTML
       let finalHtml = template;
       
-      // Replace the placeholder content in #root with the rendered app
-      // Match the div#root and its contents, being careful with the structure
+      // Replace the static fallback content in #root with the prerendered app
+      // The regex matches: <div id="root">...anything...</div> followed by whitespace and <script
       finalHtml = finalHtml.replace(
         /(<div id="root">)[\s\S]*?(<\/div>\s*<script)/,
         `$1${appHtml}$2`
       );
       
-      // Inject helmet head tags
+      // Inject helmet head tags if available
       if (helmet) {
-        // Replace title
+        // Replace title tag
         if (helmet.title) {
           const titleString = helmet.title.toString();
-          if (titleString) {
+          if (titleString && titleString.includes('<title>')) {
             finalHtml = finalHtml.replace(/<title>.*?<\/title>/, titleString);
           }
         }
         
-        // Inject meta tags before </head>
-        const metaTags = helmet.meta?.toString() || '';
-        const linkTags = helmet.link?.toString() || '';
+        // Replace meta description
+        if (helmet.meta) {
+          const metaString = helmet.meta.toString();
+          // Extract description meta and replace existing
+          const descMatch = metaString.match(/<meta[^>]*name="description"[^>]*>/);
+          if (descMatch) {
+            finalHtml = finalHtml.replace(
+              /<meta[^>]*name="description"[^>]*>/,
+              descMatch[0]
+            );
+          }
+          
+          // Add canonical link if present
+          const canonicalMatch = metaString.match(/<link[^>]*rel="canonical"[^>]*>/);
+          if (canonicalMatch) {
+            finalHtml = finalHtml.replace(
+              /<link[^>]*rel="canonical"[^>]*>/,
+              canonicalMatch[0]
+            );
+          }
+        }
         
-        if (metaTags || linkTags) {
-          const headTags = [metaTags, linkTags].filter(Boolean).join('\n    ');
-          finalHtml = finalHtml.replace('</head>', `    ${headTags}\n  </head>`);
+        // Add link tags (canonical, etc)
+        if (helmet.link) {
+          const linkString = helmet.link.toString();
+          if (linkString && !finalHtml.includes(linkString)) {
+            finalHtml = finalHtml.replace('</head>', `    ${linkString}\n  </head>`);
+          }
         }
       }
       
-      // Determine file path
+      // Determine output file path
       const fileName = route === '/' ? 'index.html' : `${route}/index.html`;
       const filePath = path.join(distDir, fileName);
       
@@ -154,35 +171,39 @@ async function prerender() {
         fs.mkdirSync(dir, { recursive: true });
       }
       
-      // Write the file
+      // Write the prerendered HTML file
       fs.writeFileSync(filePath, finalHtml);
-      console.log(`✓`);
+      console.log('✓');
       successCount++;
       
     } catch (error) {
-      console.log(`✗`);
-      console.error(`    Error: ${error.message}`);
+      console.log('✗');
+      errors.push({ route, error: error.message });
       errorCount++;
     }
   }
   
-  console.log(`\n📊 Prerender complete!`);
+  // Summary
+  console.log(`\n${'─'.repeat(50)}`);
+  console.log(`📊 Prerender Summary`);
+  console.log(`${'─'.repeat(50)}`);
   console.log(`   ✓ Success: ${successCount} pages`);
+  
   if (errorCount > 0) {
-    console.log(`   ✗ Errors: ${errorCount} pages`);
+    console.log(`   ✗ Errors:  ${errorCount} pages`);
+    console.log(`\n❌ Failed routes:`);
+    errors.forEach(({ route, error }) => {
+      console.log(`   ${route}: ${error}`);
+    });
     process.exit(1);
   }
-  console.log(`\n📁 Output: ${distDir}`);
   
-  // List created files
-  console.log('\n📄 Created files:');
-  allRoutes.forEach(route => {
-    const fileName = route === '/' ? 'index.html' : `${route}/index.html`;
-    console.log(`   - ${fileName}`);
-  });
+  console.log(`\n📁 Output directory: ${distDir}`);
+  console.log(`\n✅ All ${successCount} pages prerendered successfully!`);
+  console.log(`\n📝 Verify with: cat dist/about/index.html | head -100`);
 }
 
 prerender().catch((error) => {
-  console.error('Fatal error during prerender:', error);
+  console.error('\n❌ Fatal error during prerender:', error);
   process.exit(1);
 });
