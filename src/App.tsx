@@ -115,11 +115,6 @@ const buildBreadcrumbs = (pathname: string): Crumb[] => {
 const AppContent = () => {
   const location = useLocation();
 
-  // Used by build-time prerendering to know when the route is fully rendered.
-  useEffect(() => {
-    document.dispatchEvent(new Event("prerender-ready"));
-  }, [location.pathname]);
-
   const isContactPage = location.pathname === "/contact";
   const crumbs = buildBreadcrumbs(location.pathname);
 
