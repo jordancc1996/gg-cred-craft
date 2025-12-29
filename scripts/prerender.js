@@ -11,6 +11,7 @@
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
+import { applyHelmet } from './prerender/apply-helmet.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const distDir = path.resolve(__dirname, '../dist');
@@ -120,46 +121,8 @@ async function prerender() {
         `$1${appHtml}$2`
       );
       
-      // Inject helmet head tags if available
-      if (helmet) {
-        // Replace title tag
-        if (helmet.title) {
-          const titleString = helmet.title.toString();
-          if (titleString && titleString.includes('<title>')) {
-            finalHtml = finalHtml.replace(/<title>.*?<\/title>/, titleString);
-          }
-        }
-        
-        // Replace meta description
-        if (helmet.meta) {
-          const metaString = helmet.meta.toString();
-          // Extract description meta and replace existing
-          const descMatch = metaString.match(/<meta[^>]*name="description"[^>]*>/);
-          if (descMatch) {
-            finalHtml = finalHtml.replace(
-              /<meta[^>]*name="description"[^>]*>/,
-              descMatch[0]
-            );
-          }
-          
-          // Add canonical link if present
-          const canonicalMatch = metaString.match(/<link[^>]*rel="canonical"[^>]*>/);
-          if (canonicalMatch) {
-            finalHtml = finalHtml.replace(
-              /<link[^>]*rel="canonical"[^>]*>/,
-              canonicalMatch[0]
-            );
-          }
-        }
-        
-        // Add link tags (canonical, etc)
-        if (helmet.link) {
-          const linkString = helmet.link.toString();
-          if (linkString && !finalHtml.includes(linkString)) {
-            finalHtml = finalHtml.replace('</head>', `    ${linkString}\n  </head>`);
-          }
-        }
-      }
+      // Inject helmet head tags if available (title, meta, canonical, JSON-LD, etc.)
+      finalHtml = applyHelmet(finalHtml, helmet);
       
       // Determine output file path
       const fileName = route === '/' ? 'index.html' : `${route}/index.html`;
