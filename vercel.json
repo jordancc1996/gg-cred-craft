@@ -12,7 +12,6 @@
         }
       ],
       "destination": "https://www.ggappraisals.com/:path",
-      "permanent": true,
       "statusCode": 301
     },
     {
