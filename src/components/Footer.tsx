@@ -103,6 +103,12 @@ const Footer = () => {
               >
                 FAQ
               </NavLink>
+              <NavLink
+                to="/tools"
+                className="text-primary-foreground/80 hover:text-primary-foreground transition-colors"
+              >
+                Tools & Calculators
+              </NavLink>
             </nav>
 
             <div className="pt-2">
