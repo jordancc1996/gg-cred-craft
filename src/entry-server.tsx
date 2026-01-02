@@ -23,6 +23,7 @@ import Contact from "./pages/Contact";
 import Privacy from "./pages/Privacy";
 import FAQ from "./pages/FAQ";
 import FAQDetail from "./pages/FAQDetail";
+import Tools from "./pages/Tools";
 import NotFound from "./pages/NotFound";
 import RealEstateTerminology from "./pages/education/RealEstateTerminology";
 import UnderstandingRealEstate from "./pages/education/UnderstandingRealEstate";
@@ -56,6 +57,7 @@ const routeLabels: Record<string, string> = {
   "/articles": "Articles",
   "/market-insights": "Market Insights",
   "/education": "Education",
+  "/tools": "Tools",
   "/tax-appeals": "Tax Appeals",
   "/faq": "FAQ",
   "/contact": "Contact",
@@ -142,6 +144,7 @@ const AppContent = ({ pathname }: AppContentProps) => {
           <Route path="/education/choose-market-part-1" element={<ChooseMarketPart1 />} />
           <Route path="/education/choose-market-part-2" element={<ChooseMarketPart2 />} />
           <Route path="/education/site-visit" element={<SiteVisit />} />
+          <Route path="/tools" element={<Tools />} />
           <Route path="/tax-appeals" element={<TaxAppeals />} />
           <Route path="/articles/:slug" element={<BlogPost />} />
           <Route path="/blog/:id" element={<BlogDetail />} />
