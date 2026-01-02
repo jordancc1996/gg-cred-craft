@@ -14,6 +14,7 @@ const Header = () => {
     { name: "Trends & Analysis", path: "/trends-analysis" },
     { name: "Investment Blog", path: "/blogs" },
     { name: "Education", path: "/education" },
+    { name: "Tools", path: "/tools" },
     { name: "Tax Appeals", path: "/tax-appeals" },
     { name: "FAQ", path: "/faq" },
     { name: "Contact", path: "/contact" },

@@ -16,9 +16,9 @@ import { applyHelmet } from './prerender/apply-helmet.js';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const distDir = path.resolve(__dirname, '../dist');
 
-// All 46 routes to prerender (matching sitemap.xml exactly)
+// All 47 routes to prerender (matching sitemap.xml exactly)
 const allRoutes = [
-  // Main pages (13)
+  // Main pages (14)
   "/",
   "/about",
   "/appraisals",
@@ -27,6 +27,7 @@ const allRoutes = [
   "/trends-analysis",
   "/blogs",
   "/education",
+  "/tools",
   "/tax-appeals",
   "/faq",
   "/contact",
