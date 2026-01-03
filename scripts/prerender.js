@@ -51,53 +51,55 @@ async function prerender() {
   for (const route of allRoutes) {
     try {
       process.stdout.write(`  ${route}... `);
-      
-      // Render the route
-      const { html: appHtml, helmet } = render(route);
-      
+
+      // Render the route (support both sync + async render functions)
+      const rendered = await Promise.resolve(render(route));
+      const { html: appHtml, helmet } = rendered;
+
       // Build the complete HTML
       let finalHtml = template;
-      
+
       // Replace the static fallback content in #root with the prerendered app
-      // The regex matches: <div id="root">...anything...</div> followed by whitespace and <script
+      // (Don't rely on where the <script> tag is located.)
       finalHtml = finalHtml.replace(
-        /(<div id="root">)[\s\S]*?(<\/div>\s*<script)/,
-        `$1${appHtml}$2`
+        /<div\s+id="root">[\s\S]*?<\/div>/i,
+        `<div id="root">${appHtml}</div>`
       );
-      
+
       // Inject helmet head tags if available (title, meta, canonical, JSON-LD, etc.)
       finalHtml = applyHelmet(finalHtml, helmet);
-      
-      // Determine output file path
-      // For cleanUrls compatibility, output /about.html instead of /about/index.html
-      // But keep /articles/slug/index.html for nested routes
+
+      // Validate that we actually replaced the fallback.
+      // If the fallback remains, this page will look like the homepage in "View Source".
+      if (finalHtml.includes('Static fallback for crawlers')) {
+        throw new Error('Prerender output still contains the static fallback (root replacement failed)');
+      }
+
+      // Determine output file path (cleanUrls compatibility)
+      // Examples:
+      //  - /about -> dist/about.html
+      //  - /articles/slug -> dist/articles/slug.html
       let fileName;
       if (route === '/') {
         fileName = 'index.html';
       } else {
-        // Count path segments - if more than 1, use directory structure
-        const segments = route.split('/').filter(Boolean);
-        if (segments.length > 1) {
-          // Nested route like /articles/my-article -> /articles/my-article.html
-          fileName = `${route}.html`;
-        } else {
-          // Top-level route like /about -> /about.html
-          fileName = `${route}.html`;
-        }
+        const normalized = route.replace(/^\/+/, ''); // IMPORTANT: keep it relative so it lands in dist/
+        fileName = `${normalized}.html`;
       }
+
       const filePath = path.join(distDir, fileName);
-      
+
       // Create directory if needed
       const dir = path.dirname(filePath);
       if (!fs.existsSync(dir)) {
         fs.mkdirSync(dir, { recursive: true });
       }
-      
+
       // Write the prerendered HTML file
       fs.writeFileSync(filePath, finalHtml);
       console.log('✓');
       successCount++;
-      
+
     } catch (error) {
       console.log('✗');
       errors.push({ route, error: error.message });
@@ -122,7 +124,7 @@ async function prerender() {
   
   console.log(`\n📁 Output directory: ${distDir}`);
   console.log(`\n✅ All ${successCount} pages prerendered successfully!`);
-  console.log(`\n📝 Verify with: cat dist/about/index.html | head -100`);
+  console.log(`\n📝 Verify with: cat dist/about.html | head -100`);
 }
 
 prerender().catch((error) => {
