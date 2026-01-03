@@ -12,67 +12,10 @@ import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { applyHelmet } from './prerender/apply-helmet.js';
+import { allRoutes } from './generate-sitemap.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const distDir = path.resolve(__dirname, '../dist');
-
-// All 47 routes to prerender (matching sitemap.xml exactly)
-const allRoutes = [
-  // Main pages (14)
-  "/",
-  "/about",
-  "/appraisals",
-  "/articles",
-  "/market-insights",
-  "/trends-analysis",
-  "/blogs",
-  "/education",
-  "/tools",
-  "/tax-appeals",
-  "/faq",
-  "/contact",
-  "/request",
-  "/privacy",
-  
-  // Articles (8)
-  "/articles/understanding-property-valuations-in-pennsylvania",
-  "/articles/when-do-you-need-a-home-appraisal",
-  "/articles/the-appraisal-process-what-to-expect",
-  "/articles/common-appraisal-myths-debunked",
-  "/articles/preparing-your-home-for-an-appraisal",
-  "/articles/how-location-impacts-property-value",
-  "/articles/getting-heloc-with-bad-credit",
-  "/articles/everything-you-need-to-know-about-property-taxes",
-  
-  // FAQ pages (10)
-  "/faq/how-long-does-residential-appraisal-take",
-  "/faq/what-areas-do-you-serve",
-  "/faq/what-types-of-properties-do-you-appraise",
-  "/faq/how-much-does-appraisal-cost",
-  "/faq/what-information-needed-for-appraisal",
-  "/faq/can-you-help-with-property-tax-appeals",
-  "/faq/do-you-provide-estate-settlement-appraisals",
-  "/faq/difference-between-appraisal-and-inspection",
-  "/faq/can-i-be-present-during-appraisal",
-  "/faq/do-you-offer-renovation-financing-referrals",
-  
-  // Education pages (15)
-  "/education/real-estate-terminology",
-  "/education/understanding-real-estate",
-  "/education/defining-good-real-estate",
-  "/education/modeling",
-  "/education/analyze-deal",
-  "/education/how-properties-sold",
-  "/education/learning-principles",
-  "/education/cap-rate",
-  "/education/replacement-cost",
-  "/education/property-taxes",
-  "/education/risk-management-101",
-  "/education/risk-management-example",
-  "/education/choose-market-part-1",
-  "/education/choose-market-part-2",
-  "/education/site-visit",
-];
 
 async function prerender() {
   console.log('🚀 Starting prerender process...\n');
