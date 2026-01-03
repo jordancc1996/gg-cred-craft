@@ -126,7 +126,22 @@ async function prerender() {
       finalHtml = applyHelmet(finalHtml, helmet);
       
       // Determine output file path
-      const fileName = route === '/' ? 'index.html' : `${route}/index.html`;
+      // For cleanUrls compatibility, output /about.html instead of /about/index.html
+      // But keep /articles/slug/index.html for nested routes
+      let fileName;
+      if (route === '/') {
+        fileName = 'index.html';
+      } else {
+        // Count path segments - if more than 1, use directory structure
+        const segments = route.split('/').filter(Boolean);
+        if (segments.length > 1) {
+          // Nested route like /articles/my-article -> /articles/my-article.html
+          fileName = `${route}.html`;
+        } else {
+          // Top-level route like /about -> /about.html
+          fileName = `${route}.html`;
+        }
+      }
       const filePath = path.join(distDir, fileName);
       
       // Create directory if needed
