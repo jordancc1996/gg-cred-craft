@@ -183,6 +183,7 @@ const Contact = () => {
         title="Contact Us - Get Your PA Home Appraisal"
         description="Call (267) 632-3162 or email jordan@ggappraisals.com to schedule your appraisal. Serving Philadelphia, Montgomery, and Delaware counties with fast turnaround."
         canonical="/contact"
+        ogImage="/og/og-contact.jpg"
         schema={schema}
       />
       

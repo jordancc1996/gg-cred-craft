@@ -124,6 +124,7 @@ const MarketInsights = () => {
         title="PA Real Estate Market Data & Statistics"
         description="View Philadelphia real estate statistics: median prices, days on market, and inventory levels. Current data to help you make informed property decisions."
         canonical="/market-insights"
+        ogImage="/og/og-market-insights.jpg"
         schema={schema}
       />
       

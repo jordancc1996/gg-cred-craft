@@ -43,6 +43,7 @@ const TrendsAnalysis = () => {
         title="Philadelphia Real Estate Trends & Analysis"
         description="Analyze Philadelphia market trends including price growth, job market data, and investment outlook. Expert analysis from certified appraisers with local insight."
         canonical="/trends-analysis"
+        ogImage="/og/og-trends.jpg"
         schema={schema}
       />
       

@@ -121,6 +121,7 @@ const Articles = () => {
         title="Home Appraisal Articles & Guides"
         description="Explore articles on property valuations, HELOCs, tax appeals, and the appraisal process. Written by licensed PA appraisers with real-world insights."
         canonical="/articles"
+        ogImage="/og/og-articles.jpg"
         schema={schema}
       />
 

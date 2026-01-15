@@ -102,6 +102,7 @@ const Home = () => {
         title="Residential Property Appraisals PA"
         description="Get accurate home appraisals in 2-3 days from licensed PA appraisers. Trusted by homeowners, agents, and investors for fast property valuations."
         canonical="/"
+        ogImage="/og/og-home.jpg"
         schema={schema}
       />
       {/* Hero Section */}

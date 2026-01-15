@@ -36,6 +36,7 @@ const ChooseMarketPart2 = () => {
         title="Market Selection Strategy - Part 2"
         description="Compare two investment strategies: betting on rising markets vs. finding mispriced deals. Discover supply and demand dynamics for smarter investing."
         canonical="/education/choose-market-part-2"
+        ogImage="/og/og-market-selection.jpg"
         schema={schema}
       />
       <article>

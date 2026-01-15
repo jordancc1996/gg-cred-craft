@@ -9,6 +9,7 @@ const RiskManagement101 = () => {
         title="Real Estate Risk Management Basics"
         description="Identify and mitigate risks before buying property in PA. Learn to assess market, financial, and property condition risks for smarter investing."
         canonical="/education/risk-management-101"
+        ogImage="/og/og-risk-management.jpg"
       />
       <article>
         <Breadcrumb

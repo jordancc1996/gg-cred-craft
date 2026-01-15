@@ -9,6 +9,7 @@ const PropertyTaxes = () => {
         title="PA Property Tax Guide - Rates & Appeals"
         description="Understand PA property tax calculations using assessed value and millage rates. Learn when to appeal and why assessment often differs from market value."
         canonical="/education/property-taxes"
+        ogImage="/og/og-property-taxes.jpg"
       />
       <article>
         <Breadcrumb

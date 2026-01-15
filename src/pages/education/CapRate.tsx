@@ -9,6 +9,7 @@ const CapRate = () => {
         title="Cap Rate Formula - Investment Property Metrics"
         description="Calculate and interpret cap rates for PA investment properties. Learn how NOI divided by property value reveals potential returns and risk levels."
         canonical="/education/cap-rate"
+        ogImage="/og/og-cap-rate.jpg"
       />
       <article>
         <Breadcrumb

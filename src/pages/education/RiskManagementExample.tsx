@@ -9,6 +9,7 @@ const RiskManagementExample = () => {
         title="Risk Management Case Study - PA Property"
         description="See real-world examples of risk mitigation in PA property deals. Includes due diligence checklists and decision frameworks for safer investments."
         canonical="/education/risk-management-example"
+        ogImage="/og/og-risk-management.jpg"
       />
       <article>
         <Breadcrumb

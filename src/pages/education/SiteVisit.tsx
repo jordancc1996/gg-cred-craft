@@ -9,6 +9,7 @@ const SiteVisit = () => {
         title="Property Site Visit & Inspection Checklist"
         description="Use this inspection checklist when visiting properties. Evaluate structural elements, HVAC, plumbing, electrical, and neighborhood factors before buying."
         canonical="/education/site-visit"
+        ogImage="/og/og-site-visit.jpg"
       />
       <article>
         <Breadcrumb
