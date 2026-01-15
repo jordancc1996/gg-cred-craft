@@ -55,6 +55,7 @@ const SEO = ({ title, description, canonical, ogImage = "/og-image.png", schema 
       <meta property="og:url" content={canonicalUrl} />
       <meta property="og:image" content={ogImageUrl} />
       <meta property="og:type" content="website" />
+      <meta property="og:site_name" content="GG Appraisals" />
 
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:site" content="@gg_appraisals" />
