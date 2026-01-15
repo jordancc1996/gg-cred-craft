@@ -9,6 +9,7 @@ const ReplacementCost = () => {
         title="Replacement Cost - Insurance & Valuation Guide"
         description="Calculate home replacement costs for insurance coverage. PA construction costs range $120-$400/sq ft depending on quality. Ensure adequate coverage."
         canonical="/education/replacement-cost"
+        ogImage="/og/og-replacement-cost.jpg"
       />
       <article>
         <Breadcrumb

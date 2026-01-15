@@ -103,6 +103,7 @@ const About = () => {
         title="About Us - Licensed PA Property Appraisers"
         description="Meet our licensed PA appraisers with deep local expertise in Philadelphia, Montgomery, and Delaware counties. Decades of experience, USPAP-compliant."
         canonical="/about"
+        ogImage="/og/og-about.jpg"
         schema={schema}
       />
       

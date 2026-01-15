@@ -10,9 +10,11 @@ interface EducationDetailPageProps {
   content: ReactNode;
   /** Optional: provide explicit canonical if different from current route */
   canonical?: string;
+  /** Optional: provide custom OG image */
+  ogImage?: string;
 }
 
-const EducationDetailPage = ({ title, description, content, canonical }: EducationDetailPageProps) => {
+const EducationDetailPage = ({ title, description, content, canonical, ogImage }: EducationDetailPageProps) => {
   const location = useLocation();
   const canonicalUrl = canonical || location.pathname;
 
@@ -22,6 +24,7 @@ const EducationDetailPage = ({ title, description, content, canonical }: Educati
         title={title}
         description={description}
         canonical={canonicalUrl}
+        ogImage={ogImage}
       />
       <article>
         <Breadcrumb

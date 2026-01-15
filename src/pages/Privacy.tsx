@@ -8,6 +8,7 @@ const Privacy = () => {
         title="Privacy Policy - Data Protection Info"
         description="Read our privacy policy to understand how GG Appraisals collects, uses, and protects your personal data when you request appraisal services or visit our site."
         canonical="/privacy"
+        ogImage="/og/og-privacy.jpg"
       />
       
       <Breadcrumb

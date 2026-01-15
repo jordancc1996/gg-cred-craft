@@ -51,6 +51,7 @@ const Blogs = () => {
         title="Investment Blog - PA Real Estate Insights"
         description="Read investment strategies, success stories, and market analysis for Philadelphia real estate. Expert guidance from certified appraisers for PA investors."
         canonical="/blogs"
+        ogImage="/og/og-blogs.jpg"
         schema={schema}
       />
       

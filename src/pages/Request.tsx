@@ -146,6 +146,7 @@ const Request = () => {
         title="Request a Home Appraisal - Fast PA Service"
         description="Submit your appraisal request online and get a quote within 24 hours. Professional inspections scheduled at your convenience with 2-3 day report delivery."
         canonical="/request"
+        ogImage="/og/og-request.jpg"
       />
       
       <Breadcrumb items={[

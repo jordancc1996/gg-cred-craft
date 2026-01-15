@@ -163,6 +163,7 @@ const Appraisals = () => {
         title="24-Hour Home Appraisals in Pennsylvania"
         description="Rush appraisals in 24 hours for divorce, estate, refinancing, or home sales. Licensed PA appraisers with court-admissible reports. Call (267) 632-3162."
         canonical="/appraisals"
+        ogImage="/og/og-appraisals.jpg"
         schema={schema}
       />
       

@@ -45,6 +45,7 @@ const FAQ = () => {
         title="Appraisal FAQs - Common Questions Answered"
         description="Get answers about appraisal costs, turnaround times, preparation tips, and our service areas in PA. Find what you need to know before ordering."
         canonical="/faq"
+        ogImage="/og/og-faq.jpg"
         schema={schema}
       />
       

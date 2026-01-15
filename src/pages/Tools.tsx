@@ -57,6 +57,7 @@ const Tools = () => {
           content="Use free calculators for cap rates, tax appeal ROI, and market trends. Interactive tools to help you understand property values before your appraisal."
         />
         <link rel="canonical" href="https://www.ggappraisals.com/tools" />
+        <meta property="og:image" content="https://www.ggappraisals.com/og/og-tools.jpg" />
       </Helmet>
 
       {/* Hero Section */}

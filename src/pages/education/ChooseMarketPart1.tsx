@@ -37,6 +37,7 @@ const ChooseMarketPart1 = () => {
         title="Market Selection Strategy - Part 1"
         description="Find real estate markets with less competition and better returns. Learn to identify mispriced assets, analyze cap rate spreads, and evaluate submarkets."
         canonical="/education/choose-market-part-1"
+        ogImage="/og/og-market-selection.jpg"
         schema={schema}
       />
       <article>

@@ -56,6 +56,7 @@ const Education = () => {
         title="Real Estate Education - Valuation Guides"
         description="Master property valuation with guides on cap rates, replacement costs, risk management, and market analysis. Free educational resources for PA investors."
         canonical="/education"
+        ogImage="/og/og-education.jpg"
         schema={schema}
       />
 

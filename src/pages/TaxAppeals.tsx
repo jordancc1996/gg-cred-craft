@@ -165,6 +165,7 @@ const TaxAppeals = () => {
         title="Property Tax Appeals - Reduce Your PA Taxes"
         description="Lower your property taxes with our 75% success rate on appeals. Get a certified appraisal to challenge unfair assessments. Free Philadelphia guide included."
         canonical="/tax-appeals"
+        ogImage="/og/og-tax-appeals.jpg"
         schema={schema}
       />
       
