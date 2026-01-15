@@ -41,7 +41,7 @@ const TrendsAnalysis = () => {
     <div className="min-h-screen">
       <SEO
         title="Philadelphia Real Estate Trends & Analysis"
-        description="Expert analysis of real estate market trends, growth patterns, and economic indicators for Philadelphia, Pennsylvania. Stay ahead with professional market insights from certified appraisers."
+        description="Analyze Philadelphia market trends including price growth, job market data, and investment outlook. Expert analysis from certified appraisers with local insight."
         canonical="/trends-analysis"
         schema={schema}
       />

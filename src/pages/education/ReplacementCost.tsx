@@ -7,7 +7,7 @@ const ReplacementCost = () => {
     <>
       <SEO
         title="Replacement Cost - Insurance & Valuation Guide"
-        description="Understand replacement cost valuation for home insurance and appraisals. Learn the cost approach formula and PA construction costs per square foot."
+        description="Calculate home replacement costs for insurance coverage. PA construction costs range $120-$400/sq ft depending on quality. Ensure adequate coverage."
         canonical="/education/replacement-cost"
       />
       <article>

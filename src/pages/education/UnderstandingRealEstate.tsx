@@ -173,7 +173,7 @@ const UnderstandingRealEstate = () => {
   return (
     <EducationDetailPage
       title="Real Estate Fundamentals for Homeowners"
-      description="Learn the fundamental concepts of residential real estate, including property types, valuation factors, and market dynamics in Pennsylvania."
+      description="Explore property types, bundle of rights, and market dynamics in PA. Essential knowledge for buying, selling, or investing in residential real estate."
       content={content}
     />
   );

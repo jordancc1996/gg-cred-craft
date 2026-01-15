@@ -144,7 +144,7 @@ const Request = () => {
     <div className="min-h-screen">
       <SEO
         title="Request a Home Appraisal - Fast PA Service"
-        description="Request a professional property appraisal in Pennsylvania. Fast turnaround, licensed appraisers, and accurate valuations. Complete our simple form to get started today."
+        description="Submit your appraisal request online and get a quote within 24 hours. Professional inspections scheduled at your convenience with 2-3 day report delivery."
         canonical="/request"
       />
       

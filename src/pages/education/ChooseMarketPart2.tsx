@@ -34,7 +34,7 @@ const ChooseMarketPart2 = () => {
     <>
       <SEO
         title="Market Selection Strategy - Part 2"
-        description="Learn the two major investment strategies for market selection: betting on rising tides vs. finding mispriced assets. Discover how to identify less competitive markets, analyze supply and demand dynamics, and find mispriced opportunities in real estate investing."
+        description="Compare two investment strategies: betting on rising markets vs. finding mispriced deals. Discover supply and demand dynamics for smarter investing."
         canonical="/education/choose-market-part-2"
         schema={schema}
       />

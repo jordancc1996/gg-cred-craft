@@ -43,7 +43,7 @@ const FAQ = () => {
     <>
       <SEO
         title="Appraisal FAQs - Common Questions Answered"
-        description="Find answers to common questions about residential appraisals, our service areas, turnaround times, pricing, and more. GG Appraisals provides fast, accurate property valuations in Pennsylvania and Arizona."
+        description="Get answers about appraisal costs, turnaround times, preparation tips, and our service areas in PA. Find what you need to know before ordering."
         canonical="/faq"
         schema={schema}
       />

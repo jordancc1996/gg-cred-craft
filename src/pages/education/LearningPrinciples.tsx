@@ -280,7 +280,7 @@ const LearningPrinciples = () => {
   return (
     <EducationDetailPage
       title="Core Appraisal Principles Explained"
-      description="Master the fundamental economic and valuation principles that form the foundation of accurate real estate appraisal and property valuation."
+      description="Learn substitution, supply and demand, contribution, and other core principles that appraisers use to determine accurate property values in PA."
       content={content}
     />
   );

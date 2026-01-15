@@ -6,7 +6,7 @@ const Privacy = () => {
     <div className="min-h-screen bg-background">
       <SEO
         title="Privacy Policy - Data Protection Info"
-        description="Privacy policy for GG Appraisals. Learn how we collect, use, and protect your personal information."
+        description="Read our privacy policy to understand how GG Appraisals collects, uses, and protects your personal data when you request appraisal services or visit our site."
         canonical="/privacy"
       />
       

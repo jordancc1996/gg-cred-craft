@@ -282,7 +282,7 @@ const HowPropertiesSold = () => {
   return (
     <EducationDetailPage
       title="Home Sale Process - PA Buyer & Seller Guide"
-      description="Comprehensive guide to the residential real estate sales process in Pennsylvania, from listing to closing and everything in between."
+      description="Follow the complete PA home sale process from listing to closing. Covers pricing, offers, inspections, appraisals, and what to expect at settlement."
       content={content}
     />
   );

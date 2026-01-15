@@ -13,7 +13,7 @@ const NotFound = () => {
     <div className="flex min-h-screen items-center justify-center bg-luxury-cream">
       <SEO
         title="404 - Page Not Found"
-        description="The page you are looking for could not be found. Return to GG Appraisals homepage for professional residential appraisals in Pennsylvania."
+        description="This page doesn't exist or has been moved. Visit our homepage for PA property appraisals, or contact us at (267) 632-3162 for assistance."
         canonical={location.pathname}
       />
       <div className="text-center max-w-2xl mx-auto px-4">

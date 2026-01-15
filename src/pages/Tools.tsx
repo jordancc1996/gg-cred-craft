@@ -54,7 +54,7 @@ const Tools = () => {
         <title>Free Appraisal Tools & Calculators | GG Appraisals</title>
         <meta
           name="description"
-          content="Free real estate appraisal tools and calculators. Estimate property values, calculate cap rates, analyze market trends, and more."
+          content="Use free calculators for cap rates, tax appeal ROI, and market trends. Interactive tools to help you understand property values before your appraisal."
         />
         <link rel="canonical" href="https://www.ggappraisals.com/tools" />
       </Helmet>

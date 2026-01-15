@@ -163,7 +163,7 @@ const TaxAppeals = () => {
     <div className="min-h-screen">
       <SEO
         title="Property Tax Appeals - Reduce Your PA Taxes"
-        description="Challenge your property tax assessment with professional appraisal support. Certified appraisers in Pennsylvania help reduce your tax burden through accurate valuations. 75% success rate. Free Philadelphia tax appeal guide available."
+        description="Lower your property taxes with our 75% success rate on appeals. Get a certified appraisal to challenge unfair assessments. Free Philadelphia guide included."
         canonical="/tax-appeals"
         schema={schema}
       />

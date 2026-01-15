@@ -35,7 +35,7 @@ const ChooseMarketPart1 = () => {
     <>
       <SEO
         title="Market Selection Strategy - Part 1"
-        description="Comprehensive guide to finding and evaluating real estate markets with low competition and high potential for outsized returns. Learn how to identify mispriced assets, analyze submarkets, and understand cap rates and spreads for successful real estate investing."
+        description="Find real estate markets with less competition and better returns. Learn to identify mispriced assets, analyze cap rate spreads, and evaluate submarkets."
         canonical="/education/choose-market-part-1"
         schema={schema}
       />

@@ -7,7 +7,7 @@ const RiskManagementExample = () => {
     <>
       <SEO
         title="Risk Management Case Study - PA Property"
-        description="Real-world case studies showing effective risk mitigation in PA real estate deals. Due diligence checklists and decision frameworks for property investors."
+        description="See real-world examples of risk mitigation in PA property deals. Includes due diligence checklists and decision frameworks for safer investments."
         canonical="/education/risk-management-example"
       />
       <article>
