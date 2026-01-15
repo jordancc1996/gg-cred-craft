@@ -75,7 +75,7 @@ const RealEstateTerminology = () => {
 
   return (
     <EducationDetailPage
-      title="Real Estate Terminology"
+      title="Real Estate Terms & Definitions Guide"
       description="Master essential real estate terms and concepts for understanding property valuation, appraisals, and market analysis in Pennsylvania."
       content={content}
     />

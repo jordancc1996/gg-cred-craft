@@ -100,7 +100,7 @@ const About = () => {
   return (
     <div className="min-h-screen">
       <SEO
-        title="About GG Appraisals - Licensed Property Appraisers in PA"
+        title="About Us - Licensed PA Property Appraisers"
         description="Professional residential appraisers serving Pennsylvania. Licensed, insured, and trusted by homeowners, real estate professionals, attorneys, and investors. Learn about our commitment to accuracy and exceptional service."
         canonical="/about"
         schema={schema}

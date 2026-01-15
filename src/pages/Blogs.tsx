@@ -48,7 +48,7 @@ const Blogs = () => {
   return (
     <div className="min-h-screen">
       <SEO
-        title="Real Estate Investment Blog - Philadelphia PA"
+        title="Investment Blog - PA Real Estate Insights"
         description="Expert insights, success stories, and guidance on real estate investment in Philadelphia, Pennsylvania. Stay informed with market analysis, investment strategies, and professional advice from certified appraisers."
         canonical="/blogs"
         schema={schema}

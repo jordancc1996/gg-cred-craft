@@ -6,7 +6,7 @@ const PropertyTaxes = () => {
   return (
     <>
       <SEO
-        title="Understanding Property Taxes in Pennsylvania | GG Appraisals"
+        title="PA Property Tax Guide - Rates & Appeals"
         description="Learn how PA property taxes are calculated using assessed value and millage rates. Understand assessment appeals and why market value differs from assessed value."
         canonical="/education/property-taxes"
       />

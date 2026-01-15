@@ -281,7 +281,7 @@ const HowPropertiesSold = () => {
 
   return (
     <EducationDetailPage
-      title="How Are Real Estate Properties Sold"
+      title="Home Sale Process - PA Buyer & Seller Guide"
       description="Comprehensive guide to the residential real estate sales process in Pennsylvania, from listing to closing and everything in between."
       content={content}
     />

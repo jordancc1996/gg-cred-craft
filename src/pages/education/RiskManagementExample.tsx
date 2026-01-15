@@ -6,7 +6,7 @@ const RiskManagementExample = () => {
   return (
     <>
       <SEO
-        title="Risk Management Case Study - Real Estate Investment | GG Appraisals"
+        title="Risk Management Case Study - PA Property"
         description="Real-world case studies showing effective risk mitigation in PA real estate deals. Due diligence checklists and decision frameworks for property investors."
         canonical="/education/risk-management-example"
       />
