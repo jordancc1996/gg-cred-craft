@@ -118,7 +118,7 @@ const Articles = () => {
   return (
     <div className="min-h-screen">
       <SEO
-        title="Articles - Property Appraisal Insights | GG Appraisals"
+        title="Home Appraisal Articles & Guides"
         description="Read educational articles about residential property appraisals, home valuations, and real estate insights from licensed Pennsylvania appraisers."
         canonical="/articles"
         schema={schema}

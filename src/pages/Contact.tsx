@@ -180,7 +180,7 @@ const Contact = () => {
   return (
     <div className="min-h-screen">
       <SEO
-        title="Contact GG Appraisals - Property Appraisal Services in PA"
+        title="Contact Us - Get Your PA Home Appraisal"
         description="Contact GG Appraisals for professional property appraisal services in Pennsylvania. Call (267) 632-3162 or email jordan@ggappraisals.com or jordancchaplin@gmail.com. Fast turnaround, licensed appraisers serving Philadelphia, Montgomery, and Delaware counties."
         canonical="/contact"
         schema={schema}

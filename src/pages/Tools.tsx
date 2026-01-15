@@ -51,7 +51,7 @@ const Tools = () => {
   return (
     <>
       <Helmet>
-        <title>Real Estate Appraisal Tools & Calculators | GG Appraisals</title>
+        <title>Free Appraisal Tools & Calculators | GG Appraisals</title>
         <meta
           name="description"
           content="Free real estate appraisal tools and calculators. Estimate property values, calculate cap rates, analyze market trends, and more."

@@ -53,7 +53,7 @@ const Education = () => {
   return (
     <>
       <SEO
-        title="Real Estate Appraisal Education"
+        title="Real Estate Education - Valuation Guides"
         description="Learn essential real estate valuation concepts, risk management strategies, and market analysis techniques for Pennsylvania residential properties."
         canonical="/education"
         schema={schema}

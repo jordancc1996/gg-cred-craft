@@ -172,7 +172,7 @@ const UnderstandingRealEstate = () => {
 
   return (
     <EducationDetailPage
-      title="Understanding Real Estate"
+      title="Real Estate Fundamentals for Homeowners"
       description="Learn the fundamental concepts of residential real estate, including property types, valuation factors, and market dynamics in Pennsylvania."
       content={content}
     />

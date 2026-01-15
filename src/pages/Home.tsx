@@ -99,7 +99,7 @@ const Home = () => {
   return (
     <div className="min-h-screen">
       <SEO
-        title="Fast, Credible Property Appraisals in PA"
+        title="Residential Property Appraisals PA"
         description="Professional residential appraisals in Pennsylvania. Trusted by homeowners, real estate agents, and investors for fast, accurate property valuations. Licensed appraisers delivering 2-3 day turnaround."
         canonical="/"
         schema={schema}

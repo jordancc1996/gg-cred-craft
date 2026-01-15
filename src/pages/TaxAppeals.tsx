@@ -162,7 +162,7 @@ const TaxAppeals = () => {
   return (
     <div className="min-h-screen">
       <SEO
-        title="Real Estate Tax Appeals - Property Tax Assessment Services PA"
+        title="Property Tax Appeals - Reduce Your PA Taxes"
         description="Challenge your property tax assessment with professional appraisal support. Certified appraisers in Pennsylvania help reduce your tax burden through accurate valuations. 75% success rate. Free Philadelphia tax appeal guide available."
         canonical="/tax-appeals"
         schema={schema}

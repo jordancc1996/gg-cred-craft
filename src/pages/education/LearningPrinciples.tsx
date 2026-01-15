@@ -279,7 +279,7 @@ const LearningPrinciples = () => {
 
   return (
     <EducationDetailPage
-      title="Learning the Principles of Real Estate Appraisal"
+      title="Core Appraisal Principles Explained"
       description="Master the fundamental economic and valuation principles that form the foundation of accurate real estate appraisal and property valuation."
       content={content}
     />

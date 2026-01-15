@@ -95,7 +95,7 @@ const DefiningGoodRealEstate = () => {
 
   return (
     <EducationDetailPage
-      title="Defining Good Real Estate"
+      title="How to Identify Quality Real Estate Deals"
       description="Learn how to identify quality real estate investments beyond just cap rates. Explore locational advantages, competitive advantages, asymmetrical leverage, and scenario analysis."
       content={content}
     />

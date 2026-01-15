@@ -6,7 +6,7 @@ const SiteVisit = () => {
   return (
     <>
       <SEO
-        title="Property Site Visit Checklist - What to Look For | GG Appraisals"
+        title="Property Site Visit & Inspection Checklist"
         description="Complete property inspection checklist for buyers and investors. Learn what to evaluate during site visits including structure, systems, and neighborhood factors."
         canonical="/education/site-visit"
       />

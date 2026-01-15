@@ -238,7 +238,7 @@ const AnalyzeDeal = () => {
 
   return (
     <EducationDetailPage
-      title="How to Analyze a Deal in 5 Minutes"
+      title="Quick Property Deal Analysis Framework"
       description="Learn the rapid property analysis framework to quickly evaluate residential real estate deals and identify opportunities worth pursuing in Pennsylvania."
       content={content}
     />

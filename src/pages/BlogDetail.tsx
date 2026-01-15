@@ -37,7 +37,7 @@ const BlogDetail = () => {
   return (
     <article>
       <SEO
-        title={`${post.title} | GG Appraisals Blog`}
+        title={post.title}
         description={post.excerpt}
         canonical={`/blog/${post.id}`}
         schema={schema}

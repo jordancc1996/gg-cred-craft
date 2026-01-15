@@ -6,7 +6,7 @@ const ReplacementCost = () => {
   return (
     <>
       <SEO
-        title="Replacement Cost Analysis - Property Valuation Guide | GG Appraisals"
+        title="Replacement Cost - Insurance & Valuation Guide"
         description="Understand replacement cost valuation for home insurance and appraisals. Learn the cost approach formula and PA construction costs per square foot."
         canonical="/education/replacement-cost"
       />
