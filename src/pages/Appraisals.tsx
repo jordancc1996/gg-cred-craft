@@ -161,7 +161,7 @@ const Appraisals = () => {
     <div className="min-h-screen">
       <SEO
         title="24-Hour Home Appraisals in Pennsylvania"
-        description="Need a fast, accurate residential appraisal in PA? 24 hour turnaround for divorce, estate settlement, refinancing, home buying/selling, and property tax appeals. Licensed appraisers serving all of Pennsylvania. Call (267) 632-3162."
+        description="Rush appraisals in 24 hours for divorce, estate, refinancing, or home sales. Licensed PA appraisers with court-admissible reports. Call (267) 632-3162."
         canonical="/appraisals"
         schema={schema}
       />

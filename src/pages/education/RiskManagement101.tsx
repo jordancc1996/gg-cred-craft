@@ -7,7 +7,7 @@ const RiskManagement101 = () => {
     <>
       <SEO
         title="Real Estate Risk Management Basics"
-        description="Learn essential risk management strategies for residential real estate. Identify market, financial, and property condition risks before buying in Pennsylvania."
+        description="Identify and mitigate risks before buying property in PA. Learn to assess market, financial, and property condition risks for smarter investing."
         canonical="/education/risk-management-101"
       />
       <article>

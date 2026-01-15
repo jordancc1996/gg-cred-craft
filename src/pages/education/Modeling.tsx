@@ -164,7 +164,7 @@ const Modeling = () => {
   return (
     <EducationDetailPage
       title="Property Valuation Methods & Models"
-      description="Learn the systematic approaches and methodologies used in residential property valuation, including sales comparison, cost, and income approaches."
+      description="Understand the sales comparison, cost, and income approaches to valuation. Step-by-step guide with adjustment factors for PA residential properties."
       content={content}
     />
   );

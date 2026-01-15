@@ -54,7 +54,7 @@ const Education = () => {
     <>
       <SEO
         title="Real Estate Education - Valuation Guides"
-        description="Learn essential real estate valuation concepts, risk management strategies, and market analysis techniques for Pennsylvania residential properties."
+        description="Master property valuation with guides on cap rates, replacement costs, risk management, and market analysis. Free educational resources for PA investors."
         canonical="/education"
         schema={schema}
       />

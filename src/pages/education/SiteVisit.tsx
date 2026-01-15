@@ -7,7 +7,7 @@ const SiteVisit = () => {
     <>
       <SEO
         title="Property Site Visit & Inspection Checklist"
-        description="Complete property inspection checklist for buyers and investors. Learn what to evaluate during site visits including structure, systems, and neighborhood factors."
+        description="Use this inspection checklist when visiting properties. Evaluate structural elements, HVAC, plumbing, electrical, and neighborhood factors before buying."
         canonical="/education/site-visit"
       />
       <article>

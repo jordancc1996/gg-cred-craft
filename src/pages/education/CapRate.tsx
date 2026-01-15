@@ -7,7 +7,7 @@ const CapRate = () => {
     <>
       <SEO
         title="Cap Rate Formula - Investment Property Metrics"
-        description="Master the capitalization rate (cap rate) formula for real estate investing. Learn how to calculate, interpret, and compare cap rates for Pennsylvania investment properties."
+        description="Calculate and interpret cap rates for PA investment properties. Learn how NOI divided by property value reveals potential returns and risk levels."
         canonical="/education/cap-rate"
       />
       <article>

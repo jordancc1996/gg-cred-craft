@@ -119,7 +119,7 @@ const Articles = () => {
     <div className="min-h-screen">
       <SEO
         title="Home Appraisal Articles & Guides"
-        description="Read educational articles about residential property appraisals, home valuations, and real estate insights from licensed Pennsylvania appraisers."
+        description="Explore articles on property valuations, HELOCs, tax appeals, and the appraisal process. Written by licensed PA appraisers with real-world insights."
         canonical="/articles"
         schema={schema}
       />

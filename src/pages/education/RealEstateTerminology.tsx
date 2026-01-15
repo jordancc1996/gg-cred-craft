@@ -76,7 +76,7 @@ const RealEstateTerminology = () => {
   return (
     <EducationDetailPage
       title="Real Estate Terms & Definitions Guide"
-      description="Master essential real estate terms and concepts for understanding property valuation, appraisals, and market analysis in Pennsylvania."
+      description="Learn IRR, equity multiple, cap rate, basis, and GP/LP structures. Essential terminology for understanding property deals and investment returns."
       content={content}
     />
   );

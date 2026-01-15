@@ -122,7 +122,7 @@ const MarketInsights = () => {
     <div className="min-h-screen">
       <SEO
         title="PA Real Estate Market Data & Statistics"
-        description="Current real estate market data and trends for Philadelphia, Pennsylvania. Expert market analysis, price forecasts, and investment insights from certified appraisers. Stay informed about property values and market conditions."
+        description="View Philadelphia real estate statistics: median prices, days on market, and inventory levels. Current data to help you make informed property decisions."
         canonical="/market-insights"
         schema={schema}
       />

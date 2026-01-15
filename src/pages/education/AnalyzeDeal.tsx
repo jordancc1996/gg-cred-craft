@@ -239,7 +239,7 @@ const AnalyzeDeal = () => {
   return (
     <EducationDetailPage
       title="Quick Property Deal Analysis Framework"
-      description="Learn the rapid property analysis framework to quickly evaluate residential real estate deals and identify opportunities worth pursuing in Pennsylvania."
+      description="Evaluate any property deal in 5 minutes using price per square foot, comps, condition, location, and financial feasibility. PA benchmarks included."
       content={content}
     />
   );

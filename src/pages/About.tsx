@@ -101,7 +101,7 @@ const About = () => {
     <div className="min-h-screen">
       <SEO
         title="About Us - Licensed PA Property Appraisers"
-        description="Professional residential appraisers serving Pennsylvania. Licensed, insured, and trusted by homeowners, real estate professionals, attorneys, and investors. Learn about our commitment to accuracy and exceptional service."
+        description="Meet our licensed PA appraisers with deep local expertise in Philadelphia, Montgomery, and Delaware counties. Decades of experience, USPAP-compliant."
         canonical="/about"
         schema={schema}
       />
