@@ -1,15 +1,17 @@
 import { useMemo } from "react";
-import { Link, Navigate, useParams } from "react-router-dom";
+import { Link, Navigate, useParams, useLocation } from "react-router-dom";
 import SEO from "@/components/SEO";
 import Breadcrumb from "@/components/Breadcrumb";
 import RelatedContent from "@/components/RelatedContent";
 import ExternalResources from "@/components/ExternalResources";
+import ShareButtons from "@/components/ShareButtons";
 import { investmentBlogPosts } from "@/data/investmentBlogData";
 import { ArrowLeft, Clock, Calendar, User } from "lucide-react";
 import InternalLink from "@/components/InternalLink";
 
 const BlogDetail = () => {
   const { id } = useParams<{ id: string }>();
+  const location = useLocation();
 
   const post = useMemo(() => {
     const numericId = Number(id);
@@ -18,6 +20,8 @@ const BlogDetail = () => {
   }, [id]);
 
   if (!post) return <Navigate to="/blogs" replace />;
+
+  const canonicalUrl = `https://www.ggappraisals.com/blog/${post.id}`;
 
   const schema = {
     "@context": "https://schema.org",
@@ -83,6 +87,13 @@ const BlogDetail = () => {
           <div className="mt-8 bg-card border border-border/50 rounded-lg p-8 shadow-sm">
             <p className="text-lg leading-relaxed text-foreground m-0">{post.content}</p>
           </div>
+
+          {/* Share Buttons */}
+          <ShareButtons
+            url={canonicalUrl}
+            title={post.title}
+            excerpt={post.excerpt}
+          />
 
           <div className="mt-12 p-6 bg-primary/5 rounded-lg border border-primary/20">
             <h2 className="text-xl font-bold mb-2">Need a valuation for your next deal?</h2>

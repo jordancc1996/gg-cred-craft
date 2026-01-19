@@ -1,40 +1,17 @@
 import { useParams, Link, Navigate } from "react-router-dom";
-import { ArrowLeft, Clock, Calendar, User, Facebook, Twitter, Linkedin, Mail, MessageCircle, Link2, Check } from "lucide-react";
+import { ArrowLeft, Clock, Calendar, User } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import SEO from "@/components/SEO";
-import { useState, useMemo } from "react";
+import { useMemo } from "react";
 import { slugify } from "@/lib/slugify";
 import helocHeroImage from "@/assets/heloc-hero-home.jpg";
 import taxAppealsHero from "@/assets/tax-appeals-hero-bg.jpg";
 import articlePlaceholder from "@/assets/article-placeholder.jpg";
+import ShareButtons from "@/components/ShareButtons";
 
 const BlogPost = () => {
   const { slug } = useParams();
-  const [copiedLink, setCopiedLink] = useState(false);
-
-  const handleCopyLink = () => {
-    const url = window.location.href;
-    navigator.clipboard.writeText(url);
-    setCopiedLink(true);
-    setTimeout(() => setCopiedLink(false), 2000);
-  };
-
-  const handleShare = (platform: string) => {
-    const url = encodeURIComponent(window.location.href);
-    const post = currentPost;
-    const title = encodeURIComponent(post?.title || "");
-    
-    const shareUrls = {
-      facebook: `https://www.facebook.com/sharer/sharer.php?u=${url}`,
-      twitter: `https://twitter.com/intent/tweet?url=${url}&text=${title}`,
-      linkedin: `https://www.linkedin.com/sharing/share-offsite/?url=${url}`,
-      email: `mailto:?subject=${title}&body=Check out this article: ${url}`,
-      whatsapp: `https://wa.me/?text=${title} ${url}`
-    };
-    
-    window.open(shareUrls[platform as keyof typeof shareUrls], '_blank', 'width=600,height=400');
-  };
   
   // Blog Post Schema:
   // - image: Supports Unsplash URLs, uploaded images (imported from @/assets/), or articlePlaceholder
@@ -1430,70 +1407,11 @@ const BlogPost = () => {
               />
               
               {/* Social Sharing Section */}
-              <section className="mt-16 pt-8 border-t border-border">
-                <h3 className="text-xl font-semibold mb-6 text-foreground">Share this article:</h3>
-                <div className="flex flex-wrap items-center gap-3">
-                  <Button
-                    onClick={() => handleShare('facebook')}
-                    variant="outline"
-                    size="icon"
-                    className="hover:bg-[#1877f2] hover:text-white hover:border-[#1877f2] transition-all duration-200 hover:scale-105"
-                    aria-label="Share on Facebook"
-                  >
-                    <Facebook className="h-5 w-5" />
-                  </Button>
-                  
-                  <Button
-                    onClick={() => handleShare('twitter')}
-                    variant="outline"
-                    size="icon"
-                    className="hover:bg-[#1da1f2] hover:text-white hover:border-[#1da1f2] transition-all duration-200 hover:scale-105"
-                    aria-label="Share on Twitter"
-                  >
-                    <Twitter className="h-5 w-5" />
-                  </Button>
-                  
-                  <Button
-                    onClick={() => handleShare('linkedin')}
-                    variant="outline"
-                    size="icon"
-                    className="hover:bg-[#0a66c2] hover:text-white hover:border-[#0a66c2] transition-all duration-200 hover:scale-105"
-                    aria-label="Share on LinkedIn"
-                  >
-                    <Linkedin className="h-5 w-5" />
-                  </Button>
-                  
-                  <Button
-                    onClick={() => handleShare('email')}
-                    variant="outline"
-                    size="icon"
-                    className="hover:bg-primary hover:text-primary-foreground transition-all duration-200 hover:scale-105"
-                    aria-label="Share via Email"
-                  >
-                    <Mail className="h-5 w-5" />
-                  </Button>
-                  
-                  <Button
-                    onClick={() => handleShare('whatsapp')}
-                    variant="outline"
-                    size="icon"
-                    className="hover:bg-[#25d366] hover:text-white hover:border-[#25d366] transition-all duration-200 hover:scale-105"
-                    aria-label="Share on WhatsApp"
-                  >
-                    <MessageCircle className="h-5 w-5" />
-                  </Button>
-                  
-                  <Button
-                    onClick={handleCopyLink}
-                    variant="outline"
-                    size="icon"
-                    className="hover:bg-secondary hover:text-secondary-foreground transition-all duration-200 hover:scale-105"
-                    aria-label="Copy link"
-                  >
-                    {copiedLink ? <Check className="h-5 w-5" /> : <Link2 className="h-5 w-5" />}
-                  </Button>
-                </div>
-              </section>
+              <ShareButtons
+                url={`https://www.ggappraisals.com/articles/${post.slug}`}
+                title={post.title}
+                excerpt={post.category}
+              />
               
               {/* Related Articles Section */}
               <section className="mt-12 pt-8 border-t border-border">
