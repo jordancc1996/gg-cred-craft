@@ -118,12 +118,13 @@ const AppContent = () => {
   const location = useLocation();
 
   const isContactPage = location.pathname === "/contact";
+  const isHomePage = location.pathname === "/";
   const crumbs = buildBreadcrumbs(location.pathname);
 
   return (
     <div className="min-h-screen flex flex-col">
       <Header />
-      <main className="flex-1 pt-16">
+      <main className={`flex-1 ${isHomePage ? "" : "pt-16"}`}>
         {crumbs.length > 0 && <Breadcrumb items={crumbs} />}
         <Routes>
           <Route path="/" element={<Home />} />

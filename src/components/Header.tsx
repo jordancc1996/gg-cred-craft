@@ -1,4 +1,4 @@
-import { useState, useEffect, useRef } from "react";
+import { useState, useEffect } from "react";
 import { NavLink, useLocation } from "react-router-dom";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -54,7 +54,7 @@ const Header = () => {
     <header 
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         showTransparent 
-          ? "bg-transparent" 
+          ? "bg-transparent backdrop-blur-sm"
           : "bg-background/95 backdrop-blur-sm border-b border-border"
       }`}
     >
@@ -63,7 +63,7 @@ const Header = () => {
           {/* Logo */}
           <NavLink to="/" className="flex items-center space-x-2">
             <span className={`heading-md font-bold whitespace-nowrap transition-colors duration-300 ${
-              showTransparent ? "text-white drop-shadow-md" : "text-primary"
+              showTransparent ? "text-background drop-shadow-md" : "text-primary"
             }`}>GG Appraisals</span>
           </NavLink>
 
@@ -76,7 +76,7 @@ const Header = () => {
                 className={({ isActive }) =>
                   `text-sm font-medium transition-colors duration-300 hover:opacity-80 ${
                     showTransparent 
-                      ? `text-white/90 hover:text-white drop-shadow-sm ${isActive ? "text-white" : ""}` 
+                      ? `text-background/90 hover:text-background drop-shadow-sm ${isActive ? "text-background" : ""}` 
                       : `text-foreground ${isActive ? "text-primary" : ""}`
                   }`
                 }
@@ -87,7 +87,7 @@ const Header = () => {
             <div className="ml-auto">
               <NavLink to="/request">
                 <Button className={`transition-all duration-300 ${
-                  showTransparent ? "bg-white text-primary hover:bg-white/90 shadow-lg" : "btn-luxury"
+                  showTransparent ? "bg-background text-primary hover:bg-background/90 shadow-lg" : "btn-luxury"
                 }`}>Request Appraisal</Button>
               </NavLink>
             </div>
@@ -96,7 +96,7 @@ const Header = () => {
           {/* Mobile Menu Button */}
           <button
             className={`md:hidden p-2 ml-auto transition-colors duration-300 ${
-              showTransparent ? "text-white drop-shadow-md" : "text-foreground"
+              showTransparent ? "text-background drop-shadow-md" : "text-foreground"
             }`}
             onClick={() => setIsMenuOpen(!isMenuOpen)}
             aria-label="Toggle menu"
@@ -108,7 +108,7 @@ const Header = () => {
         {/* Mobile Navigation */}
         {isMenuOpen && (
           <div className={`md:hidden py-4 border-t transition-colors duration-300 ${
-            showTransparent ? "border-white/20 bg-black/70 backdrop-blur-md" : "border-border bg-background"
+            showTransparent ? "border-background/20 bg-foreground/70 backdrop-blur-md" : "border-border bg-background"
           }`}>
             <nav className="flex flex-col space-y-4">
               {navItems.map((item) => (
@@ -116,7 +116,7 @@ const Header = () => {
                   key={item.name}
                   to={item.path}
                   className={`text-left px-4 py-2 transition-colors ${
-                    showTransparent ? "text-white hover:text-white/80" : "text-foreground hover:text-primary"
+                    showTransparent ? "text-background hover:text-background/80" : "text-foreground hover:text-primary"
                   }`}
                   onClick={() => setIsMenuOpen(false)}
                 >
@@ -125,7 +125,7 @@ const Header = () => {
               ))}
               <NavLink to="/request" onClick={() => setIsMenuOpen(false)} className="px-4">
                 <Button className={`w-full ${
-                  showTransparent ? "bg-white text-primary hover:bg-white/90" : "btn-luxury"
+                  showTransparent ? "bg-background text-primary hover:bg-background/90" : "btn-luxury"
                 }`}>Request Appraisal</Button>
               </NavLink>
             </nav>
