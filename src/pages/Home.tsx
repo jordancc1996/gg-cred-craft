@@ -142,12 +142,16 @@ const Home = () => {
                 </Button>
               </NavLink>
             </div>
-            <div className="flex flex-row gap-6 mt-4">
-              <NavLink to="/faq" className="text-white/80 hover:text-white underline underline-offset-4 transition-colors">
-                FAQ
+            <div className="flex flex-row gap-4 mt-2">
+              <NavLink to="/faq">
+                <Button className="btn-luxury text-lg px-10 py-6">
+                  FAQ
+                </Button>
               </NavLink>
-              <NavLink to="/contact" className="text-white/80 hover:text-white underline underline-offset-4 transition-colors">
-                Contact
+              <NavLink to="/contact">
+                <Button className="btn-luxury text-lg px-10 py-6">
+                  Contact
+                </Button>
               </NavLink>
             </div>
           </div>
