@@ -1,30 +1,38 @@
-import { useState, useEffect } from "react";
-import { NavLink } from "react-router-dom";
+import { useState, useEffect, useRef } from "react";
+import { NavLink, useLocation } from "react-router-dom";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
+  const location = useLocation();
+
+  // Pages with dark hero sections that need transparent navbar
+  const pagesWithDarkHero = ["/", "/about", "/appraisals", "/articles", "/market-insights", "/blogs", "/contact", "/request", "/tax-appeals"];
+  const hasDarkHero = pagesWithDarkHero.includes(location.pathname);
 
   useEffect(() => {
+    // If page doesn't have dark hero, always show solid header
+    if (!hasDarkHero) {
+      setIsScrolled(true);
+      return;
+    }
+
+    // Reset to transparent on route change for pages with dark hero
+    setIsScrolled(false);
+
     const handleScroll = () => {
-      // Trigger solid background after scrolling 100px (approximately past hero section start)
       setIsScrolled(window.scrollY > 100);
     };
 
-    // Small delay to ensure proper hydration
-    const timeoutId = setTimeout(() => {
-      handleScroll();
-    }, 50);
-
-    window.addEventListener("scroll", handleScroll);
+    window.addEventListener("scroll", handleScroll, { passive: true });
 
     return () => {
       window.removeEventListener("scroll", handleScroll);
-      clearTimeout(timeoutId);
     };
-  }, []);
+  }, [location.pathname, hasDarkHero]);
+
   const navItems = [
     { name: "About", path: "/about" },
     { name: "Appraisals", path: "/appraisals" },
@@ -39,12 +47,15 @@ const Header = () => {
     { name: "Contact", path: "/contact" },
   ];
 
+  // Determine if header should show transparent styling
+  const showTransparent = hasDarkHero && !isScrolled;
+
   return (
     <header 
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled 
-          ? "bg-background/95 backdrop-blur-sm border-b border-border" 
-          : "bg-transparent backdrop-blur-sm"
+        showTransparent 
+          ? "bg-transparent" 
+          : "bg-background/95 backdrop-blur-sm border-b border-border"
       }`}
     >
       <div className="container-luxury">
@@ -52,7 +63,7 @@ const Header = () => {
           {/* Logo */}
           <NavLink to="/" className="flex items-center space-x-2">
             <span className={`heading-md font-bold whitespace-nowrap transition-colors duration-300 ${
-              isScrolled ? "text-primary" : "text-white"
+              showTransparent ? "text-white drop-shadow-md" : "text-primary"
             }`}>GG Appraisals</span>
           </NavLink>
 
@@ -64,9 +75,9 @@ const Header = () => {
                 to={item.path}
                 className={({ isActive }) =>
                   `text-sm font-medium transition-colors duration-300 hover:opacity-80 ${
-                    isScrolled 
-                      ? `text-foreground ${isActive ? "text-primary" : ""}` 
-                      : `text-white/90 hover:text-white ${isActive ? "text-white" : ""}`
+                    showTransparent 
+                      ? `text-white/90 hover:text-white drop-shadow-sm ${isActive ? "text-white" : ""}` 
+                      : `text-foreground ${isActive ? "text-primary" : ""}`
                   }`
                 }
               >
@@ -76,7 +87,7 @@ const Header = () => {
             <div className="ml-auto">
               <NavLink to="/request">
                 <Button className={`transition-all duration-300 ${
-                  isScrolled ? "btn-luxury" : "bg-white text-primary hover:bg-white/90"
+                  showTransparent ? "bg-white text-primary hover:bg-white/90 shadow-lg" : "btn-luxury"
                 }`}>Request Appraisal</Button>
               </NavLink>
             </div>
@@ -85,7 +96,7 @@ const Header = () => {
           {/* Mobile Menu Button */}
           <button
             className={`md:hidden p-2 ml-auto transition-colors duration-300 ${
-              isScrolled ? "text-foreground" : "text-white"
+              showTransparent ? "text-white drop-shadow-md" : "text-foreground"
             }`}
             onClick={() => setIsMenuOpen(!isMenuOpen)}
             aria-label="Toggle menu"
@@ -97,7 +108,7 @@ const Header = () => {
         {/* Mobile Navigation */}
         {isMenuOpen && (
           <div className={`md:hidden py-4 border-t transition-colors duration-300 ${
-            isScrolled ? "border-border bg-background" : "border-white/20 bg-black/50 backdrop-blur-md"
+            showTransparent ? "border-white/20 bg-black/70 backdrop-blur-md" : "border-border bg-background"
           }`}>
             <nav className="flex flex-col space-y-4">
               {navItems.map((item) => (
@@ -105,7 +116,7 @@ const Header = () => {
                   key={item.name}
                   to={item.path}
                   className={`text-left px-4 py-2 transition-colors ${
-                    isScrolled ? "text-foreground hover:text-primary" : "text-white hover:text-white/80"
+                    showTransparent ? "text-white hover:text-white/80" : "text-foreground hover:text-primary"
                   }`}
                   onClick={() => setIsMenuOpen(false)}
                 >
@@ -114,7 +125,7 @@ const Header = () => {
               ))}
               <NavLink to="/request" onClick={() => setIsMenuOpen(false)} className="px-4">
                 <Button className={`w-full ${
-                  isScrolled ? "btn-luxury" : "bg-white text-primary hover:bg-white/90"
+                  showTransparent ? "bg-white text-primary hover:bg-white/90" : "btn-luxury"
                 }`}>Request Appraisal</Button>
               </NavLink>
             </nav>
