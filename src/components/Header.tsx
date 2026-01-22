@@ -43,8 +43,6 @@ const Header = () => {
     { name: "Education", path: "/education" },
     { name: "Tools", path: "/tools" },
     { name: "Tax Appeals", path: "/tax-appeals" },
-    { name: "FAQ", path: "/faq" },
-    { name: "Contact", path: "/contact" },
   ];
 
   // Determine if header should show transparent styling

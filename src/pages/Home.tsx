@@ -129,17 +129,27 @@ const Home = () => {
             real estate professionals, and investors. Licensed appraisers 
             delivering accurate results when you need them.
           </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center fade-up fade-up-delay-2">
-            <NavLink to="/request">
-              <Button className="btn-luxury text-2xl px-16 py-8">
-                Request Appraisal
-              </Button>
-            </NavLink>
-            <NavLink to="/contact#renovation-financing">
-              <Button className="btn-luxury text-2xl px-16 py-8">
-                Ask About Financing
-              </Button>
-            </NavLink>
+          <div className="flex flex-col gap-4 justify-center items-center fade-up fade-up-delay-2">
+            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+              <NavLink to="/request">
+                <Button className="btn-luxury text-2xl px-16 py-8">
+                  Request Appraisal
+                </Button>
+              </NavLink>
+              <NavLink to="/contact#renovation-financing">
+                <Button className="btn-luxury text-2xl px-16 py-8">
+                  Ask About Financing
+                </Button>
+              </NavLink>
+            </div>
+            <div className="flex flex-row gap-6 mt-4">
+              <NavLink to="/faq" className="text-white/80 hover:text-white underline underline-offset-4 transition-colors">
+                FAQ
+              </NavLink>
+              <NavLink to="/contact" className="text-white/80 hover:text-white underline underline-offset-4 transition-colors">
+                Contact
+              </NavLink>
+            </div>
           </div>
         </div>
       </section>
