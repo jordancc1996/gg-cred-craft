@@ -1,5 +1,5 @@
 import SEO from "@/components/SEO";
-import Breadcrumb from "@/components/Breadcrumb";
+
 import InternalLink from "@/components/InternalLink";
 
 const RiskManagement101 = () => {
@@ -12,13 +12,6 @@ const RiskManagement101 = () => {
         ogImage="/og/og-risk-management.jpg"
       />
       <article>
-        <Breadcrumb
-          items={[
-            { label: "Home", href: "/" },
-            { label: "Education", href: "/education" },
-            { label: "Risk Management 101", href: "/education/risk-management-101" }
-          ]}
-        />
         <section className="section-padding">
           <div className="container-luxury max-w-4xl">
             <h1 className="heading-hero mb-8">Risk Management 101</h1>

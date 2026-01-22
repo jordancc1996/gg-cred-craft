@@ -3,7 +3,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Button } from "@/components/ui/button";
 import { Calendar, ArrowRight } from "lucide-react";
 import SEO from "@/components/SEO";
-import Breadcrumb from "@/components/Breadcrumb";
+
 import RelatedContent from "@/components/RelatedContent";
 import ExternalResources from "@/components/ExternalResources";
 import articlePlaceholder from "@/assets/article-placeholder.jpg";
@@ -125,12 +125,8 @@ const Articles = () => {
         schema={schema}
       />
 
-      <Breadcrumb
-        items={[
-          { label: "Home", href: "/" },
-          { label: "Articles", href: "/articles" }
-        ]}
-      />
+
+      {/* Hero Section */}
 
       {/* Hero Section */}
       <section className="relative py-20 bg-gradient-to-br from-background via-background to-primary/5">

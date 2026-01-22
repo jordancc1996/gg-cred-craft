@@ -1,5 +1,5 @@
 import SEO from "@/components/SEO";
-import Breadcrumb from "@/components/Breadcrumb";
+
 import InternalLink from "@/components/InternalLink";
 
 const SiteVisit = () => {
@@ -12,13 +12,6 @@ const SiteVisit = () => {
         ogImage="/og/og-site-visit.jpg"
       />
       <article>
-        <Breadcrumb
-          items={[
-            { label: "Home", href: "/" },
-            { label: "Education", href: "/education" },
-            { label: "Site Visit", href: "/education/site-visit" }
-          ]}
-        />
         <section className="section-padding">
           <div className="container-luxury max-w-4xl">
             <h1 className="heading-hero mb-8">What to Look For in a Site Visit</h1>

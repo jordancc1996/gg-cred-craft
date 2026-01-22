@@ -13,7 +13,7 @@ import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "
 import { useToast } from "@/hooks/use-toast";
 import contactHeroBg from "@/assets/contact-hero-bg.jpg";
 import SEO from "@/components/SEO";
-import Breadcrumb from "@/components/Breadcrumb";
+
 import RelatedContent from "@/components/RelatedContent";
 
 const renovationFormSchema = z.object({
@@ -187,10 +187,8 @@ const Contact = () => {
         schema={schema}
       />
       
-      <Breadcrumb items={[
-        { label: "Home", href: "/" },
-        { label: "Contact Us" }
-      ]} />
+
+      {/* Header Section */}
       {/* Header Section */}
       <section 
         className="section-padding relative bg-cover bg-center bg-no-repeat"

@@ -1,5 +1,5 @@
 import SEO from "@/components/SEO";
-import Breadcrumb from "@/components/Breadcrumb";
+
 import RelatedContent from "@/components/RelatedContent";
 import { Link, NavLink } from "react-router-dom";
 import { faqData } from "@/data/faqData";
@@ -50,12 +50,8 @@ const FAQ = () => {
       />
       
       <article>
-        <Breadcrumb
-          items={[
-            { label: "Home", href: "/" },
-            { label: "FAQ", href: "/faq" }
-          ]}
-        />
+
+        
         
         <section className="section-padding bg-gradient-to-b from-background to-muted/20">
           <div className="container-luxury max-w-4xl">

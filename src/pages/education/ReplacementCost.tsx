@@ -1,5 +1,5 @@
 import SEO from "@/components/SEO";
-import Breadcrumb from "@/components/Breadcrumb";
+
 import InternalLink from "@/components/InternalLink";
 
 const ReplacementCost = () => {
@@ -12,13 +12,6 @@ const ReplacementCost = () => {
         ogImage="/og/og-replacement-cost.jpg"
       />
       <article>
-        <Breadcrumb
-          items={[
-            { label: "Home", href: "/" },
-            { label: "Education", href: "/education" },
-            { label: "Replacement Cost", href: "/education/replacement-cost" }
-          ]}
-        />
         <section className="section-padding">
           <div className="container-luxury max-w-4xl">
             <h1 className="heading-hero mb-8">Replacement Cost Analysis</h1>

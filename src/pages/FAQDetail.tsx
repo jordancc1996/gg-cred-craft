@@ -1,6 +1,6 @@
 import { useParams, Link, Navigate } from "react-router-dom";
 import SEO from "@/components/SEO";
-import Breadcrumb from "@/components/Breadcrumb";
+
 import { faqData } from "@/data/faqData";
 import { ArrowLeft } from "lucide-react";
 import RelatedContent from "@/components/RelatedContent";
@@ -41,14 +41,7 @@ const FAQDetail = () => {
       />
       
       <article>
-        <Breadcrumb
-          items={[
-            { label: "Home", href: "/" },
-            { label: "FAQ", href: "/faq" },
-            { label: faq.question, href: `/faq/${faq.slug}` }
-          ]}
-        />
-        
+
         <section className="section-padding">
           <div className="container-luxury max-w-4xl">
             <Link 

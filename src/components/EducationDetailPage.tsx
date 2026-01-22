@@ -1,5 +1,5 @@
 import SEO from "@/components/SEO";
-import Breadcrumb from "@/components/Breadcrumb";
+
 import { ReactNode } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { ArrowLeft } from "lucide-react";
@@ -27,13 +27,6 @@ const EducationDetailPage = ({ title, description, content, canonical, ogImage }
         ogImage={ogImage}
       />
       <article>
-        <Breadcrumb
-          items={[
-            { label: "Home", href: "/" },
-            { label: "Education", href: "/education" },
-            { label: title }
-          ]}
-        />
         <section className="section-padding">
           <div className="container-luxury max-w-4xl">
             <Link 

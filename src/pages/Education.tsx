@@ -1,5 +1,5 @@
 import SEO from "@/components/SEO";
-import Breadcrumb from "@/components/Breadcrumb";
+
 import RelatedContent from "@/components/RelatedContent";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { BookOpen, TrendingUp, Shield, MapPin, Search } from "lucide-react";
@@ -61,12 +61,8 @@ const Education = () => {
       />
 
       <article>
-        <Breadcrumb
-          items={[
-            { label: "Home", href: "/" },
-            { label: "Education", href: "/education" }
-          ]}
-        />
+
+        {/* Hero Section */}
 
         {/* Hero Section */}
         <section 

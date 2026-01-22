@@ -3,7 +3,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import marketInsightsHeroBg from "@/assets/market-insights-hero-bg.jpg";
 import SEO from "@/components/SEO";
-import Breadcrumb from "@/components/Breadcrumb";
+
 import RelatedContent from "@/components/RelatedContent";
 import ExternalResources from "@/components/ExternalResources";
 import InternalLink from "@/components/InternalLink";
@@ -128,10 +128,8 @@ const MarketInsights = () => {
         schema={schema}
       />
       
-      <Breadcrumb items={[
-        { label: "Home", href: "/" },
-        { label: "Market Insights" }
-      ]} />
+
+      {/* Hero Section */}
 
       {/* Hero Section */}
       <section 
