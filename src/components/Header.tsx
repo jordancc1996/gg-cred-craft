@@ -7,8 +7,8 @@ const Header = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const location = useLocation();
 
-  // Pages with dark hero sections that need transparent navbar
-  const pagesWithDarkHero = ["/", "/about", "/appraisals", "/articles", "/market-insights", "/blogs", "/contact", "/request", "/tax-appeals"];
+  // Only homepage has full-bleed dark hero that starts at top (no breadcrumbs)
+  const pagesWithDarkHero = ["/"];
   const hasDarkHero = pagesWithDarkHero.includes(location.pathname);
 
   useEffect(() => {
