@@ -1,7 +1,6 @@
 import { useState, useEffect } from "react";
 import { NavLink, useLocation } from "react-router-dom";
 import { Menu, X } from "lucide-react";
-import { Button } from "@/components/ui/button";
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -43,6 +42,7 @@ const Header = () => {
     { name: "Education", path: "/education" },
     { name: "Tools", path: "/tools" },
     { name: "Tax Appeals", path: "/tax-appeals" },
+    { name: "Request Appraisal", path: "/request" },
   ];
 
   // Determine if header should show transparent styling
@@ -57,24 +57,24 @@ const Header = () => {
       }`}
     >
       <div className="container-luxury">
-        <div className="flex items-center h-16">
+        <div className="flex items-center justify-between h-16">
           {/* Logo */}
-          <NavLink to="/" className="flex items-center space-x-2">
-            <span className={`heading-md font-bold whitespace-nowrap transition-colors duration-300 ${
-              showTransparent ? "text-background drop-shadow-md" : "text-primary"
+          <NavLink to="/" className="flex items-center space-x-2 flex-shrink-0">
+            <span className={`text-xl font-bold whitespace-nowrap transition-colors duration-300 ${
+              showTransparent ? "text-white drop-shadow-md" : "text-primary"
             }`}>GG Appraisals</span>
           </NavLink>
 
           {/* Desktop Navigation */}
-          <nav className="hidden md:flex items-center gap-8 ml-8 flex-1">
+          <nav className="hidden lg:flex items-center gap-6">
             {navItems.map((item) => (
               <NavLink
                 key={item.name}
                 to={item.path}
                 className={({ isActive }) =>
-                  `text-sm font-medium transition-colors duration-300 hover:opacity-80 ${
+                  `text-sm font-medium whitespace-nowrap transition-colors duration-300 hover:opacity-80 ${
                     showTransparent 
-                      ? `text-background/90 hover:text-background drop-shadow-sm ${isActive ? "text-background" : ""}` 
+                      ? `text-white/90 hover:text-white drop-shadow-sm ${isActive ? "text-white" : ""}` 
                       : `text-foreground ${isActive ? "text-primary" : ""}`
                   }`
                 }
@@ -82,19 +82,12 @@ const Header = () => {
                 {item.name}
               </NavLink>
             ))}
-            <div className="ml-auto">
-              <NavLink to="/request">
-                <Button className={`transition-all duration-300 ${
-                  showTransparent ? "bg-background text-primary hover:bg-background/90 shadow-lg" : "btn-luxury"
-                }`}>Request Appraisal</Button>
-              </NavLink>
-            </div>
           </nav>
 
           {/* Mobile Menu Button */}
           <button
-            className={`md:hidden p-2 ml-auto transition-colors duration-300 ${
-              showTransparent ? "text-background drop-shadow-md" : "text-foreground"
+            className={`lg:hidden p-2 transition-colors duration-300 ${
+              showTransparent ? "text-white drop-shadow-md" : "text-foreground"
             }`}
             onClick={() => setIsMenuOpen(!isMenuOpen)}
             aria-label="Toggle menu"
@@ -105,27 +98,22 @@ const Header = () => {
 
         {/* Mobile Navigation */}
         {isMenuOpen && (
-          <div className={`md:hidden py-4 border-t transition-colors duration-300 ${
-            showTransparent ? "border-background/20 bg-foreground/70 backdrop-blur-md" : "border-border bg-background"
+          <div className={`lg:hidden py-4 border-t transition-colors duration-300 ${
+            showTransparent ? "border-white/20 bg-black/70 backdrop-blur-md" : "border-border bg-background"
           }`}>
-            <nav className="flex flex-col space-y-4">
+            <nav className="flex flex-col space-y-3">
               {navItems.map((item) => (
                 <NavLink
                   key={item.name}
                   to={item.path}
-                  className={`text-left px-4 py-2 transition-colors ${
-                    showTransparent ? "text-background hover:text-background/80" : "text-foreground hover:text-primary"
+                  className={`text-left px-4 py-2 text-base transition-colors ${
+                    showTransparent ? "text-white hover:text-white/80" : "text-foreground hover:text-primary"
                   }`}
                   onClick={() => setIsMenuOpen(false)}
                 >
                   {item.name}
                 </NavLink>
               ))}
-              <NavLink to="/request" onClick={() => setIsMenuOpen(false)} className="px-4">
-                <Button className={`w-full ${
-                  showTransparent ? "bg-background text-primary hover:bg-background/90" : "btn-luxury"
-                }`}>Request Appraisal</Button>
-              </NavLink>
             </nav>
           </div>
         )}
