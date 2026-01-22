@@ -12,7 +12,7 @@ import About from "./pages/About";
 import Appraisals from "./pages/Appraisals";
 import Articles from "./pages/Articles";
 import MarketInsights from "./pages/MarketInsights";
-import TrendsAnalysis from "./pages/TrendsAnalysis";
+
 import Blogs from "./pages/Blogs";
 import Education from "./pages/Education";
 import TaxAppeals from "./pages/TaxAppeals";
@@ -40,7 +40,7 @@ import RiskManagementExample from "./pages/education/RiskManagementExample";
 import ChooseMarketPart1 from "./pages/education/ChooseMarketPart1";
 import ChooseMarketPart2 from "./pages/education/ChooseMarketPart2";
 import SiteVisit from "./pages/education/SiteVisit";
-import { Routes, Route, useLocation } from "react-router-dom";
+import { Routes, Route, Navigate } from "react-router-dom";
 
 type Crumb = { label: string; href?: string };
 
@@ -127,7 +127,7 @@ const AppContent = ({ pathname }: AppContentProps) => {
           <Route path="/appraisals" element={<Appraisals />} />
           <Route path="/articles" element={<Articles />} />
           <Route path="/market-insights" element={<MarketInsights />} />
-          <Route path="/trends-analysis" element={<TrendsAnalysis />} />
+          <Route path="/trends-analysis" element={<Navigate to="/market-insights" replace />} />
           <Route path="/blogs" element={<Blogs />} />
           <Route path="/education" element={<Education />} />
           <Route path="/education/real-estate-terminology" element={<RealEstateTerminology />} />

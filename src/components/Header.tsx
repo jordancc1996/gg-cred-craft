@@ -37,7 +37,6 @@ const Header = () => {
     { name: "Appraisals", path: "/appraisals" },
     { name: "Articles", path: "/articles" },
     { name: "Market Insights", path: "/market-insights" },
-    { name: "Trends & Analysis", path: "/trends-analysis" },
     { name: "Investment Blog", path: "/blogs" },
     { name: "Education", path: "/education" },
     { name: "Tools", path: "/tools" },
