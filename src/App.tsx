@@ -3,7 +3,7 @@ import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
+import { BrowserRouter, Routes, Route, useLocation, Navigate } from "react-router-dom";
 import { HelmetProvider } from "react-helmet-async";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
@@ -15,7 +15,7 @@ import About from "./pages/About";
 import Appraisals from "./pages/Appraisals";
 import Articles from "./pages/Articles";
 import MarketInsights from "./pages/MarketInsights";
-import TrendsAnalysis from "./pages/TrendsAnalysis";
+
 import Blogs from "./pages/Blogs";
 import Education from "./pages/Education";
 import TaxAppeals from "./pages/TaxAppeals";
@@ -132,7 +132,7 @@ const AppContent = () => {
           <Route path="/appraisals" element={<Appraisals />} />
           <Route path="/articles" element={<Articles />} />
           <Route path="/market-insights" element={<MarketInsights />} />
-          <Route path="/trends-analysis" element={<TrendsAnalysis />} />
+          <Route path="/trends-analysis" element={<Navigate to="/market-insights" replace />} />
           <Route path="/blogs" element={<Blogs />} />
           <Route path="/education" element={<Education />} />
           <Route
