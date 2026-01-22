@@ -66,15 +66,15 @@ const Header = () => {
           </NavLink>
 
           {/* Desktop Navigation */}
-          <nav className="hidden lg:flex items-center gap-6">
+          <nav className="hidden lg:flex items-center gap-8">
             {navItems.map((item) => (
               <NavLink
                 key={item.name}
                 to={item.path}
                 className={({ isActive }) =>
-                  `text-sm font-medium whitespace-nowrap transition-colors duration-300 hover:opacity-80 ${
+                  `text-base font-semibold whitespace-nowrap transition-colors duration-300 hover:opacity-80 ${
                     showTransparent 
-                      ? `text-white/90 hover:text-white drop-shadow-sm ${isActive ? "text-white" : ""}` 
+                      ? `text-white hover:text-white drop-shadow-md ${isActive ? "text-white" : ""}` 
                       : `text-foreground ${isActive ? "text-primary" : ""}`
                   }`
                 }
