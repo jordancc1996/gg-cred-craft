@@ -144,12 +144,12 @@ const Home = () => {
             </div>
             <div className="flex flex-row gap-4 mt-2">
               <NavLink to="/faq">
-                <Button className="btn-luxury text-lg px-10 py-6">
+                <Button className="btn-luxury text-2xl px-16 py-8">
                   FAQ
                 </Button>
               </NavLink>
               <NavLink to="/contact">
-                <Button className="btn-luxury text-lg px-10 py-6">
+                <Button className="btn-luxury text-2xl px-16 py-8">
                   Contact
                 </Button>
               </NavLink>
