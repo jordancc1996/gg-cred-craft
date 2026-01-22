@@ -113,12 +113,13 @@ interface AppContentProps {
 
 const AppContent = ({ pathname }: AppContentProps) => {
   const isContactPage = pathname === "/contact";
+  const isHomePage = pathname === "/";
   const crumbs = buildBreadcrumbs(pathname);
 
   return (
     <div className="min-h-screen flex flex-col">
       <Header />
-      <main className="flex-1 pt-16">
+      <main className={`flex-1 ${isHomePage ? "" : "pt-16"}`}>
         {crumbs.length > 0 && <Breadcrumb items={crumbs} />}
         <Routes>
           <Route path="/" element={<Home />} />
