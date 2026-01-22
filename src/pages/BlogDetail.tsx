@@ -1,7 +1,7 @@
 import { useMemo } from "react";
 import { Link, Navigate, useParams, useLocation } from "react-router-dom";
 import SEO from "@/components/SEO";
-import Breadcrumb from "@/components/Breadcrumb";
+
 import RelatedContent from "@/components/RelatedContent";
 import ExternalResources from "@/components/ExternalResources";
 import ShareButtons from "@/components/ShareButtons";
@@ -47,13 +47,6 @@ const BlogDetail = () => {
         schema={schema}
       />
 
-      <Breadcrumb
-        items={[
-          { label: "Home", href: "/" },
-          { label: "Blogs", href: "/blogs" },
-          { label: post.title },
-        ]}
-      />
 
       <section className="section-padding">
         <div className="container-luxury max-w-4xl">

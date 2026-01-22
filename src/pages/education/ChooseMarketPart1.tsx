@@ -1,5 +1,5 @@
 import SEO from "@/components/SEO";
-import Breadcrumb from "@/components/Breadcrumb";
+
 import InternalLink from "@/components/InternalLink";
 
 const ChooseMarketPart1 = () => {
@@ -41,13 +41,6 @@ const ChooseMarketPart1 = () => {
         schema={schema}
       />
       <article>
-        <Breadcrumb
-          items={[
-            { label: "Home", href: "/" },
-            { label: "Education", href: "/education" },
-            { label: "Market and Submarket Selection Part 1", href: "/education/choose-market-part-1" }
-          ]}
-        />
         <section className="section-padding">
           <div className="container-luxury max-w-4xl">
             <h1 className="text-5xl md:text-6xl font-bold mb-12 text-primary">Market and Submarket Selection</h1>

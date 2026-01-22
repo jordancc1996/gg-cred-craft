@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 import marketInsightsHeroBg from "@/assets/market-insights-hero-bg.jpg";
 import SEO from "@/components/SEO";
-import Breadcrumb from "@/components/Breadcrumb";
+
 import RelatedContent from "@/components/RelatedContent";
 import InternalLink from "@/components/InternalLink";
 import ExternalResources from "@/components/ExternalResources";
@@ -55,10 +55,8 @@ const Blogs = () => {
         schema={schema}
       />
       
-      <Breadcrumb items={[
-        { label: "Home", href: "/" },
-        { label: "Blogs" }
-      ]} />
+
+      {/* Hero Section */}
 
       {/* Hero Section */}
       <section 

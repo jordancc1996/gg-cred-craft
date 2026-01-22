@@ -1,5 +1,5 @@
 import SEO from "@/components/SEO";
-import Breadcrumb from "@/components/Breadcrumb";
+
 import InternalLink from "@/components/InternalLink";
 
 const PropertyTaxes = () => {
@@ -12,13 +12,6 @@ const PropertyTaxes = () => {
         ogImage="/og/og-property-taxes.jpg"
       />
       <article>
-        <Breadcrumb
-          items={[
-            { label: "Home", href: "/" },
-            { label: "Education", href: "/education" },
-            { label: "Property Taxes", href: "/education/property-taxes" }
-          ]}
-        />
         <section className="section-padding">
           <div className="container-luxury max-w-4xl">
             <h1 className="heading-hero mb-8">Understanding Property Taxes</h1>

@@ -2,7 +2,7 @@ import { TrendingUp } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import marketInsightsHeroBg from "@/assets/market-insights-hero-bg.jpg";
 import SEO from "@/components/SEO";
-import Breadcrumb from "@/components/Breadcrumb";
+
 import RelatedContent from "@/components/RelatedContent";
 
 const TrendsAnalysis = () => {
@@ -47,10 +47,8 @@ const TrendsAnalysis = () => {
         schema={schema}
       />
       
-      <Breadcrumb items={[
-        { label: "Home", href: "/" },
-        { label: "Trends & Analysis" }
-      ]} />
+
+      {/* Hero Section */}
 
       {/* Hero Section */}
       <section 

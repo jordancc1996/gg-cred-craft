@@ -12,7 +12,7 @@ import { useToast } from "@/hooks/use-toast";
 import { Clock, Shield, CheckCircle } from "lucide-react";
 import requestHeroBg from "@/assets/request-hero-bg.jpg";
 import SEO from "@/components/SEO";
-import Breadcrumb from "@/components/Breadcrumb";
+
 import RelatedContent from "@/components/RelatedContent";
 
 const formSchema = z.object({
@@ -149,10 +149,8 @@ const Request = () => {
         ogImage="/og/og-request.jpg"
       />
       
-      <Breadcrumb items={[
-        { label: "Home", href: "/" },
-        { label: "Request Appraisal" }
-      ]} />
+
+      {/* Header Section */}
       {/* Header Section */}
       <section 
         className="section-padding relative bg-cover bg-center bg-no-repeat"

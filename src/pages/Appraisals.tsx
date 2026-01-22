@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import servicesHeroBg from "@/assets/services-hero-bg.jpg";
 import SEO from "@/components/SEO";
-import Breadcrumb from "@/components/Breadcrumb";
+
 import RelatedContent from "@/components/RelatedContent";
 import InternalLink from "@/components/InternalLink";
 
@@ -167,10 +167,8 @@ const Appraisals = () => {
         schema={schema}
       />
       
-      <Breadcrumb items={[
-        { label: "Home", href: "/" },
-        { label: "Appraisals" }
-      ]} />
+
+      {/* Hero Section */}
 
       {/* Hero Section */}
       <section 

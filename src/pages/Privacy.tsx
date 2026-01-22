@@ -1,5 +1,5 @@
 import SEO from "@/components/SEO";
-import Breadcrumb from "@/components/Breadcrumb";
+
 
 const Privacy = () => {
   return (
@@ -11,12 +11,6 @@ const Privacy = () => {
         ogImage="/og/og-privacy.jpg"
       />
       
-      <Breadcrumb
-        items={[
-          { label: "Home", href: "/" },
-          { label: "Privacy Policy", href: "/privacy" }
-        ]}
-      />
 
       <section className="section-padding">
         <div className="container-luxury max-w-4xl">

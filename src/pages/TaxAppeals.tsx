@@ -7,7 +7,7 @@ import { useState } from "react";
 import { useToast } from "@/hooks/use-toast";
 import taxAppealsHeroBg from "@/assets/tax-appeals-hero-bg.jpg";
 import SEO from "@/components/SEO";
-import Breadcrumb from "@/components/Breadcrumb";
+
 import RelatedContent from "@/components/RelatedContent";
 import InternalLink from "@/components/InternalLink";
 
@@ -169,10 +169,8 @@ const TaxAppeals = () => {
         schema={schema}
       />
       
-      <Breadcrumb items={[
-        { label: "Home", href: "/" },
-        { label: "Tax Appeals" }
-      ]} />
+      
+      {/* Hero Section */}
       {/* Hero Section */}
       <section 
         className="py-20 relative bg-cover bg-center bg-no-repeat"

@@ -1,5 +1,5 @@
 import SEO from "@/components/SEO";
-import Breadcrumb from "@/components/Breadcrumb";
+
 import InternalLink from "@/components/InternalLink";
 import { Link } from "react-router-dom";
 import { ArrowLeft } from "lucide-react";
@@ -40,13 +40,6 @@ const ChooseMarketPart2 = () => {
         schema={schema}
       />
       <article>
-        <Breadcrumb
-          items={[
-            { label: "Home", href: "/" },
-            { label: "Education", href: "/education" },
-            { label: "Market and Submarket Selection Part 2", href: "/education/choose-market-part-2" }
-          ]}
-        />
         <section className="section-padding">
           <div className="container-luxury max-w-4xl">
             <Link 
