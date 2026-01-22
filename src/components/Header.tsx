@@ -13,10 +13,17 @@ const Header = () => {
       setIsScrolled(window.scrollY > 100);
     };
 
-    window.addEventListener("scroll", handleScroll);
-    handleScroll(); // Check initial scroll position
+    // Small delay to ensure proper hydration
+    const timeoutId = setTimeout(() => {
+      handleScroll();
+    }, 50);
 
-    return () => window.removeEventListener("scroll", handleScroll);
+    window.addEventListener("scroll", handleScroll);
+
+    return () => {
+      window.removeEventListener("scroll", handleScroll);
+      clearTimeout(timeoutId);
+    };
   }, []);
   const navItems = [
     { name: "About", path: "/about" },
