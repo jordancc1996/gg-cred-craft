@@ -82,8 +82,7 @@ const About = () => {
         "addressCountry": "US"
       },
       "areaServed": [
-        { "@type": "State", "name": "Pennsylvania" },
-        { "@type": "State", "name": "Arizona" }
+        { "@type": "State", "name": "Pennsylvania" }
       ],
       "hasCredential": {
         "@type": "EducationalOccupationalCredential",

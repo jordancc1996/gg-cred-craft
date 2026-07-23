@@ -121,8 +121,7 @@ const Appraisals = () => {
       }
     },
     "areaServed": [
-      { "@type": "State", "name": "Pennsylvania" },
-      { "@type": "State", "name": "Arizona" }
+      { "@type": "State", "name": "Pennsylvania" }
     ],
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
