@@ -84,7 +84,7 @@ const Contact = () => {
     } catch (error) {
       toast({
         title: "Submission Error",
-        description: "Please try again or email us directly at jordan@ggappraisals.com.",
+        description: "Please try again or call us directly at (267) 632-3162.",
         variant: "destructive",
       });
     } finally {
@@ -98,13 +98,6 @@ const Contact = () => {
       primary: "(267) 632-3162",
       secondary: "Call for immediate assistance",
       description: "Speak directly with our appraisal team for questions about your property valuation needs."
-    },
-    {
-      icon: Mail,
-      title: "Email",
-      primary: "jordan@ggappraisals.com",
-      secondary: "jordancchaplin@gmail.com",
-      description: "Send us detailed information about your appraisal requirements for a comprehensive response."
     },
     {
       icon: MessageCircle,
@@ -159,7 +152,6 @@ const Contact = () => {
       "@id": "https://www.ggappraisals.com/#organization",
       "name": "GG Appraisals",
       "telephone": "+1-267-632-3162",
-      "email": "jordan@ggappraisals.com",
       "image": "https://www.ggappraisals.com/og-image.png",
       "address": {
         "@type": "PostalAddress",
@@ -181,7 +173,7 @@ const Contact = () => {
     <div className="min-h-screen">
       <SEO
         title="Contact Us - Get Your PA Home Appraisal"
-        description="Call (267) 632-3162 or email jordan@ggappraisals.com to schedule your appraisal. Serving Philadelphia, Montgomery, and Delaware counties with fast turnaround."
+        description="Call (267) 632-3162 or call us to schedule your appraisal. Serving Philadelphia, Montgomery, and Delaware counties with fast turnaround."
         canonical="/contact"
         ogImage="/og/og-contact.jpg"
         schema={schema}

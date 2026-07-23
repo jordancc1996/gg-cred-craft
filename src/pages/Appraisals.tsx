@@ -113,7 +113,6 @@ const Appraisals = () => {
       "@id": "https://www.ggappraisals.com/#organization",
       "name": "GG Appraisals",
       "telephone": "+1-267-632-3162",
-      "email": "jordan@ggappraisals.com",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Philadelphia",
@@ -122,8 +121,7 @@ const Appraisals = () => {
       }
     },
     "areaServed": [
-      { "@type": "State", "name": "Pennsylvania" },
-      { "@type": "State", "name": "Arizona" }
+      { "@type": "State", "name": "Pennsylvania" }
     ],
     "hasOfferCatalog": {
       "@type": "OfferCatalog",

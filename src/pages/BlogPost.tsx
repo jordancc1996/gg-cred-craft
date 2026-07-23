@@ -28,7 +28,7 @@ const BlogPost = () => {
       title: "Understanding Property Valuations in Pennsylvania",
       date: "March 15, 2024",
       readTime: "5 min read",
-      author: "Jordan Chaplin, Licensed Appraiser",
+      author: "GG Appraisals Team",
       category: "Valuations",
       image: articlePlaceholder,
       content: `
@@ -134,7 +134,7 @@ const BlogPost = () => {
       title: "When Do You Need a Home Appraisal?",
       date: "March 10, 2024",
       readTime: "4 min read",
-      author: "Jordan Chaplin, Licensed Appraiser",
+      author: "GG Appraisals Team",
       category: "Homeowners",
       image: articlePlaceholder,
       content: `
@@ -283,7 +283,7 @@ const BlogPost = () => {
       title: "The Appraisal Process: What to Expect",
       date: "March 5, 2024",
       readTime: "6 min read",
-      author: "Jordan Chaplin, Licensed Appraiser",
+      author: "GG Appraisals Team",
       category: "Process",
       image: articlePlaceholder,
       content: `
@@ -477,7 +477,7 @@ const BlogPost = () => {
       title: "Common Appraisal Myths Debunked",
       date: "February 28, 2024",
       readTime: "5 min read",
-      author: "Jordan Chaplin, Licensed Appraiser",
+      author: "GG Appraisals Team",
       category: "Education",
       image: articlePlaceholder,
       content: `
@@ -647,7 +647,7 @@ const BlogPost = () => {
       title: "Preparing Your Home for an Appraisal",
       date: "February 20, 2024",
       readTime: "4 min read",
-      author: "Jordan Chaplin, Licensed Appraiser",
+      author: "GG Appraisals Team",
       category: "Homeowners",
       image: articlePlaceholder,
       content: `
@@ -847,7 +847,7 @@ const BlogPost = () => {
       title: "How Location Impacts Property Value",
       date: "February 15, 2024",
       readTime: "5 min read",
-      author: "Jordan Chaplin, Licensed Appraiser",
+      author: "GG Appraisals Team",
       category: "Valuations",
       image: articlePlaceholder,
       content: `
@@ -1070,7 +1070,7 @@ const BlogPost = () => {
       title: "Understanding Home Equity Lines of Credit and Bad Credit",
       date: "March 20, 2024",
       readTime: "8 min read",
-      author: "Jordan Chaplin, Licensed Appraiser",
+      author: "GG Appraisals Team",
       category: "Financing",
       image: helocHeroImage,
       content: `
@@ -1179,7 +1179,7 @@ const BlogPost = () => {
       title: "Everything You Need to Know About Property Taxes",
       date: "November 25, 2025",
       readTime: "12 min read",
-      author: "Jordan Chaplin, Licensed Appraiser",
+      author: "GG Appraisals Team",
       category: "Tax Appeals",
       image: taxAppealsHero,
       content: `
@@ -1278,10 +1278,9 @@ const BlogPost = () => {
         
         <div class="author-bio">
           <h3>Expert Source</h3>
-          <p><strong>Jordan Chaplin</strong><br>
-          Owner, GG Appraisals<br>
+          <p><strong>GG Appraisals</strong><br>
           Philadelphia, PA<br>
-          Email: <a href="mailto:jordan@ggappraisals.com" class="inline-link">jordan@ggappraisals.com</a> / <a href="mailto:jordancchaplin@gmail.com" class="inline-link">jordancchaplin@gmail.com</a><br>
+          Phone: <a href="tel:+12676323162" class="inline-link">(267) 632-3162</a><br>
           Website: <a href="https://www.ggappraisals.com" class="inline-link" target="_blank" rel="noopener noreferrer">www.ggappraisals.com</a></p>
         </div>
       `

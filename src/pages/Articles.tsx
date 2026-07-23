@@ -111,7 +111,6 @@ const Articles = () => {
       "@type": "LocalBusiness",
       "name": "GG Appraisals",
       "telephone": "(267) 632-3162",
-      "email": ["jordan@ggappraisals.com", "jordancchaplin@gmail.com"]
     }
   };
 

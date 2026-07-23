@@ -25,16 +25,10 @@ const Footer = () => {
                   (267) 632-3162
                 </a>
               </div>
-              <div className="flex items-center space-x-3">
-                <Mail size={18} className="text-primary-foreground/60" />
-                <a href="mailto:jordan@ggappraisals.com" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
-                  jordan@ggappraisals.com
-                </a>
-              </div>
               <div className="flex items-start space-x-3">
                 <MapPin size={18} className="text-primary-foreground/60 mt-1" />
                 <div className="text-primary-foreground/80">
-                  <p>Pennsylvania & Arizona</p>
+                  <p>Pennsylvania</p>
                   <p className="text-sm">Licensed Appraiser</p>
                 </div>
               </div>

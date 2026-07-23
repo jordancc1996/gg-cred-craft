@@ -40,8 +40,7 @@ const Blogs = () => {
     "publisher": {
       "@type": "Organization",
       "name": "GG Appraisals",
-      "telephone": "(267) 632-3162",
-      "email": "jordan@ggappraisals.com"
+      "telephone": "(267) 632-3162"
     }
   };
 

@@ -17,7 +17,7 @@ export const faqData: FAQItem[] = [
   {
     id: "2",
     question: "What areas do you serve?",
-    answer: "GG Appraisals provides professional residential appraisal services across Pennsylvania and Arizona. In Pennsylvania, we serve Philadelphia, Delaware County, Chester County, and Bucks County. Our Arizona service areas cover key residential markets throughout the state. As Pennsylvania Certified and Arizona Certified appraisers, we bring local market expertise and regulatory compliance to every appraisal.",
+    answer: "GG Appraisals provides professional residential appraisal services across Pennsylvania. In Pennsylvania, we serve Philadelphia, Delaware County, Chester County, and Bucks County. As Pennsylvania Certified appraisers, we bring local market expertise and regulatory compliance to every appraisal.",
     slug: "what-areas-do-you-serve",
     category: "Service Areas"
   },
@@ -31,7 +31,7 @@ export const faqData: FAQItem[] = [
   {
     id: "4",
     question: "How much does an appraisal cost?",
-    answer: "Appraisal costs vary depending on the property type, size, location, and complexity of the assignment. During your initial consultation, we'll provide a transparent quote based on your specific needs. Our pricing is competitive and reflects our commitment to delivering fast, accurate, and credible appraisals. Contact us at 267-632-3162 or jordan@ggappraisals.com for a personalized quote.",
+    answer: "Appraisal costs vary depending on the property type, size, location, and complexity of the assignment. During your initial consultation, we'll provide a transparent quote based on your specific needs. Our pricing is competitive and reflects our commitment to delivering fast, accurate, and credible appraisals. Contact us at 267-632-3162  for a personalized quote.",
     slug: "how-much-does-appraisal-cost",
     category: "Pricing"
   },

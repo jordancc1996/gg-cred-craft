@@ -113,7 +113,6 @@ const Privacy = () => {
                 If you have any questions about this Privacy Policy or our privacy practices, please contact us:
               </p>
               <div className="mt-4 space-y-2 text-muted-foreground">
-                <p><strong>Email:</strong> jordan@ggappraisals.com</p>
                 <p><strong>Phone:</strong> (267) 632-3162</p>
               </div>
             </div>
