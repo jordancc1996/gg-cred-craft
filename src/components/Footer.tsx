@@ -34,7 +34,7 @@ const Footer = () => {
               <div className="flex items-start space-x-3">
                 <MapPin size={18} className="text-primary-foreground/60 mt-1" />
                 <div className="text-primary-foreground/80">
-                  <p>Pennsylvania & Arizona</p>
+                  <p>Pennsylvania</p>
                   <p className="text-sm">Licensed Appraiser</p>
                 </div>
               </div>

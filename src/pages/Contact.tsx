@@ -84,7 +84,7 @@ const Contact = () => {
     } catch (error) {
       toast({
         title: "Submission Error",
-        description: "Please try again or email us directly at jordan@ggappraisals.com.",
+        description: "Please try again or call us directly at (267) 632-3162.",
         variant: "destructive",
       });
     } finally {
@@ -181,7 +181,7 @@ const Contact = () => {
     <div className="min-h-screen">
       <SEO
         title="Contact Us - Get Your PA Home Appraisal"
-        description="Call (267) 632-3162 or email jordan@ggappraisals.com to schedule your appraisal. Serving Philadelphia, Montgomery, and Delaware counties with fast turnaround."
+        description="Call (267) 632-3162 or call us to schedule your appraisal. Serving Philadelphia, Montgomery, and Delaware counties with fast turnaround."
         canonical="/contact"
         ogImage="/og/og-contact.jpg"
         schema={schema}

@@ -129,7 +129,7 @@ const FAQDetail = () => {
             },
             {
               title: "Market Insights",
-              description: "Stay informed about real estate trends and market conditions in Pennsylvania and Arizona.",
+              description: "Stay informed about real estate trends and market conditions in Pennsylvania.",
               href: "/market-insights"
             }
           ]}
