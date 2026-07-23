@@ -100,13 +100,6 @@ const Contact = () => {
       description: "Speak directly with our appraisal team for questions about your property valuation needs."
     },
     {
-      icon: Mail,
-      title: "Email",
-      primary: "jordan@ggappraisals.com",
-      secondary: "jordancchaplin@gmail.com",
-      description: "Send us detailed information about your appraisal requirements for a comprehensive response."
-    },
-    {
       icon: MessageCircle,
       title: "Request Form",
       primary: "Online Appraisal Request",

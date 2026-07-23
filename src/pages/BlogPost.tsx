@@ -1278,10 +1278,9 @@ const BlogPost = () => {
         
         <div class="author-bio">
           <h3>Expert Source</h3>
-          <p><strong>Jordan Chaplin</strong><br>
-          Owner, GG Appraisals<br>
+          <p><strong>GG Appraisals</strong><br>
           Philadelphia, PA<br>
-          Email: <a href="mailto:jordan@ggappraisals.com" class="inline-link">jordan@ggappraisals.com</a> / <a href="mailto:jordancchaplin@gmail.com" class="inline-link">jordancchaplin@gmail.com</a><br>
+          Phone: <a href="tel:+12676323162" class="inline-link">(267) 632-3162</a><br>
           Website: <a href="https://www.ggappraisals.com" class="inline-link" target="_blank" rel="noopener noreferrer">www.ggappraisals.com</a></p>
         </div>
       `

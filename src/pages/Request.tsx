@@ -388,7 +388,6 @@ const Request = () => {
                   </p>
                   <div className="space-y-2 text-sm">
                     <p><strong>Phone:</strong> (267) 632-3162</p>
-                    <p><strong>Email:</strong> jordan@ggappraisals.com</p>
                   </div>
                 </CardContent>
               </Card>
