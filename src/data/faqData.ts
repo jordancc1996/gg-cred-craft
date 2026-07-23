@@ -17,7 +17,7 @@ export const faqData: FAQItem[] = [
   {
     id: "2",
     question: "What areas do you serve?",
-    answer: "GG Appraisals provides professional residential appraisal services across Pennsylvania. In Pennsylvania, we serve Philadelphia, Delaware County, Chester County, and Bucks County. Our Arizona service areas cover key residential markets throughout the state. As Pennsylvania Certified Certified appraisers, we bring local market expertise and regulatory compliance to every appraisal.",
+    answer: "GG Appraisals provides professional residential appraisal services across Pennsylvania. In Pennsylvania, we serve Philadelphia, Delaware County, Chester County, and Bucks County. As Pennsylvania Certified appraisers, we bring local market expertise and regulatory compliance to every appraisal.",
     slug: "what-areas-do-you-serve",
     category: "Service Areas"
   },

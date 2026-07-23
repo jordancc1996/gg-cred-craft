@@ -78,7 +78,6 @@ const Home = () => {
       "@id": "https://www.ggappraisals.com/#organization",
       "name": "GG Appraisals",
       "telephone": "+1-267-632-3162",
-      "email": "jordan@ggappraisals.com",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Philadelphia",
